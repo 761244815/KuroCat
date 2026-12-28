@@ -990,6 +990,11 @@
             "primary"
           ],
           [
+            "11 款 .kuroplugin 插件全览指南",
+            "/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
             "照片一键做猫咪皮肤教程",
             "/typing-cat-skin-maker/",
             "amber"
@@ -1110,6 +1115,10 @@
       [
         "皮肤与插件指南",
         "/skins-and-plugins/"
+      ],
+      [
+        "11 款插件全览与使用指南",
+        "/kurocat-plugin-guide/"
       ],
       [
         "照片一键做猫咪皮肤",
@@ -1398,6 +1407,11 @@
             "primary"
           ],
           [
+            "11 Free .kuroplugin Plugins Guide",
+            "/en/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
             "Typing Cat Skin Maker Guide",
             "/en/typing-cat-skin-maker/",
             "amber"
@@ -1518,6 +1532,10 @@
       [
         "Skins & Plugins Guide",
         "/en/skins-and-plugins/"
+      ],
+      [
+        "11 Free Plugins Guide",
+        "/en/kurocat-plugin-guide/"
       ],
       [
         "Typing Cat Skin Maker",
@@ -4334,6 +4352,11 @@
             "amber"
           ],
           [
+            "11 款 .kuroplugin 插件全览指南",
+            "/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
             "macOS 安装与权限指南",
             "/macos-guide/",
             "alt"
@@ -4411,6 +4434,10 @@
       [
         "皮肤与插件指南",
         "/skins-and-plugins/"
+      ],
+      [
+        "11 款插件全览与使用指南",
+        "/kurocat-plugin-guide/"
       ],
       [
         "轻量桌宠选型指南",
@@ -4705,6 +4732,11 @@
             "amber"
           ],
           [
+            "11 Free .kuroplugin Plugins Guide",
+            "/en/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
             "macOS Setup Guide",
             "/en/macos-guide/",
             "alt"
@@ -4784,6 +4816,10 @@
         "/en/skins-and-plugins/"
       ],
       [
+        "11 Free Plugins Guide",
+        "/en/kurocat-plugin-guide/"
+      ],
+      [
         "145+ Custom Cat Skins",
         "/en/custom-cat-skins/"
       ],
@@ -4798,6 +4834,852 @@
       [
         "Online Skin Workshop",
         "https://workshop.kurocat.cc/",
+        true
+      ]
+    ]
+  },
+  "kurocat-plugin-guide": {
+    "lang": "zh",
+    "html_lang": "zh-CN",
+    "og_locale": "zh_CN",
+    "og_image": "https://kurocat.cc/assets/og-cover.png",
+    "out": "homepage/kurocat-plugin-guide/index.html",
+    "canonical": "https://kurocat.cc/kurocat-plugin-guide/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/kurocat-plugin-guide/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/kurocat-plugin-guide/"
+      ]
+    ],
+    "site_name": "KuroCat 官网",
+    "title": "KuroCat 11 款免费 .kuroplugin 插件全览与使用指南 | 原生可视化设置 | KuroCat",
+    "desc": "完整收录 KuroCat v1.10.0 官方 11 款免费 .kuroplugin 桌面端插件（10 款支持 WebViewer 在线试玩 + 1 款仅桌面端）、原生可视化「插件设置…」窗口与拖放直装教程、零联网本地隐私沙箱隔离、三端插件目录速查与 SHA256SUMS.txt 核验。",
+    "keywords": "KuroCat插件,kuroplugin插件指南,桌面打字猫插件,桌宠番茄钟插件,密码捂眼插件,悬停半透桌宠,大小写锁定指示器,KuroCat插件设置窗口,开源桌宠插件市场",
+    "og_alt": "KuroCat 11 款免费 .kuroplugin 插件全览与使用指南：原生可视化插件设置窗、零联网隐私隔离与三端目录速查",
+    "home_href": "/",
+    "security_href": "/security/",
+    "brand_aria": "返回 KuroCat 官网首页",
+    "brand_alt": "KuroCat 官网标志",
+    "brand_label": "KuroCat 官网",
+    "nav_aria": "主导航",
+    "verified_badge": "GitHub 官方认证域名",
+    "crumb_home": "KuroCat 官网",
+    "crumb_page": "11 款插件全览与使用指南",
+    "nav": [
+      [
+        "首页",
+        "/",
+        false
+      ],
+      [
+        "下载中心",
+        "/download/",
+        false
+      ],
+      [
+        "11 款插件指南",
+        "/kurocat-plugin-guide/",
+        true
+      ],
+      [
+        "皮肤与插件",
+        "/skins-and-plugins/",
+        false
+      ],
+      [
+        "开源架构",
+        "/open-source-desktop-pet/",
+        false
+      ],
+      [
+        "常见问题",
+        "/faq/",
+        false
+      ],
+      [
+        "English",
+        "/en/kurocat-plugin-guide/",
+        false
+      ]
+    ],
+    "kicker": "官方插件完全手册 · 11 款免费 .kuroplugin（10 款网页试玩 + 1 款仅桌面）· KuroCat {tag} ({date})",
+    "h1": "KuroCat 11 款免费 .kuroplugin 插件全览与使用指南",
+    "lead_html": "<strong>KuroCat {tag}</strong>（<code>kurocat.cc</code>）坚持桌面端本体保持 <strong>{debarm_size}–{mac_size_mb}</strong> 极简纯原生体量，同时通过开放的 <code>.kuroplugin</code> 扩展体系按需解锁效率与趣味玩法。本页汇总全部 <strong>11 款官方免费插件</strong> 的实测用途、网页 WebViewer 试玩与桌面端支持情况、<strong>{tag} 原生可视化「插件设置…」窗口</strong>、零联网本地安全隔离、三端插件目录路径与 <code>SHA256SUMS.txt</code> 安装包验真。",
+    "quick_answer_html": "<strong>30 秒快速上手：</strong>访问免登录的 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 插件市场</strong></a>，先在浏览器 WebViewer 免费试玩其中 <strong>10 款</strong>插件（另 1 款 <code>app-focus-mood</code> 为桌面端专属），下载 <code>.kuroplugin</code> 文件后直接拖到桌面小猫身上松手即装（单批最多 16 个文件）；随后在右键「插件 🧩」或「设置 → 互动与系统」点击<strong>「插件设置…」</strong>即可可视化开关、调参、恢复默认与热重载，全程无需手改 JSON。",
+    "toc_aria": "页面目录",
+    "toc": [
+      [
+        "01. 11 款官方插件全览表",
+        "#plugin-catalog"
+      ],
+      [
+        "02. v1.10.0 可视化设置与拖放导入",
+        "#visual-settings"
+      ],
+      [
+        "03. 零联网隐私与跨端隔离",
+        "#privacy-sandbox"
+      ],
+      [
+        "04. 三端插件目录与 SHA-256 验真",
+        "#paths-and-verify"
+      ],
+      [
+        "05. 插件常见问题 FAQ",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "KuroCat 官方插件生态核心指标",
+    "stats": [
+      [
+        "11 款官方插件",
+        "10 款支持 WebViewer 试玩 + 1 款仅桌面端"
+      ],
+      [
+        "{tag} 可视化窗",
+        "macOS / Windows / Linux 原生插件设置弹窗"
+      ],
+      [
+        "0 联网上传",
+        "权限白名单 + 静态安全校验 + 密码框不录字"
+      ],
+      [
+        "单批 16 文件",
+        "拖放到桌面小猫即装即用 · 免注册 100% 免费"
+      ]
+    ],
+    "howto": {
+      "name": "如何在 KuroCat v1.10.0 中试玩、拖放安装并可视化配置 .kuroplugin 插件",
+      "description": "从官方插件市场网页试玩、下载 .kuroplugin 文件、拖放导入桌面小猫，到使用 v1.10.0 原生可视化「插件设置…」弹窗调参热重载的完整步骤。",
+      "totalTime": "PT3M",
+      "tools": [
+        "KuroCat {tag} 桌面端（macOS / Windows / Linux）",
+        "KuroCat 官方插件市场（https://workshop.kurocat.cc/plugins/）"
+      ],
+      "steps": [
+        {
+          "name": "安装并校验 KuroCat {tag} 桌面端",
+          "text": "前往 kurocat.cc/download/ 下载对应平台的官方原生包（macOS {mac_size_mb}、Windows {win_size_mb}、Linux {debarm_size}–{debamd_size}），对照 GitHub Release SHA256SUMS.txt 核验哈希后启动小猫。"
+        },
+        {
+          "name": "在官方插件市场在线试玩并下载 .kuroplugin",
+          "text": "打开 https://workshop.kurocat.cc/plugins/，免登录试玩 10 款支持 WebViewer 的官方插件，按需下载番茄钟、密码捂眼、悬停半透、连击特效等 .kuroplugin 文件。"
+        },
+        {
+          "name": "拖放文件到桌面小猫窗口自动安装",
+          "text": "将下载好的 .kuroplugin 文件（单次最多支持 16 个文件）直接拖到桌面小猫窗口上，看到接收光环后松手即可自动写入本机插件目录并立即启用。"
+        },
+        {
+          "name": "打开 v1.10.0 原生可视化「插件设置…」调参与管理",
+          "text": "右键小猫进入「插件 🧩 → 插件设置…」或打开「设置 → 互动与系统 → 插件设置…」，在主从分栏弹窗中一键开关、调节参数、恢复默认或二次确认删除，保存后实时热重载生效。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "plugin-catalog",
+        "h2": "1. 全部 11 款官方免费 .kuroplugin 插件实测全览表",
+        "p_html": "以下 11 款扩展均为 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 官方插件市场（workshop.kurocat.cc/plugins/）</strong></a> 公开维护的免费 <code>.kuroplugin</code> 插件，免注册直接下载。每一行均提供 1-hop 直达对应工坊插件详情页与下载入口：",
+        "table": {
+          "headers": [
+            "插件名称与 ID（版本）",
+            "核心用途与实机特性",
+            "适用端 / WebViewer 试玩支持",
+            "工坊直达页"
+          ],
+          "rows": [
+            [
+              "<strong>番茄专注钟 · 倒计时</strong><br/><code>pomodoro-timer</code> · v1.3.0",
+              "专注 / 休息切换、最长 12 小时倒计时与秒表，支持原位抽屉调时、鼠标滚轮直调、到点横幅呼吸光环与纯代码合成轻风铃提醒，不抢键盘焦点。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/pomodoro-timer/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>密码捂眼隐私守护</strong><br/><code>paw-cover-privacy</code> · v1.2.0",
+              "检测到系统密码框或验证码框聚焦时自动双爪捂眼、害羞偷瞄或闭眼回避，暂停键帽气泡显示；仅接收密码框状态信号，绝不读取输入字符。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/paw-cover-privacy/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>连击计数与星光粒子</strong><br/><code>typing-combo-fx</code> · v1.2.0",
+              "打字触发星光、霓虹、樱花、余烬 4 种轻量粒子特效，实时统计连击数与打字速度（WPM / KPM），只接收打字节拍不记录输入内容。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/typing-combo-fx/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>大小写锁定极简徽章</strong><br/><code>caps-lock-indicator</code> · v1.2.0",
+              "实时同步物理键盘 Caps Lock 状态，提供机械键帽、极简圆点与霓虹灯 3 种样式，默认关闭静默无打扰，避免写代码或输密码误开大写。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/caps-lock-indicator/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>悬停半透明躲避</strong><br/><code>hover-transparent</code> · v1.2.0",
+              "鼠标靠近猫身区域时自动柔和淡出为半透明，不遮挡底层代码、文档与窗口关闭按钮，移开光标后平滑恢复；拖拽或编辑态自动让位。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/hover-transparent/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>换肤交班小剧场</strong><br/><code>skin-swap-theater</code> · v1.2.0",
+              "切换猫咪皮肤时播放星光闪变、深棕丝绒剧场帷幕或弹跳登场转场动画，并弹出俏皮的漫画交班台词气泡。",
+              "macOS / Win / Linux 原生支持<br/>WebViewer 实时试玩 ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/skin-swap-theater/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>前台应用自动换装</strong><br/><code>app-focus-mood</code> · v1.2.0",
+              "纯事件驱动按当前前台应用类型（编程、设计、音乐、浏览等）呼应小猫氛围状态与语义色点，严格权限门控且绝不读取窗口标题。",
+              "<strong>仅桌面端专属</strong>（macOS / Win / Linux）<br/>WebViewer 不可试玩",
+              "<a href=\"https://workshop.kurocat.cc/plugins/app-focus-mood/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>贴边探头</strong><br/><code>edge-peek-hide</code> · v1.0.0",
+              "一键藏起键鼠与尾巴，让小猫贴在屏幕右、下、左、上四个边缘扒边探头看你，不遮挡全屏软件界面；全局热键与窗口贴边随桌面宿主持续完善。",
+              "WebViewer 四方位实时试玩 ✅<br/>桌面宿主持续拓展",
+              "<a href=\"https://workshop.kurocat.cc/plugins/edge-peek-hide/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>摸耳弹跳</strong><br/><code>ear-boing-pet</code> · v1.0.0",
+              "轻抚或点击左右耳触发柔软折耳回弹、细腻动效弧线与淡粉小爱心，完整保留 65% 机械键盘与鼠标桌面场景，支持调节弹力与触发方式。",
+              "WebViewer 实时试玩 ✅<br/>桌面端支持",
+              "<a href=\"https://workshop.kurocat.cc/plugins/ear-boing-pet/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>音乐律动</strong><br/><code>music-beat-pulse</code> · v1.0.0",
+              "为小猫戴上珊瑚橙与深灰头戴耳机，随低音节拍在耳罩两侧泛起柔和同心圆波纹与漂浮小音符；网页端内置节拍演示，实机系统音频采集待宿主拓展。",
+              "WebViewer 内置节拍试玩 ✅<br/>桌面实音采集持续拓展",
+              "<a href=\"https://workshop.kurocat.cc/plugins/music-beat-pulse/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ],
+            [
+              "<strong>说话张嘴</strong><br/><code>voice-mouth-sync</code> · v1.0.0",
+              "随说话音量在胡须间张合粉色小嘴并绽放 3 道珊瑚橙轻声波，绝不自动申请麦克风权限；网页端支持滑块与模拟演示，桌面实麦采集待宿主拓展。",
+              "WebViewer 滑块/模拟试玩 ✅<br/>绝不自动索取麦克风",
+              "<a href=\"https://workshop.kurocat.cc/plugins/voice-mouth-sync/\" target=\"_blank\" rel=\"noopener\">详情与下载 ↗</a>"
+            ]
+          ]
+        },
+        "ctas": [
+          [
+            "打开官方插件市场（11 款全部免费）↗",
+            "https://workshop.kurocat.cc/plugins/",
+            "amber"
+          ],
+          [
+            "进入 WebViewer 在线沙箱试玩 ↗",
+            "https://workshop.kurocat.cc/#plugins",
+            "primary"
+          ],
+          [
+            "阅读皮肤与插件生态总览",
+            "/skins-and-plugins/",
+            "alt"
+          ]
+        ]
+      },
+      {
+        "id": "visual-settings",
+        "h2": "2. v1.10.0 原生可视化「插件设置…」窗口与拖放导入",
+        "p_html": "在 <strong>KuroCat {tag}</strong> 中，macOS、Windows 与 Linux 三端同步上线了数据驱动的原生主从分栏<strong>「插件设置与管理」</strong>弹窗，彻底告别手改配置文件，同时保持零插件时 0 额外常驻开销：",
+        "cards": [
+          {
+            "tag": "双入口直达",
+            "h3": "「设置 → 互动与系统」或右键「插件 🧩」菜单",
+            "p_html": "右键桌面小猫（或点击顶部菜单栏 / 系统托盘图标）进入<strong>「插件 🧩 → 插件设置…」</strong>，或在主设置窗的<strong>「互动与系统」</strong>页签点击<strong>「插件设置…」</strong>即可打开；未安装任何插件时窗口内置工坊直链与一键导入入口。"
+          },
+          {
+            "tag": "可视化表单 + 安全回退",
+            "h3": "声明式 settingsSchema 实时热重载",
+            "p_html": "支持 <code>boolean</code>、<code>number</code>、<code>select</code>、<code>color</code>、<code>string</code> 与条件显示 <code>visibleWhen</code> 控件，修改参数后实时保存到 <code>plugins-state.json</code> 并热重载生效；即使第三方插件未提供 schema，也自动回退原始配置键安全编辑器。"
+          },
+          {
+            "tag": "拖放即装 · 批量 16 个",
+            "h3": "直接把 .kuroplugin 拖到小猫身上",
+            "p_html": "除了通过文件选择器导入，将下载的 <code>.kuroplugin</code>（以及 <code>.kurocat</code> 皮肤、<code>.kurokb</code> 键盘）直接拖放到桌面小猫窗口，待接收光环出现后松手即可安装启用，单次最多批量拖入 16 个文件。"
+          },
+          {
+            "tag": "一键启停与安全卸载",
+            "h3": "恢复默认 + 二次确认彻底删除",
+            "p_html": "每款已装插件均可在弹窗左侧列表单独启停、一键「恢复默认」参数，或点击删除并经二次确认彻底移除对应 <code>.kuroplugin</code> 文件（准确记录磁盘真实源文件名，手动拷入的文件也能干净卸载）。"
+          }
+        ]
+      },
+      {
+        "id": "privacy-sandbox",
+        "h2": "3. 零联网本地隐私边界与三端安全隔离机制",
+        "p_html": "桌面插件涉及按键节拍或前台应用状态，KuroCat 从协议层（<code>.kuroplugin</code> v1）到三端运行时均执行最小权限原则，完整技术细节也可参阅 <a href=\"/security/\">安全声明与 SHA-256 验真</a> 与 <a href=\"/open-source-desktop-pet/\">开源纯原生桌宠架构指南</a>：",
+        "items": [
+          "<strong>静态安全校验与权限白名单</strong>：导入任何 <code>.kuroplugin</code> 时自动验证 <code>format=\"kuroplugin\"</code>、<code>formatVersion=1</code>、256 KB 入口体积上限、白名单权限声明与静态安全规则（拦截远程 ES Module <code>import</code> 及未授权网络 API），拒绝不受信任的远端代码加载。",
+          "<strong>macOS 独立非持久沙箱</strong>：macOS 通过系统自带 WebKit <code>WKWebView</code>（非持久数据存储 + 严格 CSP + 导航拦截）托管插件并与 <code>KuroPlugin</code> SDK 双向通信，不增加安装包体积且关闭应用即销毁。",
+          "<strong>Windows / Linux 零 WebView 原生加速层</strong>：Windows 与 Linux 不引入 WebView2 或 WebKitGTK 重型依赖，通过轻量原生插件运行时与视觉签名缓存（<code>overlayVisualSignature</code>）实现静态徽章空闲 0 重绘，保持约 448 KB–1.69 MB 轻盈体验。",
+          "<strong>零按键内容记录与零麦克风静默申请</strong>：所有插件仅接收节拍、密码框状态或受控事件信号，绝不采集或上传任何键入文字与窗口标题；<code>voice-mouth-sync</code> 绝不自动申请麦克风权限。"
+        ]
+      },
+      {
+        "id": "paths-and-verify",
+        "h2": "4. 三端插件目录路径速查与 SHA256SUMS.txt 安装包核验",
+        "p_html": "所有已安装的 <code>.kuroplugin</code> 文件与启停/参数配置（<code>plugins-state.json</code>）均以纯本地文件形式保存在对应系统的用户数据目录，方便多机迁移或手动备份（在客户端「插件 🧩」菜单亦可一键打开目录）：",
+        "table": {
+          "headers": [
+            "操作系统",
+            "本地插件目录路径",
+            "状态与参数持久化文件",
+            "官方安装包（{tag}）"
+          ],
+          "rows": [
+            [
+              "<strong>macOS 11+</strong><br/>(Apple Silicon &amp; Intel)",
+              "<code>~/Library/Application Support/KuroCat/plugins/</code>",
+              "<code>plugins-state.json</code>",
+              "<code>{mac_file}</code>（<strong>{mac_size_mb}</strong>）"
+            ],
+            [
+              "<strong>Windows 7–11</strong><br/>(x64 免安装单文件)",
+              "<code>%APPDATA%\\KuroCat\\plugins\\</code>",
+              "<code>plugins-state.json</code>",
+              "<code>{win_file}</code>（<strong>{win_size_mb}</strong>）"
+            ],
+            [
+              "<strong>Linux / 统信 UOS / 麒麟</strong><br/>(x86_64 &amp; ARM64)",
+              "<code>~/.local/share/kurocat/plugins/</code><br/>（若设置 <code>XDG_DATA_HOME</code> 则位于其下 <code>/kurocat/plugins/</code>）",
+              "<code>plugins-state.json</code>",
+              "<code>{debamd_file}</code>（{debamd_size}） / <code>{debarm_file}</code>（{debarm_size}）"
+            ]
+          ]
+        },
+        "code": "# Windows PowerShell 核验 v1.10.0 官方 SHA-256（对照 GitHub Release SHA256SUMS.txt）\nGet-FileHash .\\KuroCat-Windows-x64.exe -Algorithm SHA256\n# macOS / Linux 核验\nshasum -a 256 KuroCat-macOS-universal.zip",
+        "ctas": [
+          [
+            "前往官网下载 KuroCat {tag}",
+            "/download/",
+            "primary"
+          ],
+          [
+            "查看皮肤与插件专题指南",
+            "/skins-and-plugins/",
+            "alt"
+          ],
+          [
+            "查看完整常见问题 FAQ",
+            "/faq/",
+            "alt"
+          ],
+          [
+            "安全校验与 SHA256SUMS.txt",
+            "/security/",
+            "alt"
+          ],
+          [
+            "插件开发与工坊投稿指南 ↗",
+            "https://workshop.kurocat.cc/guides/plugin-development-and-submission/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "faq_h": "5. KuroCat 插件使用常见问题（FAQ）",
+    "faq": [
+      [
+        "安装 .kuroplugin 插件会影响 KuroCat 原生轻量化与打字延迟吗？",
+        "不会。未安装任何插件时桌面端零额外内存与渲染开销；安装后 macOS 运行于受控沙箱，Windows 与 Linux 采用零 WebView 原生加速层并带静态徽章空闲 0 重绘优化，日常码字与游戏依然保持低占用。"
+      ],
+      [
+        "为什么全部 11 款插件中只有 10 款可以在网页 WebViewer 试玩？",
+        "因为 app-focus-mood（前台应用自动换装）依赖操作系统级前台进程/应用切换事件，浏览器网页沙箱无法跨应用感知系统前台窗口，因此仅在 macOS / Windows / Linux 桌面客户端生效；其余 10 款插件均可在 workshop.kurocat.cc/#plugins 直接免安装试玩。"
+      ],
+      [
+        "v1.10.0 的「插件设置…」弹窗找不到或无法保存参数怎么办？",
+        "请先确认客户端已升级到 v1.10.0（右键菜单「关于」或下载页可查），并通过右键「插件 🧩 → 插件设置…」或「设置 → 互动与系统 → 插件设置…」打开。若仍无法写入，请检查对应系统插件目录（如 %APPDATA%\\KuroCat\\plugins\\ 或 ~/Library/Application Support/KuroCat/plugins/）是否具备读写权限。"
+      ],
+      [
+        "插件会读取我的密码、打字内容或静默打开麦克风吗？",
+        "绝不会。KuroCat 全部代码采用 MIT 协议开源，插件导入需通过权限白名单与静态安全校验：paw-cover-privacy 仅接收密码框状态信号而不接触字符，app-focus-mood 绝不读取窗口标题，voice-mouth-sync 绝不自动申请麦克风权限，且所有统计数据仅留存本机。"
+      ],
+      [
+        "换电脑时怎么备份已安装的插件和番茄钟等参数？",
+        "直接备份本机插件目录（macOS：~/Library/Application Support/KuroCat/plugins/；Windows：%APPDATA%\\KuroCat\\plugins\\；Linux：~/.local/share/kurocat/plugins/）下的全部 .kuroplugin 文件与 plugins-state.json，复制到新设备相同目录后重启 KuroCat 即可完整还原。"
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat 官网",
+        "/"
+      ],
+      [
+        "官方下载中心",
+        "/download/"
+      ],
+      [
+        "皮肤与插件指南",
+        "/skins-and-plugins/"
+      ],
+      [
+        "照片一键做猫咪皮肤",
+        "/typing-cat-skin-maker/"
+      ],
+      [
+        "开源纯原生桌宠架构",
+        "/open-source-desktop-pet/"
+      ],
+      [
+        "macOS 安装指南",
+        "/macos-guide/"
+      ],
+      [
+        "Windows 10/11 指南",
+        "/windows-desktop-pet/"
+      ],
+      [
+        "Linux 纯 Wayland 指南",
+        "/linux-wayland-desktop-pet/"
+      ],
+      [
+        "常见问题 FAQ",
+        "/faq/"
+      ],
+      [
+        "安全与 SHA-256",
+        "/security/"
+      ],
+      [
+        "官方插件市场",
+        "https://workshop.kurocat.cc/plugins/",
+        true
+      ]
+    ]
+  },
+  "en-kurocat-plugin-guide": {
+    "lang": "en",
+    "html_lang": "en",
+    "og_locale": "en_US",
+    "og_image": "https://kurocat.cc/assets/og-cover-en.png",
+    "out": "homepage/en/kurocat-plugin-guide/index.html",
+    "canonical": "https://kurocat.cc/en/kurocat-plugin-guide/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/kurocat-plugin-guide/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/kurocat-plugin-guide/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/kurocat-plugin-guide/"
+      ]
+    ],
+    "site_name": "KuroCat Official Website",
+    "title": "KuroCat 11 Free .kuroplugin Desktop Plugins Guide | Visual Plugin Settings | KuroCat",
+    "desc": "Complete guide to all 11 free KuroCat v1.10.0 .kuroplugin desktop add-ons (10 live WebViewer + 1 desktop-only), native visual Plugin Settings UI, drag-and-drop install, zero-network privacy isolation, 3-OS folder paths & SHA256SUMS.txt verification.",
+    "keywords": "KuroCat plugins,kuroplugin guide,desktop cat pet plugins,Pomodoro desktop pet,password eye-cover plugin,hover transparent pet,Caps Lock indicator pet,KuroCat Plugin Settings UI,open source desktop pet add-ons",
+    "og_alt": "KuroCat 11 Free .kuroplugin Desktop Plugins Guide: visual Plugin Settings UI, zero-network local privacy and 3-OS plugin directory paths",
+    "home_href": "/en/",
+    "security_href": "/en/security/",
+    "brand_aria": "Back to KuroCat Official Website",
+    "brand_alt": "KuroCat Official Logo",
+    "brand_label": "KuroCat Official",
+    "nav_aria": "Main navigation",
+    "verified_badge": "GitHub Verified Domain",
+    "crumb_home": "KuroCat Official",
+    "crumb_page": "11 Free Plugins Guide",
+    "nav": [
+      [
+        "Home",
+        "/en/",
+        false
+      ],
+      [
+        "Downloads",
+        "/en/download/",
+        false
+      ],
+      [
+        "11 Plugins Guide",
+        "/en/kurocat-plugin-guide/",
+        true
+      ],
+      [
+        "Skins & Plugins",
+        "/en/skins-and-plugins/",
+        false
+      ],
+      [
+        "Architecture",
+        "/en/open-source-desktop-pet/",
+        false
+      ],
+      [
+        "FAQ",
+        "/en/faq/",
+        false
+      ],
+      [
+        "中文",
+        "/kurocat-plugin-guide/",
+        false
+      ]
+    ],
+    "kicker": "Official Plugin Handbook · 11 Free .kuroplugin Add-Ons (10 WebViewer + 1 Desktop-Only) · KuroCat {tag} ({date})",
+    "h1": "KuroCat 11 Free .kuroplugin Desktop Plugins Guide",
+    "lead_html": "<strong>KuroCat {tag}</strong> (<code>kurocat.cc</code>) keeps its pure-native desktop core ultra-light at <strong>{debarm_size}–{mac_size_mb}</strong> while letting you snap on productivity and expressive add-ons via the open <code>.kuroplugin</code> format. This reference covers all <strong>11 official free plugins</strong> with verified Workshop links, WebViewer vs. desktop support, the <strong>{tag} native visual Plugin Settings UI</strong>, zero-network local isolation, exact 3-OS plugin directory paths, and <code>SHA256SUMS.txt</code> verification.",
+    "quick_answer_html": "<strong>30-Second Quick Start:</strong> Open the signup-free <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Plugin Market</strong></a>, test <strong>10 of the 11 plugins</strong> live in the browser WebViewer (<code>app-focus-mood</code> is desktop-only), download any <code>.kuroplugin</code> file, and drag-and-drop it straight onto your desktop cat (up to 16 files per batch). Then open <strong>Plugins 🧩 → Plugin Settings…</strong> (or <strong>Settings → Interaction &amp; System → Plugin Settings…</strong>) to toggle, configure, reset, or remove plugins visually with live hot-reload — zero manual JSON editing.",
+    "toc_aria": "Table of contents",
+    "toc": [
+      [
+        "01. All 11 Official Plugins Table",
+        "#plugin-catalog"
+      ],
+      [
+        "02. v1.10.0 Visual Plugin Settings & Drag-Drop",
+        "#visual-settings"
+      ],
+      [
+        "03. Zero-Network Privacy & Isolation",
+        "#privacy-sandbox"
+      ],
+      [
+        "04. 3-OS Plugin Paths & SHA-256 Verify",
+        "#paths-and-verify"
+      ],
+      [
+        "05. Plugin FAQ",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "KuroCat Plugin Ecosystem Metrics",
+    "stats": [
+      [
+        "11 Official Plugins",
+        "10 Live WebViewer + 1 Desktop-Only Add-On"
+      ],
+      [
+        "{tag} Visual UI",
+        "Native Plugin Settings Window on macOS / Win / Linux"
+      ],
+      [
+        "0-Byte Upload",
+        "Allowlist Permissions · Static Safety Scan · Local Only"
+      ],
+      [
+        "16 Files / Drop",
+        "Drag-and-Drop Install · 100% Free & Account-Free"
+      ]
+    ],
+    "howto": {
+      "name": "How to Test, Drag-and-Drop Install, and Visually Configure KuroCat v1.10.0 .kuroplugin Add-Ons",
+      "description": "Step-by-step walkthrough from live WebViewer plugin testing to drag-and-drop desktop import and v1.10.0 native visual Plugin Settings tuning.",
+      "totalTime": "PT3M",
+      "tools": [
+        "KuroCat {tag} Desktop App (macOS / Windows / Linux)",
+        "KuroCat Official Plugin Market (https://workshop.kurocat.cc/plugins/)"
+      ],
+      "steps": [
+        {
+          "name": "Install and verify KuroCat {tag}",
+          "text": "Download the pure-native package for your OS from kurocat.cc/en/download/ (macOS {mac_size_mb}, Windows {win_size_mb}, Linux {debarm_size}–{debamd_size}) and verify its hash against GitHub Release SHA256SUMS.txt."
+        },
+        {
+          "name": "Try plugins live in WebViewer and download .kuroplugin files",
+          "text": "Visit https://workshop.kurocat.cc/plugins/ with no login required, preview 10 live WebViewer plugins in your browser, and download the .kuroplugin files you want."
+        },
+        {
+          "name": "Drag and drop onto your desktop cat to install",
+          "text": "Drop up to 16 .kuroplugin files at once directly onto your desktop KuroCat window. Release when the hover glow ring appears to copy them into your local plugins folder and activate immediately."
+        },
+        {
+          "name": "Configure visually in the v1.10.0 Plugin Settings… dialog",
+          "text": "Right-click the cat → Plugins 🧩 → Plugin Settings… (or Settings → Interaction & System → Plugin Settings…) to toggle add-ons, tune schema-driven controls, reset defaults, or confirm deletion with live hot-reload."
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "plugin-catalog",
+        "h2": "1. Complete Factual Table of All 11 Official Free .kuroplugin Add-Ons",
+        "p_html": "Every entry below is an active, free <code>.kuroplugin</code> maintained in the official <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Plugin Market (workshop.kurocat.cc/plugins/)</strong></a> with direct 1-hop links to each verified plugin detail page:",
+        "table": {
+          "headers": [
+            "Plugin Name & ID (Version)",
+            "What It Does (Verified Capabilities)",
+            "Platform & WebViewer Support",
+            "Workshop Page"
+          ],
+          "rows": [
+            [
+              "<strong>Pomodoro Timer</strong><br/><code>pomodoro-timer</code> · v1.3.0",
+              "Corner focus/break Pomodoro timer, up to 12-hour countdown, and stopwatch with inline drawer time controls, scroll-wheel adjustment, breathing alert halo, and synthesized wind-chime sound — without stealing keyboard focus.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/pomodoro-timer/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Password Eye-Cover</strong><br/><code>paw-cover-privacy</code> · v1.2.0",
+              "Automatically covers the cat's eyes with both paws (or shy peek / closed eyes) and hides keycap bubbles when a password or verification field is focused; receives only password-field focus state, never typed characters.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/paw-cover-privacy/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Typing Combo FX</strong><br/><code>typing-combo-fx</code> · v1.2.0",
+              "Triggers starlight, neon, sakura, or ember particles while tracking real-time typing streaks and speed (WPM / KPM); receives typing cadence only and never logs text.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/typing-combo-fx/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Caps Lock Indicator</strong><br/><code>caps-lock-indicator</code> · v1.2.0",
+              "Minimal badge synced to physical OS Caps Lock state with 3 visual styles (mechanical keycap, clean dot, neon indicator) so you never accidentally type passwords or commands in ALL CAPS.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/caps-lock-indicator/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Hover Transparent Fade</strong><br/><code>hover-transparent</code> · v1.2.0",
+              "Smoothly fades the desktop cat translucent whenever your pointer moves over it so underlying code, text, and window buttons stay clickable; yields automatically while dragging or editing.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/hover-transparent/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Skin Swap Theater</strong><br/><code>skin-swap-theater</code> · v1.2.0",
+              "Plays starlight flash, velvet theater curtain, or bounce-in stage transitions with playful comic shift-change bubbles whenever you switch cat skins.",
+              "macOS / Win / Linux Native<br/>WebViewer Live Preview ✅",
+              "<a href=\"https://workshop.kurocat.cc/plugins/skin-swap-theater/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>App Focus Mood</strong><br/><code>app-focus-mood</code> · v1.2.0",
+              "Desktop-exclusive event-driven mood response based on active foreground app category (coding, design, music, browsing) with strict permission gating — never reads window titles.",
+              "<strong>Desktop-Only</strong> (macOS / Win / Linux)<br/>Not available in WebViewer",
+              "<a href=\"https://workshop.kurocat.cc/plugins/app-focus-mood/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Edge Peek Hide</strong><br/><code>edge-peek-hide</code> · v1.0.0",
+              "Hides keyboard, mouse, and tail so the cat peeks out from the left, right, top, or bottom screen edge without covering fullscreen apps; desktop global hotkey &amp; edge snapping are expanding with host updates.",
+              "WebViewer 4-Edge Preview ✅<br/>Desktop host expanding",
+              "<a href=\"https://workshop.kurocat.cc/plugins/edge-peek-hide/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Ear Boing Pet</strong><br/><code>ear-boing-pet</code> · v1.0.0",
+              "Petting or clicking either ear triggers elastic ear-fold bounce, crisp motion arcs, and pastel pink hearts while keeping the full 65% mechanical keyboard &amp; mouse scene intact.",
+              "WebViewer Live Preview ✅<br/>Desktop supported",
+              "<a href=\"https://workshop.kurocat.cc/plugins/ear-boing-pet/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Music Beat Pulse</strong><br/><code>music-beat-pulse</code> · v1.0.0",
+              "Adds matte coral-orange &amp; charcoal headphones with soft concentric bass ripples and floating music notes; WebViewer includes built-in beat demo while desktop system-audio capture expands with host updates.",
+              "WebViewer Beat Demo ✅<br/>Desktop audio capture expanding",
+              "<a href=\"https://workshop.kurocat.cc/plugins/music-beat-pulse/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ],
+            [
+              "<strong>Voice Mouth Sync</strong><br/><code>voice-mouth-sync</code> · v1.0.0",
+              "Animates a pink open mouth and 3 coral sound-wave arcs in sync with speaking level; never auto-requests microphone permission. WebViewer provides slider &amp; simulated speech demos.",
+              "WebViewer Slider/Sim Demo ✅<br/>Opt-in mic only (never auto-prompted)",
+              "<a href=\"https://workshop.kurocat.cc/plugins/voice-mouth-sync/\" target=\"_blank\" rel=\"noopener\">Details &amp; Download ↗</a>"
+            ]
+          ]
+        },
+        "ctas": [
+          [
+            "Open Official Plugin Market (All 11 Free) ↗",
+            "https://workshop.kurocat.cc/plugins/",
+            "amber"
+          ],
+          [
+            "Try 10 Plugins Live in WebViewer ↗",
+            "https://workshop.kurocat.cc/#plugins",
+            "primary"
+          ],
+          [
+            "Read Skins & Plugins Overview",
+            "/en/skins-and-plugins/",
+            "alt"
+          ]
+        ]
+      },
+      {
+        "id": "visual-settings",
+        "h2": "2. v1.10.0 Native Visual Plugin Settings Window & Drag-and-Drop Install",
+        "p_html": "Starting in <strong>KuroCat {tag}</strong>, macOS, Windows, and Linux all ship a unified, data-driven master-detail <strong>Plugin Settings…</strong> window so you never need to hand-edit JSON config files while keeping zero idle overhead when no plugins are installed:",
+        "cards": [
+          {
+            "tag": "Two Quick Entry Points",
+            "h3": "Settings → Interaction & System or Plugins 🧩 Menu",
+            "p_html": "Right-click your desktop cat (or click the menu bar / system tray icon) and choose <strong>Plugins 🧩 → Plugin Settings…</strong>, or click <strong>Plugin Settings…</strong> inside <strong>Settings → Interaction &amp; System</strong>. Empty states link straight to the Workshop and file picker."
+          },
+          {
+            "tag": "Schema Controls + Fallback",
+            "h3": "Declarative settingsSchema with Live Hot-Reload",
+            "p_html": "Renders native <code>boolean</code>, <code>number</code>, <code>select</code>, <code>color</code>, <code>string</code>, and conditional <code>visibleWhen</code> controls, saving instantly to <code>plugins-state.json</code> with live hot-reload. Plugins without a schema fall back cleanly to a safe raw key-value editor."
+          },
+          {
+            "tag": "Drag & Drop · Up to 16 Files",
+            "h3": "Drop .kuroplugin Directly onto Your Cat",
+            "p_html": "Drag any <code>.kuroplugin</code> (alongside <code>.kurocat</code> skins or <code>.kurokb</code> keyboard themes) onto your desktop cat window and release on the hover ring to install and enable immediately — up to 16 files per drop."
+          },
+          {
+            "tag": "Safe Toggle, Reset & Delete",
+            "h3": "Reset Defaults + Confirmed Clean Uninstall",
+            "p_html": "Enable or disable each plugin independently, click <strong>Reset Defaults</strong> to restore factory parameters, or delete with a confirmation prompt that removes the exact on-disk source file even if you copied it in manually."
+          }
+        ]
+      },
+      {
+        "id": "privacy-sandbox",
+        "h2": "3. Zero-Network Local Privacy & Cross-Platform Isolation",
+        "p_html": "KuroCat enforces least-privilege security from the <code>.kuroplugin</code> v1 manifest spec all the way down to each OS runtime (see <a href=\"/en/security/\">Security &amp; SHA-256 Verification</a> and our <a href=\"/en/open-source-desktop-pet/\">Open-Source Native Architecture Guide</a>):",
+        "items": [
+          "<strong>Static Safety Scan &amp; Permission Allowlist</strong>: Every imported <code>.kuroplugin</code> is validated for <code>format=\"kuroplugin\"</code>, <code>formatVersion=1</code>, a 256 KB entry size cap, allowlisted permissions, and static safety rules (blocking remote ES Module <code>import</code> statements and unauthorized network APIs).",
+          "<strong>macOS Non-Persistent WKWebView Sandbox</strong>: macOS runs HTML plugins inside an isolated system WebKit <code>WKWebView</code> with non-persistent storage, strict CSP, and blocked navigation — adding zero bloat to the {mac_size_mb} Universal binary and tearing down cleanly on exit.",
+          "<strong>Windows &amp; Linux Zero-WebView Native Runtime</strong>: Windows and Linux avoid bundling WebView2 or WebKitGTK, running official plugins on a lightweight native acceleration layer with visual-signature caching (<code>overlayVisualSignature</code>) for zero idle redraws.",
+          "<strong>Zero Keystroke Logging &amp; No Silent Mic Prompts</strong>: Plugins only receive cadence, password-field state, or allowlisted signals — never typed text or window titles. <code>voice-mouth-sync</code> never auto-requests microphone access."
+        ]
+      },
+      {
+        "id": "paths-and-verify",
+        "h2": "4. 3-OS Plugin Directory Paths & SHA256SUMS.txt Verification",
+        "p_html": "All imported <code>.kuroplugin</code> files and persisted toggle/config states (<code>plugins-state.json</code>) stay strictly in your local user data directory for easy backup and migration (you can also open the folder directly from the <strong>Plugins 🧩</strong> menu):",
+        "table": {
+          "headers": [
+            "Operating System",
+            "Local Plugins Directory Path",
+            "State & Config File",
+            "Official {tag} Binary"
+          ],
+          "rows": [
+            [
+              "<strong>macOS 11+</strong><br/>(Apple Silicon &amp; Intel)",
+              "<code>~/Library/Application Support/KuroCat/plugins/</code>",
+              "<code>plugins-state.json</code>",
+              "<code>{mac_file}</code> (<strong>{mac_size_mb}</strong>)"
+            ],
+            [
+              "<strong>Windows 7–11</strong><br/>(x64 Portable)",
+              "<code>%APPDATA%\\KuroCat\\plugins\\</code>",
+              "<code>plugins-state.json</code>",
+              "<code>{win_file}</code> (<strong>{win_size_mb}</strong>)"
+            ],
+            [
+              "<strong>Linux / UOS / Kylin</strong><br/>(x86_64 &amp; ARM64)",
+              "<code>~/.local/share/kurocat/plugins/</code><br/>(or <code>$XDG_DATA_HOME/kurocat/plugins/</code>)",
+              "<code>plugins-state.json</code>",
+              "<code>{debamd_file}</code> ({debamd_size}) / <code>{debarm_file}</code> ({debarm_size})"
+            ]
+          ]
+        },
+        "code": "# Verify v1.10.0 SHA-256 on Windows PowerShell against GitHub Release SHA256SUMS.txt\nGet-FileHash .\\KuroCat-Windows-x64.exe -Algorithm SHA256\n# Verify on macOS / Linux\nshasum -a 256 KuroCat-macOS-universal.zip",
+        "ctas": [
+          [
+            "Download KuroCat {tag}",
+            "/en/download/",
+            "primary"
+          ],
+          [
+            "Skins & Plugins Overview",
+            "/en/skins-and-plugins/",
+            "alt"
+          ],
+          [
+            "Full FAQ & Troubleshooting",
+            "/en/faq/",
+            "alt"
+          ],
+          [
+            "Security & SHA256SUMS.txt",
+            "/en/security/",
+            "alt"
+          ],
+          [
+            "Plugin Development & Submission Guide ↗",
+            "https://workshop.kurocat.cc/guides/plugin-development-and-submission/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "faq_h": "5. Frequently Asked Questions About KuroCat Plugins",
+    "faq": [
+      [
+        "Do .kuroplugin add-ons slow down KuroCat or add heavy RAM usage?",
+        "No. With zero plugins installed, KuroCat runs with zero plugin runtime overhead. With plugins enabled, macOS uses a lightweight system WKWebView sandbox while Windows and Linux use a zero-WebView native acceleration layer with idle zero-redraw caching."
+      ],
+      [
+        "Why are 10 of the 11 plugins live in WebViewer while 1 is desktop-only?",
+        "app-focus-mood reacts to OS-level active foreground application category events, which browsers intentionally cannot inspect across desktop apps. All other 10 official plugins can be previewed live in your browser at workshop.kurocat.cc/#plugins without installing anything."
+      ],
+      [
+        "How do I open the v1.10.0 visual Plugin Settings… window?",
+        "Make sure you are running KuroCat v1.10.0, then right-click the desktop cat (or tray/menu bar icon) and click Plugins 🧩 → Plugin Settings…, or open Settings → Interaction & System → Plugin Settings…. Changes save to plugins-state.json and hot-reload immediately."
+      ],
+      [
+        "Can a plugin log my passwords, read window titles, or turn on my microphone automatically?",
+        "No. KuroCat is MIT open source and validates every .kuroplugin against a strict permission allowlist and static security scan. paw-cover-privacy receives only password-field focus state, app-focus-mood never reads window titles, and voice-mouth-sync never auto-requests microphone access."
+      ],
+      [
+        "How do I back up or transfer my installed plugins and settings to another computer?",
+        "Copy all .kuroplugin files plus plugins-state.json from ~/Library/Application Support/KuroCat/plugins/ (macOS), %APPDATA%\\KuroCat\\plugins\\ (Windows), or ~/.local/share/kurocat/plugins/ (Linux) into the same folder on the new machine and restart KuroCat."
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat Official",
+        "/en/"
+      ],
+      [
+        "Download Center",
+        "/en/download/"
+      ],
+      [
+        "Skins & Plugins Guide",
+        "/en/skins-and-plugins/"
+      ],
+      [
+        "Typing Cat Skin Maker",
+        "/en/typing-cat-skin-maker/"
+      ],
+      [
+        "Open-Source Native Pet Guide",
+        "/en/open-source-desktop-pet/"
+      ],
+      [
+        "macOS Setup Guide",
+        "/en/macos-guide/"
+      ],
+      [
+        "Windows 10/11 Guide",
+        "/en/windows-desktop-pet/"
+      ],
+      [
+        "Pure Wayland Guide",
+        "/en/linux-wayland-desktop-pet/"
+      ],
+      [
+        "FAQ & Troubleshooting",
+        "/en/faq/"
+      ],
+      [
+        "Security & SHA-256",
+        "/en/security/"
+      ],
+      [
+        "Official Plugin Market",
+        "https://workshop.kurocat.cc/plugins/",
         true
       ]
     ]

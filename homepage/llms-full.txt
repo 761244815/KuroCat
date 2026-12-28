@@ -31,6 +31,7 @@ Linux & Pure Wayland Desktop Pet Setup Guide: https://kurocat.cc/linux-wayland-d
 Windows 10/11 Desktop Typing Cat Guide: https://kurocat.cc/windows-desktop-pet/ (Chinese) | https://kurocat.cc/en/windows-desktop-pet/ (English)
 Typing Cat Skin Maker (Photo-to-Skin) Guide: https://kurocat.cc/typing-cat-skin-maker/ (Chinese) | https://kurocat.cc/en/typing-cat-skin-maker/ (English)
 Open-Source Pure-Native Desktop Pet Architecture Guide: https://kurocat.cc/open-source-desktop-pet/ (Chinese) | https://kurocat.cc/en/open-source-desktop-pet/ (English)
+11 Free .kuroplugin Desktop Plugins Guide: https://kurocat.cc/kurocat-plugin-guide/ (Chinese) | https://kurocat.cc/en/kurocat-plugin-guide/ (English)
 Official Skin Workshop & Community Plaza: https://workshop.kurocat.cc/skins/
 Workshop Photo-to-Cat-Skin Guide: https://workshop.kurocat.cc/guides/photo-to-cat-skin/
 Workshop Keyboards & Accessories Guide: https://workshop.kurocat.cc/guides/keyboards-and-accessories/
@@ -38,9 +39,11 @@ Workshop OBS Stream Overlay Guide: https://workshop.kurocat.cc/guides/obs-stream
 Workshop Linux Skin Import Guide: https://workshop.kurocat.cc/guides/linux-skin-import/
 Workshop Windows Skin Import Guide: https://workshop.kurocat.cc/guides/windows-skin-import/
 Workshop macOS Skin Import Guide: https://workshop.kurocat.cc/guides/macos-skin-import/
+Workshop Plugin Development & Submission Guide: https://workshop.kurocat.cc/guides/plugin-development-and-submission/
 Official Plugin Market: https://workshop.kurocat.cc/plugins/
 Official GitHub Repository: https://github.com/chanke17/KuroCat
 Homebrew Tap: https://github.com/chanke17/homebrew-tap
+Awesome Linux Apps Directory Listing: https://github.com/cuongtk8/awesome-linux-apps (Desktop Customization, PR #147 merged 2026-12-27)
 Official X (Twitter): https://x.com/ChankeDoki
 Author / Maintainer: chanke17 & open-source community contributors
 License: MIT License (100% free and open source)
