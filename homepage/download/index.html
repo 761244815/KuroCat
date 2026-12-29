@@ -55,6 +55,44 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://kurocat.cc/#creator",
+      "name": "chanke17",
+      "url": "https://github.com/chanke17",
+      "sameAs": [
+        "https://github.com/chanke17",
+        "https://github.com/chanke17/KuroCat",
+        "https://x.com/ChankeDoki"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://kurocat.cc/#organization",
+      "name": "KuroCat",
+      "alternateName": [
+        "KuroCat 官网",
+        "KuroCat Official Website",
+        "kurocat.cc"
+      ],
+      "url": "https://kurocat.cc/",
+      "logo": "https://kurocat.cc/assets/favicon-192.png",
+      "founder": {
+        "@id": "https://kurocat.cc/#creator"
+      },
+      "sameAs": [
+        "https://kurocat.cc/",
+        "https://workshop.kurocat.cc/",
+        "https://github.com/chanke17/KuroCat",
+        "https://github.com/chanke17/KuroCat-Workshop",
+        "https://github.com/chanke17/homebrew-tap",
+        "https://x.com/ChankeDoki",
+        "https://chanke17.itch.io/kurocat",
+        "https://www.oschina.net/p/kurocat-native",
+        "https://zhuanlan.zhihu.com/p/2118849309533852423",
+        "https://www.bilibili.com/video/BV1S6UCzyEVk/"
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -81,24 +119,41 @@
       "isPartOf": {
         "@id": "https://kurocat.cc/#website"
       },
-      "dateModified": "2026-12-28"
+      "about": {
+        "@id": "https://kurocat.cc/#software"
+      },
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://kurocat.cc/#software",
       "name": "KuroCat",
+      "identifier": "github:chanke17/KuroCat",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 11+, Windows 7 SP1, Windows 8, Windows 10, Windows 11, Linux, UnionTech UOS 20, Kylin V10",
       "softwareVersion": "1.10.0",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-29",
+      "fileSize": "1731KB",
       "license": "https://opensource.org/licenses/MIT",
       "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "CNY"
+        "priceCurrency": "USD"
       },
+      "url": "https://kurocat.cc/",
       "downloadUrl": "https://kurocat.cc/download/",
+      "installUrl": "https://github.com/chanke17/KuroCat/releases/latest",
       "codeRepository": "https://github.com/chanke17/KuroCat",
+      "image": "https://kurocat.cc/assets/og-cover.png",
+      "description": "KuroCat v1.10.0 官方免费直下（MIT 开源无广告）：Win 单文件 1.69 MB、Mac 2.11 MB、Linux 448 KB，附 145+ 皮肤与 11 插件，北京源站极速下载 + SHA-256 校验。",
+      "inLanguage": "zh-CN",
+      "author": {
+        "@id": "https://kurocat.cc/#creator"
+      },
+      "publisher": {
+        "@id": "https://kurocat.cc/#organization"
+      },
       "sameAs": [
         "https://kurocat.cc/",
         "https://workshop.kurocat.cc/",
@@ -475,7 +530,7 @@
           </details>
           <details class="dl-qa">
             <summary><span>装好后怎么快速换 145+ 款免费皮肤和配置 11 款官方插件？</span><svg class="i i-xs" aria-hidden="true"><use href="#i-down" /></svg></summary>
-            <p>打开 <a href="https://workshop.kurocat.cc/skins/" target="_blank" rel="noopener">皮肤广场</a> 或 <a href="https://workshop.kurocat.cc/plugins/" target="_blank" rel="noopener">插件市场</a> 下载 <code>.kurocat</code>、<code>.kurokb</code> 或 <code>.kuroplugin</code> 文件，直接拖到桌面小猫身上松手即可生效，右键小猫可随时打开 v1.10.0 原生可视化「插件设置…」窗口调参或批量管理皮肤，完整玩法见 <a href="/skins-and-plugins/">皮肤与插件指南</a>。</p>
+            <p>打开 <a href="https://workshop.kurocat.cc/skins/" target="_blank" rel="noopener">皮肤广场</a> 或 <a href="https://workshop.kurocat.cc/plugins/" target="_blank" rel="noopener">插件市场</a> 下载 <code>.kurocat</code>、<code>.kurokb</code> 或 <code>.kuroplugin</code> 文件，直接拖到桌面小猫身上松手即可生效，右键小猫可随时打开 v1.10.0 原生可视化「插件设置…」窗口调参或批量管理皮肤，完整玩法见 <a href="/skins-and-plugins/">皮肤与插件指南</a> 与 <a href="/gamepad-and-keyboard-pet/">手柄与机械键盘皮肤指南</a>。</p>
           </details>
         </section>
 
@@ -527,6 +582,7 @@
           <ul>
             <li><a href="/skins-and-plugins/">皮肤与插件指南</a></li>
             <li><a href="/kurocat-plugin-guide/">11 款插件全览与使用指南</a></li>
+            <li><a href="/gamepad-and-keyboard-pet/">手柄与机械键盘指南</a></li>
             <li><a href="/typing-cat-skin-maker/">照片一键做猫咪皮肤教程</a></li>
             <li><a href="https://workshop.kurocat.cc/#workshop" target="_blank" rel="noopener">在线皮肤工坊</a></li>
             <li><a href="https://workshop.kurocat.cc/#plaza" target="_blank" rel="noopener">社区皮肤广场</a></li>

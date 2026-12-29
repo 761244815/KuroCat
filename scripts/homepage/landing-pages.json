@@ -958,7 +958,7 @@
       {
         "id": "skins-paths",
         "h2": "4. 自定义照片皮肤、11 款插件与本地数据保存路径",
-        "p_html": "所有 <strong>145+ 款社区皮肤</strong>、<strong>140+ 配饰</strong>、<strong>45+ 机械键盘主题</strong>与 <strong>11 款官方插件</strong>全部永久免费，直接把下载好的 <code>.kurocat</code> / <code>.kurokb</code> / <code>.kuroplugin</code> 拖到小猫身上即可生效（单批最多 16 个文件）。想把自家真猫做成桌宠？可直接查看 <a href=\"/typing-cat-skin-maker/\">用猫咪照片一键做桌面打字猫皮肤教程</a>，或阅读工坊 <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">用自家猫咪照片制作 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">65% 机械键盘主题与 140+ 配饰指南</a>。",
+        "p_html": "所有 <strong>145+ 款社区皮肤</strong>、<strong>140+ 配饰</strong>、<strong>45+ 机械键盘主题</strong>与 <strong>11 款官方插件</strong>全部永久免费，直接把下载好的 <code>.kurocat</code> / <code>.kurokb</code> / <code>.kuroplugin</code> 拖到小猫身上即可生效（单批最多 16 个文件）。想把自家真猫做成桌宠？可直接查看 <a href=\"/typing-cat-skin-maker/\">用猫咪照片一键做桌面打字猫皮肤教程</a>，或阅读工坊 <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">用自家猫咪照片制作 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">65% 机械键盘主题与 140+ 配饰指南</a>。 若需配置 Xbox / PlayStation / Switch 游戏手柄联动、45+ 款 <code>.kurokb</code> 机械键盘皮肤、4 模式跑马灯流光与尾巴打字开关，可直达 <a href=\"/gamepad-and-keyboard-pet/\"><strong>手柄与机械键盘桌面打字猫指南</strong></a>。",
         "table": {
           "headers": [
             "操作系统",
@@ -1087,6 +1087,10 @@
       [
         "Windows 10/11 桌宠指南",
         "/windows-desktop-pet/"
+      ],
+      [
+        "手柄与机械键盘指南",
+        "/gamepad-and-keyboard-pet/"
       ],
       [
         "轻量桌宠选型指南",
@@ -1375,7 +1379,7 @@
       {
         "id": "skins-paths",
         "h2": "4. Custom Photo Skins, 11 Official Plugins & Local Backup Paths",
-        "p_html": "All <strong>145+ community skins</strong>, <strong>140+ accessories</strong>, <strong>45+ 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> are completely free. Drag and drop up to 16 files straight onto your desktop cat to install. Want to turn your own cat photo into a skin? Read our <a href=\"/en/typing-cat-skin-maker/\">Typing Cat Skin Maker Guide</a>, or check out the Workshop <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Guide</a> and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>.",
+        "p_html": "All <strong>145+ community skins</strong>, <strong>140+ accessories</strong>, <strong>45+ 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> are completely free. Drag and drop up to 16 files straight onto your desktop cat to install. Want to turn your own cat photo into a skin? Read our <a href=\"/en/typing-cat-skin-maker/\">Typing Cat Skin Maker Guide</a>, or check out the Workshop <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Guide</a> and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>. For Xbox / PlayStation / Switch gamepad sync, 45+ free <code>.kurokb</code> mechanical keyboard skins, 4-mode RGB marquee lighting, and tail-typing toggles, see our <a href=\"/en/gamepad-and-keyboard-pet/\"><strong>Gamepad &amp; Mechanical Keyboard Pet Guide</strong></a>.",
         "table": {
           "headers": [
             "Operating System",
@@ -1504,6 +1508,10 @@
       [
         "Windows 10/11 Guide",
         "/en/windows-desktop-pet/"
+      ],
+      [
+        "Gamepad & Keyboard Guide",
+        "/en/gamepad-and-keyboard-pet/"
       ],
       [
         "145+ Custom Cat Skins",
@@ -4420,6 +4428,10 @@
         "/macos-guide/"
       ],
       [
+        "手柄与机械键盘指南",
+        "/gamepad-and-keyboard-pet/"
+      ],
+      [
         "Windows 10/11 指南",
         "/windows-desktop-pet/"
       ],
@@ -4798,6 +4810,10 @@
       [
         "macOS Setup Guide",
         "/en/macos-guide/"
+      ],
+      [
+        "Gamepad & Keyboard Guide",
+        "/en/gamepad-and-keyboard-pet/"
       ],
       [
         "Windows 10/11 Guide",
@@ -5227,6 +5243,10 @@
         "/skins-and-plugins/"
       ],
       [
+        "手柄与机械键盘指南",
+        "/gamepad-and-keyboard-pet/"
+      ],
+      [
         "照片一键做猫咪皮肤",
         "/typing-cat-skin-maker/"
       ],
@@ -5650,6 +5670,10 @@
         "/en/skins-and-plugins/"
       ],
       [
+        "Gamepad & Keyboard Guide",
+        "/en/gamepad-and-keyboard-pet/"
+      ],
+      [
         "Typing Cat Skin Maker",
         "/en/typing-cat-skin-maker/"
       ],
@@ -5681,6 +5705,792 @@
         "Official Plugin Market",
         "https://workshop.kurocat.cc/plugins/",
         true
+      ]
+    ]
+  },
+  "gamepad-and-keyboard-pet": {
+    "lang": "zh",
+    "html_lang": "zh-CN",
+    "og_locale": "zh_CN",
+    "og_image": "https://kurocat.cc/assets/og-cover.png",
+    "out": "homepage/gamepad-and-keyboard-pet/index.html",
+    "canonical": "https://kurocat.cc/gamepad-and-keyboard-pet/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/gamepad-and-keyboard-pet/"
+      ]
+    ],
+    "site_name": "KuroCat 官网",
+    "title": "手柄与机械键盘桌面打字猫指南 | 45+ 免费 .kurokb 键盘皮肤与跑马灯流光 | KuroCat",
+    "desc": "KuroCat {tag} 手柄与 65% 机械键盘桌面打字猫实操指南：免费下载 45+ 款 .kurokb 机械键盘皮肤、Xbox/PlayStation/Switch 手柄实时摇杆按键联动、4 模式跑马灯流光、显示键盘字符与多键/尾巴打字开关、一键游戏模式。",
+    "keywords": "手柄桌面宠物,机械键盘打字猫,kurokb键盘皮肤,KuroCat手柄联动,游戏手柄桌宠,Xbox手柄桌宠,Switch手柄桌宠,PS手柄桌宠,键盘流光桌宠,尾巴打字开关,KuroCat v1.10.0 游戏模式",
+    "og_alt": "KuroCat 手柄与 65% 机械键盘桌面打字猫指南（支持 Xbox/PlayStation/Switch 手柄、45+ .kurokb 皮肤与 4 模式流光）",
+    "home_href": "/",
+    "security_href": "/security/",
+    "brand_aria": "返回 KuroCat 官网首页",
+    "brand_alt": "KuroCat 官网标志",
+    "brand_label": "KuroCat 官网",
+    "nav_aria": "主导航",
+    "verified_badge": "GitHub 官方认证域名 · MIT 开源",
+    "crumb_home": "KuroCat 官网",
+    "crumb_page": "手柄与机械键盘桌面打字猫指南",
+    "nav": [
+      [
+        "首页",
+        "/",
+        false
+      ],
+      [
+        "下载中心",
+        "/download/",
+        false
+      ],
+      [
+        "手柄与键盘指南",
+        "/gamepad-and-keyboard-pet/",
+        true
+      ],
+      [
+        "OBS 直播",
+        "/obs-guide/",
+        false
+      ],
+      [
+        "开源架构",
+        "/open-source-desktop-pet/",
+        false
+      ],
+      [
+        "常见问题",
+        "/faq/",
+        false
+      ],
+      [
+        "English",
+        "/en/gamepad-and-keyboard-pet/",
+        false
+      ]
+    ],
+    "kicker": "手柄与机械键盘实操指南 · 45+ 款 .kurokb · Xbox/PS/Switch 实时联动",
+    "h1": "手柄与机械键盘桌面打字猫指南：45+ 款免费 .kurokb 皮肤、跑马灯流光与游戏模式",
+    "lead_html": "无论是用 65% 机械键盘写代码，还是插上 Xbox / PlayStation / Switch 手柄打动作与格斗游戏，<strong>KuroCat {tag}</strong>（Windows 单文件 <code>{win_size_mb}</code>、macOS Universal <code>{mac_size_mb}</code>、Linux <code>{debarm_size}–{debamd_size}</code>）都能纯原生零延迟同步每一次摇杆推动与键帽敲击，并免费搭配 <strong>45+ 款社区 <code>.kurokb</code> 机械键盘皮肤</strong>、三端统一 <strong>4 模式跑马灯流光</strong>与<strong>一键游戏模式</strong>。",
+    "quick_answer_html": "<strong>30 秒速览：</strong>前往 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 键盘皮肤广场</strong></a> 挑选 45+ 款免费 <code>.kurokb</code> 机械键盘配色，下载后<strong>直接拖到桌面小猫身上</strong>即刻换装；插上 Xbox / PlayStation / Switch 手柄自动切换抱手柄姿态（含摇杆/按键实时联动与 <code>75%–200%</code> 气泡字号缩放）；右键小猫打开设置，在「外观与声音」切换 4 种<strong>键盘流光</strong>模式，在「互动与系统 → 动作与气泡细节微调」自由开关<strong>显示键盘字符</strong>、<strong>多键打字方式（可单独关闭尾巴或后脚打字）</strong>与 {tag} <strong>一键游戏模式</strong>。",
+    "toc_aria": "本页目录",
+    "toc": [
+      [
+        "1. 45+ 款 .kurokb 机械键盘皮肤",
+        "#kurokb-skins"
+      ],
+      [
+        "2. 游戏手柄摇杆与按键实时联动",
+        "#gamepad-sync"
+      ],
+      [
+        "3. 跑马灯流光、键帽字符与多键尾巴开关",
+        "#marquee-multikey"
+      ],
+      [
+        "4. 拖放导入、三端路径与一键游戏模式",
+        "#import-gamemode"
+      ],
+      [
+        "5. 常见问题 FAQ",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "手柄与机械键盘核心特性指标",
+    "stats": [
+      [
+        "45+ 款 .kurokb",
+        "免费 65% 机械键盘皮肤 · 拖拽即换 · 免注册"
+      ],
+      [
+        "Xbox / PS / Switch",
+        "三大手柄布局自动切换 · 摇杆/按键实时联动"
+      ],
+      [
+        "4 模式流光 + 4 档多键",
+        "三端一致跑马灯流光 · 尾巴/后脚打字自由开关"
+      ],
+      [
+        "{tag} 一键游戏模式",
+        "始终握鼠标 + 锁定视线居中 + 听歌/游戏静音呼噜"
+      ]
+    ],
+    "howto": {
+      "name": "如何为 KuroCat 桌面打字猫导入 .kurokb 机械键盘皮肤并开启手柄联动与游戏模式",
+      "description": "4 步完成免费 .kurokb 机械键盘主题导入、4 模式跑马灯流光配置、Xbox/PlayStation/Switch 手柄实时同步以及 v1.10.0 一键游戏模式。",
+      "totalTime": "PT2M",
+      "tools": [
+        "KuroCat {tag}（Windows / macOS / Linux）",
+        "KuroCat 键盘皮肤广场（workshop.kurocat.cc/keyboards/）",
+        "任意物理键盘或 Xbox / PlayStation / Switch 游戏手柄"
+      ],
+      "steps": [
+        {
+          "name": "下载或浏览 45+ 款免费 .kurokb 机械键盘皮肤",
+          "text": "打开官方键盘皮肤广场 workshop.kurocat.cc/keyboards/，在线预览 45+ 款 65% 机械键盘配色（如复古灰键、樱花奶盖、抹茶拿铁、赛博电青、复古掌机 DMG 等）并下载 .kurokb 文件。"
+        },
+        {
+          "name": "直接拖放到桌面小猫身上即时换装",
+          "text": "将下载好的 .kurokb 文件（支持一次最多混合拖放 16 个 .kurocat / .kurokb / .kuroplugin 文件）直接拖到 KuroCat 桌面小猫窗口松手，软件会自动复制进本机 keyboards 目录并立即渲染新配色。"
+        },
+        {
+          "name": "按需调节 4 模式跑马灯流光、显示键盘字符与多键打字方式",
+          "text": "右键小猫打开「设置」：在「外观与声音」中开关「键盘流光」并选择 4 种流光模式（循环播放全部 / 单向扫描 / 循环环绕 / 涟漪扩散）；在「互动与系统 → 动作与气泡细节微调」中自由开关「显示键盘字符」并切换 4 档「多键打字方式」（可单独关闭尾巴或后脚打字）。"
+        },
+        {
+          "name": "连接手柄或开启 v1.10.0 一键游戏模式",
+          "text": "插入或蓝牙连接 Xbox / PlayStation / Switch 手柄后，小猫自动抱起手柄同步摇杆与按键动画并弹出按键气泡；键鼠竞技游戏时在右键菜单开启一键「游戏模式」，即可临时联动始终握鼠标 + 锁定视线居中 + 自动静音呼噜（退出自动还原）。"
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "kurokb-skins",
+        "h2": "1. 45+ 款免费 .kurokb 自定义 65% 机械键盘皮肤",
+        "p_html": "KuroCat 原生绘制抗锯齿圆角 65% 机械键盘底座、键帽裙边与顶面光影（macOS CoreGraphics、Windows GDI+、Linux GTK3/Cairo 三端圆角比例完全一致）。除了内置配色，官方 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>键盘皮肤广场（workshop.kurocat.cc/keyboards/）</strong></a> 已收录 <strong>45+ 款社区免费 <code>.kurokb</code> 机械键盘主题</strong>，从极简灰白复古键帽、马卡龙渐变到高对比度暗色电竞配色一应俱全；详细配色规范与 140+ 配饰搭配思路可参考工坊图文教程 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>.kurokb 自定义键盘与配饰搭配指南</strong></a>。",
+        "cards": [
+          {
+            "tag": "圆角抗锯齿渲染",
+            "h3": "三端一致的 65% 机械键盘立体质感",
+            "p_html": "Windows、macOS 与 Linux 统一采用圆角四边形键盘底座、内嵌键帽格线与按下下沉反馈，支持水平/倾斜摆放与无级缩放，搭配深色代码编辑器或游戏画面也清晰利落。"
+          },
+          {
+            "tag": "全键无冲 NKRO",
+            "h3": "硬件层低延迟监听，不漏按任何组合键",
+            "p_html": "基于 macOS <code>IOHIDManager</code>、Windows <code>Raw Input</code> 与 Linux <code>XInput2 / evdev</code> 硬件层输入捕获，快速连打、长按 <code>WASD</code> 或多修饰键组合均零延迟同步，且按键数据严格仅驻留本地内存，零记录、零上传。"
+          },
+          {
+            "tag": "一键管理与删除",
+            "h3": "外观与声音页直接切换或单点删除 .kurokb",
+            "p_html": "导入多款 <code>.kurokb</code> 配色后，可在「设置 → 外观与声音」的键盘主题下拉列表随时切换；选中自定义主题时，右侧可直接点击删除按钮清理不需要的键盘皮肤，不影响内置主题与猫咪皮肤。"
+          },
+          {
+            "tag": "开放 JSON 生态",
+            "h3": "浏览器在线 DIY，导出即用零依赖",
+            "p_html": "想把桌面小猫的键盘调成自己手上真实客制化套件同款配色？在皮肤工坊内置的键盘主题编辑器里调好底座、功能键、字母区与流光色调，一键导出 <code>.kurokb</code> 即可拖进三端桌面版。"
+          }
+        ],
+        "ctas": [
+          [
+            "逛 45+ 款免费键盘皮肤广场",
+            "https://workshop.kurocat.cc/keyboards/",
+            "amber"
+          ],
+          [
+            "工坊键盘与配饰搭配指南",
+            "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
+            "alt"
+          ],
+          [
+            "下载 KuroCat {tag}",
+            "/download/",
+            "primary"
+          ]
+        ]
+      },
+      {
+        "id": "gamepad-sync",
+        "h2": "2. Xbox / PlayStation / Switch 游戏手柄摇杆与按键实时联动",
+        "p_html": "无需额外安装映射插件，只要电脑通过 USB 有线或蓝牙连上手柄，KuroCat 就会自动感应手柄输入，收起桌前键盘并切换为<strong>抱手柄专属姿态</strong>（猫尾自然盘绕手柄机身并随动作轻轻摆动）。无论主机风格单机还是直播动作游戏，观众一眼就能看清你的操作节奏；直播场景可进一步搭配 <a href=\"/obs-guide/\"><strong>OBS 透明直播指南</strong></a> 与 <a href=\"https://workshop.kurocat.cc/guides/obs-stream-overlay/\" target=\"_blank\" rel=\"noopener\"><strong>工坊 OBS 叠加教程</strong></a>。",
+        "table": {
+          "headers": [
+            "能力维度",
+            "实时联动表现",
+            "适用场景与细节"
+          ],
+          "rows": [
+            [
+              "<strong>三大主流手柄布局</strong>",
+              "原生支持 <strong>Xbox</strong>、<strong>PlayStation</strong>、<strong>Switch</strong> 三种布局样式",
+              "连接手柄后自动识别提示，可按自己常用键位外观（ABXY / ✕○△□）贴合展示"
+            ],
+            [
+              "<strong>摇杆与按键同步</strong>",
+              "双前爪实时响应左/右摇杆、十字键、肩键扳机与动作按键的抬爪按压",
+              "支持单键点按与双键同按动作，长按蓄力与高频连招不丢帧"
+            ],
+            [
+              "<strong>悬浮按键气泡（75%–200%）</strong>",
+              "每次按下手柄键或键盘键都会在猫旁浮出对应键位角标",
+              "{tag} 新增 <code>75%–200%</code> 气泡字号缩放滑块，小窗桌面低调清爽、直播推流清晰易读"
+            ],
+            [
+              "<strong>自动无缝切回键鼠/数位板</strong>",
+              "放下手柄重新敲键盘、晃鼠标或落数位板笔，自动平滑切回对应模式",
+              "无需手动开关场景，打完手柄切回聊天或写代码零额外操作"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "marquee-multikey",
+        "h2": "3. 跑马灯流光、键帽字符与多键/尾巴打字自由开关",
+        "p_html": "KuroCat 在保持 3 页签极简设置窗的同时，100% 保留了面向极客玩家与主播的精细开关。以下每一项均在 macOS、Windows 与 Linux 三端原生实现并自动持久化保存：",
+        "cards": [
+          {
+            "tag": "外观与声音 · 键盘流光",
+            "h3": "4 种跑马灯流光模式（三端一致）",
+            "p_html": "在「外观与声音」单行开关开启<strong>键盘流光</strong>后，可自由切换 4 种模式：① <strong>循环播放全部（自动轮换）</strong>；② <strong>单向扫描（左 → 右）</strong>；③ <strong>循环环绕（无缝衔接）</strong>；④ <strong>涟漪扩散（中心向两侧）</strong>。流光色自动适配当前 <code>.kurokb</code> 主题高亮色，关闭开关即回退静态纯色零额外开销。"
+          },
+          {
+            "tag": "动作与气泡细节微调 · 显示键盘字符",
+            "h3": "键帽字符显示开关（Keycap Legends）",
+            "p_html": "展开「互动与系统 → 动作与气泡细节微调」，即可一键开关<strong>显示键盘字符</strong>：开启时清晰呈现 65% 键帽刻字与状态，关闭时切换为干净极简的无刻纯色键帽，配合马卡龙或复古风 <code>.kurokb</code> 主题尤其耐看。"
+          },
+          {
+            "tag": "动作与气泡细节微调 · 多键打字方式",
+            "h3": "4 档多键打字方式（尾巴/后脚自由开关）",
+            "p_html": "同时按下 3–4 个快捷键或游戏组合键时，可在 4 种动作策略间自由切换：① <strong>后脚 + 尾巴（3 键后脚 / 4 键尾巴）</strong>；② <strong>仅后脚打字（关闭尾巴打字）</strong>；③ <strong>仅尾巴打字</strong>；④ <strong>仅两只前爪打字（关闭后脚与尾巴）</strong>，兼顾萌系彩蛋与专注办公。"
+          },
+          {
+            "tag": "外观与声音 · 机械轴音效与描边",
+            "h3": "红/茶/青/麻将轴音效与自定义外描边",
+            "p_html": "内置红轴、茶轴、青轴与麻将音机械键盘音效（可调单滑块音量或静音），配合可自定义颜色的柔和外描边，让浅色键盘在纯白文档或深色 IDE 上同样轮廓分明。"
+          }
+        ]
+      },
+      {
+        "id": "import-gamemode",
+        "h2": "4. 拖拽导入 .kurokb、三端路径速查与 v1.10.0 一键游戏模式",
+        "p_html": "安装 <code>.kurokb</code> 键盘皮肤不需要解压、也不需要手动改配置文件：把从工坊下载的 <code>.kurokb</code> 文件直接拖到桌面小猫身上松手即可生效（单次支持最多 <strong>16 个文件</strong>混合批量拖入 <code>.kurocat</code> / <code>.kurokb</code> / <code>.kuroplugin</code>）。玩竞技游戏时，右键托盘或「互动与系统」勾选 <strong>{tag} 一键「游戏模式」</strong>，即可临时联动<strong>始终握鼠标 + 锁定视线居中 + 自动静音呼噜白噪音</strong>，退出游戏模式后原样恢复你的日常持久化偏好，绝不篡改设置。了解纯原生低占用原理可阅读 <a href=\"/open-source-desktop-pet/\"><strong>开源纯原生桌宠架构指南</strong></a>，其余权限排错见 <a href=\"/faq/\"><strong>高频问答 FAQ 中心</strong></a>。",
+        "table": {
+          "headers": [
+            "操作系统",
+            ".kurokb 键盘皮肤本地存储目录",
+            "批量拖放与游戏模式说明"
+          ],
+          "rows": [
+            [
+              "<strong>macOS 11+</strong>",
+              "<code>~/Library/Application Support/KuroCat/keyboards/</code>",
+              "支持直接拖放到小猫窗口或菜单栏导入；游戏穿透时按住 <code>Option</code> 唤回菜单"
+            ],
+            [
+              "<strong>Windows 7–11</strong>",
+              "<code>%APPDATA%\\KuroCat\\keyboards\\</code>",
+              "支持直接拖放；管理员权限游戏需右键小猫「以管理员身份重启」；<code>Ctrl+Alt+Shift+P</code> 唤回穿透菜单"
+            ],
+            [
+              "<strong>Linux / UOS / 麒麟</strong>",
+              "<code>~/.config/kurocat/keyboards/</code>",
+              "遵循 <code>$XDG_CONFIG_HOME/kurocat/keyboards</code>；升级程序本体不会覆盖用户已导入的 <code>.kurokb</code> 文件"
+            ]
+          ]
+        },
+        "code": "# 下载 KuroCat {tag} 官方安装包后，核对 SHA-256（与 GitHub Release SHA256SUMS.txt 字节一致）\n# Windows PowerShell\nGet-FileHash .\\{win_file} -Algorithm SHA256\n# 期望值: {win_sha}\n\n# macOS Terminal\nshasum -a 256 {mac_file}\n# 期望值: {mac_sha}",
+        "ctas": [
+          [
+            "免费下载 KuroCat {tag}",
+            "/download/",
+            "primary"
+          ],
+          [
+            "45+ 免费 .kurokb 键盘广场",
+            "https://workshop.kurocat.cc/keyboards/",
+            "amber"
+          ],
+          [
+            "查看 11 款免费插件指南",
+            "/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
+            "查看高频问答 FAQ 中心",
+            "/faq/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "faq_h": "手柄与机械键盘桌面打字猫常见问题（FAQ）",
+    "faq": [
+      [
+        "怎么下载并导入 45+ 款免费 .kurokb 自定义机械键盘皮肤？",
+        "打开官方键盘皮肤广场 workshop.kurocat.cc/keyboards/，挑选喜欢的 65% 机械键盘配色并下载 .kurokb 文件，随后直接拖放到桌面上的 KuroCat 小猫窗口松手即可立即生效。单次支持最多 16 个文件混合拖放（.kurocat / .kurokb / .kuroplugin），也可在「设置 → 外观与声音」随时切换或一键删除。"
+      ],
+      [
+        "KuroCat 支持哪些游戏手柄？需要额外安装驱动或映射软件吗？",
+        "原生支持 Xbox、PlayStation 与 Switch 三种手柄布局，通过有线 USB 或蓝牙连接系统即可免驱自动识别，小猫会自动切换为抱手柄姿态并实时同步摇杆/按键按压与悬浮按键气泡，无需额外映射软件。"
+      ],
+      [
+        "键盘跑马灯流光有哪些模式？Windows 和 Linux 也支持吗？",
+        "支持。KuroCat 在 macOS、Windows 与 Linux 三端统一提供「键盘流光」总开关与 4 种流光模式：循环播放全部（自动轮换）、单向扫描（左 → 右）、循环环绕（无缝衔接）、涟漪扩散（中心向两侧），并自动适配 .kurokb 主题高亮色。"
+      ],
+      [
+        "可以关闭尾巴打字或隐藏键帽上的字母字符吗？",
+        "完全可以。打开「设置 → 互动与系统 → 动作与气泡细节微调」：关闭「显示键盘字符」即可切换为极简无刻键帽；在「多键打字方式」中可在「后脚 + 尾巴（3键后脚 / 4键尾巴）」「仅后脚打字（关闭尾巴打字）」「仅尾巴打字」「仅两只前爪打字（关闭后脚与尾巴）」4 档间自由选择。"
+      ],
+      [
+        "v1.10.0 一键「游戏模式」会改动我原来的日常配置吗？",
+        "不会。开启一键「游戏模式」仅临时联动「始终握鼠标 + 锁定视线居中 + 自动静音呼噜白噪音」，关闭游戏模式后会自动恢复你原本持久化的握鼠标模式、视线设置与呼噜音量，不会篡改原配置文件。"
+      ],
+      [
+        "升级 KuroCat 新版本后，我导入的 .kurokb 键盘皮肤会丢失吗？",
+        "不会。所有导入的 .kurokb 文件都独立保存在本机用户配置目录（macOS：~/Library/Application Support/KuroCat/keyboards/；Windows：%APPDATA%\\KuroCat\\keyboards\\；Linux：~/.config/kurocat/keyboards/），覆盖升级软件本体时完整保留。"
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat 官网",
+        "/"
+      ],
+      [
+        "官方下载中心",
+        "/download/"
+      ],
+      [
+        "键盘皮肤广场 (45+)",
+        "https://workshop.kurocat.cc/keyboards/",
+        true
+      ],
+      [
+        "工坊键盘与配饰指南",
+        "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
+        true
+      ],
+      [
+        "OBS 透明直播指南",
+        "/obs-guide/"
+      ],
+      [
+        "开源纯原生桌宠架构",
+        "/open-source-desktop-pet/"
+      ],
+      [
+        "11 款插件指南",
+        "/kurocat-plugin-guide/"
+      ],
+      [
+        "皮肤与插件指南",
+        "/skins-and-plugins/"
+      ],
+      [
+        "Windows 10/11 指南",
+        "/windows-desktop-pet/"
+      ],
+      [
+        "macOS 安装指南",
+        "/macos-guide/"
+      ],
+      [
+        "常见问题 FAQ",
+        "/faq/"
+      ],
+      [
+        "安全与 SHA-256",
+        "/security/"
+      ]
+    ]
+  },
+  "en-gamepad-and-keyboard-pet": {
+    "lang": "en",
+    "html_lang": "en",
+    "og_locale": "en_US",
+    "og_image": "https://kurocat.cc/assets/og-cover-en.png",
+    "out": "homepage/en/gamepad-and-keyboard-pet/index.html",
+    "canonical": "https://kurocat.cc/en/gamepad-and-keyboard-pet/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/gamepad-and-keyboard-pet/"
+      ]
+    ],
+    "site_name": "KuroCat Official Website",
+    "title": "Gamepad & Mechanical Keyboard Desktop Typing Cat Guide | 45+ Free .kurokb Skins | KuroCat",
+    "desc": "KuroCat {tag} gamepad & 65% mechanical keyboard desktop cat guide: 45+ free .kurokb keyboard themes, live Xbox/PlayStation/Switch controller sync, 4-mode RGB marquee lighting, keycap legends, tail-typing toggle & one-click Game Mode.",
+    "keywords": "gamepad desktop cat,mechanical keyboard desktop pet,kurokb keyboard skins,Xbox controller desktop pet,PlayStation Switch controller cat,RGB marquee keyboard pet,tail typing toggle,KuroCat Game Mode,desktop typing cat",
+    "og_alt": "KuroCat gamepad and 65% mechanical keyboard desktop typing cat guide (Xbox, PlayStation, Switch, 45+ .kurokb skins & 4-mode RGB marquee)",
+    "home_href": "/en/",
+    "security_href": "/en/security/",
+    "brand_aria": "Back to KuroCat Official Website",
+    "brand_alt": "KuroCat Official Logo",
+    "brand_label": "KuroCat Official",
+    "nav_aria": "Main navigation",
+    "verified_badge": "GitHub Verified Domain · MIT Open Source",
+    "crumb_home": "KuroCat Official",
+    "crumb_page": "Gamepad & Mechanical Keyboard Pet Guide",
+    "nav": [
+      [
+        "Home",
+        "/en/",
+        false
+      ],
+      [
+        "Downloads",
+        "/en/download/",
+        false
+      ],
+      [
+        "Gamepad & Keyboard",
+        "/en/gamepad-and-keyboard-pet/",
+        true
+      ],
+      [
+        "OBS Guide",
+        "/en/obs-guide/",
+        false
+      ],
+      [
+        "Architecture",
+        "/en/open-source-desktop-pet/",
+        false
+      ],
+      [
+        "FAQ",
+        "/en/faq/",
+        false
+      ],
+      [
+        "中文",
+        "/gamepad-and-keyboard-pet/",
+        false
+      ]
+    ],
+    "kicker": "Gamepad & Keyboard Pet Guide · 45+ Free .kurokb Themes · Xbox / PS / Switch Sync",
+    "h1": "Gamepad & Mechanical Keyboard Desktop Typing Cat Guide: 45+ Free .kurokb Skins, RGB Marquee & Game Mode",
+    "lead_html": "Whether you code all day on a 65% mechanical keyboard or play action games with an Xbox, PlayStation, or Switch controller, <strong>KuroCat {tag}</strong> (<code>{win_size_mb}</code> portable Windows <code>.exe</code>, <code>{mac_size_mb}</code> macOS Universal, <code>{debarm_size}–{debamd_size}</code> Linux <code>.deb</code>) syncs every stick tilt and physical keystroke natively with zero lag — paired with <strong>45+ free community <code>.kurokb</code> mechanical keyboard skins</strong>, cross-platform <strong>4-mode RGB marquee lighting</strong>, and <strong>one-click Game Mode</strong>.",
+    "quick_answer_html": "<strong>30-Second Quick Start:</strong> Pick any of the <strong>45+ free <code>.kurokb</code> keyboard themes</strong> on the <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza</strong></a> and <strong>drag-and-drop it straight onto your desktop cat</strong>. Plug in an Xbox, PlayStation, or Switch controller to switch automatically into live gamepad grip with <code>75%–200%</code> floating key badges. Open <em>Settings</em> to toggle <strong>4-mode RGB Glow marquee</strong>, <strong>Keycap Legends</strong>, <strong>4-tier Multi-Key Typing</strong> (including turning off tail or hind-foot typing), and {tag}'s <strong>one-click Game Mode</strong>.",
+    "toc_aria": "Table of contents",
+    "toc": [
+      [
+        "1. 45+ Free .kurokb Keyboard Skins",
+        "#kurokb-skins"
+      ],
+      [
+        "2. Live Xbox / PS / Switch Gamepad Sync",
+        "#gamepad-sync"
+      ],
+      [
+        "3. RGB Marquee, Keycap Legends & Tail Typing",
+        "#marquee-multikey"
+      ],
+      [
+        "4. Drag-and-Drop Import, Paths & Game Mode",
+        "#import-gamemode"
+      ],
+      [
+        "5. Frequently Asked Questions",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "Gamepad and keyboard pet highlights",
+    "stats": [
+      [
+        "45+ Free .kurokb",
+        "65% Mechanical Keyboard Themes · Drag-and-Drop"
+      ],
+      [
+        "Xbox / PS / Switch",
+        "Auto Controller Grip · Live Stick & Button Sync"
+      ],
+      [
+        "4 RGB + 4 Multi-Key",
+        "Cross-Platform Marquee · Independent Tail Toggle"
+      ],
+      [
+        "{tag} Game Mode",
+        "Always Mouse Hold + Lock Gaze + Auto-Mute Purr"
+      ]
+    ],
+    "howto": {
+      "name": "How to Install Free .kurokb Mechanical Keyboard Skins and Use Gamepad Sync & Game Mode in KuroCat",
+      "description": "4-step setup to drag-and-drop free .kurokb 65% mechanical keyboard skins, customize 4-mode RGB marquee lighting and tail-typing rules, connect Xbox/PlayStation/Switch controllers, and toggle v1.10.0 Game Mode.",
+      "totalTime": "PT2M",
+      "tools": [
+        "KuroCat {tag} (Windows / macOS / Linux)",
+        "KuroCat Keyboard Skin Plaza (workshop.kurocat.cc/keyboards/)",
+        "Physical mechanical keyboard or Xbox / PlayStation / Switch gamepad"
+      ],
+      "steps": [
+        {
+          "name": "Browse & download any of 45+ free .kurokb keyboard themes",
+          "text": "Visit workshop.kurocat.cc/keyboards/ to preview 45+ free 65% mechanical keyboard colorways (retro grey, Sakura Milk, Matcha Latte, Cyber Vapor, retro DMG, and more) and download your favorite .kurokb file."
+        },
+        {
+          "name": "Drag and drop the .kurokb file directly onto your desktop cat",
+          "text": "Drop the .kurokb file onto the running KuroCat window (up to 16 mixed .kurocat / .kurokb / .kuroplugin files per drop). KuroCat saves it into your local keyboards folder and applies the new theme immediately."
+        },
+        {
+          "name": "Customize 4-mode RGB Glow, Keycap Legends & Multi-Key Typing",
+          "text": "Open Settings -> Appearance & Sound to enable RGB Glow and pick among 4 marquee modes (Cycle All, Single Sweep, Loop Wrap, Ripple). Under Interaction & System -> Detail Tweaks, toggle Keycap Legends and choose among 4 Multi-Key Typing options (including disabling tail or hind-foot taps)."
+        },
+        {
+          "name": "Connect a controller or toggle v1.10.0 one-click Game Mode",
+          "text": "Connect an Xbox, PlayStation, or Switch controller via USB or Bluetooth for automatic gamepad grip and floating button badges. For mouse-and-keyboard gaming, toggle one-click Game Mode to temporarily link Always Hold Mouse + Lock Eyes Center + Auto-Mute Purr (everything restores automatically when turned off)."
+        }
+      ]
+    },
+    "sections": [
+      {
+        "id": "kurokb-skins",
+        "h2": "1. 45+ Free .kurokb Custom 65% Mechanical Keyboard Skins",
+        "p_html": "KuroCat renders a crisp anti-aliased rounded 65% mechanical keyboard natively across macOS (CoreGraphics), Windows (GDI+), and Linux (GTK3/Cairo) with matching chassis bevels, keycap skirts, and depressed key travel. Beyond the built-in palettes, the free <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza (workshop.kurocat.cc/keyboards/)</strong></a> hosts <strong>45+ community <code>.kurokb</code> keyboard themes</strong> — from retro grey keycaps and pastel matcha/sakura sets to high-contrast dark gaming decks. For full colorway tips and pairing with 140+ accessories, see the <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>Workshop Keyboards &amp; Accessories Guide</strong></a>.",
+        "cards": [
+          {
+            "tag": "Native Rounded Geometry",
+            "h3": "Identical 65% Mechanical Deck Across All 3 OSes",
+            "p_html": "Windows, macOS, and Linux share consistent rounded keyboard geometry, crisp keycap grid lines, tilted or horizontal desk alignment, and live scaling — staying razor-sharp over dark IDEs and bright workspaces alike."
+          },
+          {
+            "tag": "Full Hardware NKRO",
+            "h3": "Zero Missed Keystrokes, 100% Local RAM Privacy",
+            "p_html": "Powered by native <code>IOHIDManager</code> (macOS), <code>Raw Input</code> (Windows), and <code>XInput2 / evdev</code> (Linux), KuroCat tracks fast typing, sustained <code>WASD</code> holds, and simultaneous combos at hardware level — keeping every signal strictly in volatile RAM with zero logging or upload."
+          },
+          {
+            "tag": "One-Click Management",
+            "h3": "Switch or Delete Imported .kurokb Themes Inline",
+            "p_html": "All imported <code>.kurokb</code> themes appear in <em>Settings → Appearance &amp; Sound</em> right next to built-in palettes, with a dedicated inline delete button for custom <code>.kurokb</code> files that never touches built-in defaults or cat coats."
+          },
+          {
+            "tag": "Browser Theme Builder",
+            "h3": "Match Your Real Custom Keyboard in Minutes",
+            "p_html": "Customize chassis, alpha keys, modifiers, accents, and glow colors in the free browser workshop and export a portable <code>.kurokb</code> file ready for immediate drag-and-drop on Windows, macOS, and Linux."
+          }
+        ],
+        "ctas": [
+          [
+            "Browse 45+ Free .kurokb Keyboards",
+            "https://workshop.kurocat.cc/keyboards/",
+            "amber"
+          ],
+          [
+            "Workshop Keyboards & Accessories Guide",
+            "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
+            "alt"
+          ],
+          [
+            "Download KuroCat {tag}",
+            "/en/download/",
+            "primary"
+          ]
+        ]
+      },
+      {
+        "id": "gamepad-sync",
+        "h2": "2. Live Xbox / PlayStation / Switch Gamepad Stick & Button Sync",
+        "p_html": "Plug in or pair a Bluetooth controller and KuroCat switches seamlessly from the desktop keyboard to a <strong>controller-holding animation</strong> — complete with the cat's tail coiled naturally behind the gamepad and reactive paw taps on every press. No external remappers required; for transparent streaming overlays, pair with our <a href=\"/en/obs-guide/\"><strong>OBS Transparent Overlay Guide</strong></a> and the <a href=\"https://workshop.kurocat.cc/guides/obs-stream-overlay/\" target=\"_blank\" rel=\"noopener\"><strong>Workshop OBS Stream Overlay Guide</strong></a>.",
+        "table": {
+          "headers": [
+            "Capability",
+            "Live Runtime Behavior",
+            "Practical Details"
+          ],
+          "rows": [
+            [
+              "<strong>3 Controller Layouts</strong>",
+              "Native <strong>Xbox</strong>, <strong>PlayStation</strong>, and <strong>Switch</strong> visual layouts",
+              "Automatically prompts or matches controller glyphs (ABXY / Cross-Circle-Triangle-Square) cleanly"
+            ],
+            [
+              "<strong>Stick &amp; Button Sync</strong>",
+              "Left and right paws react in real time to thumbsticks, D-pad, triggers, and face buttons",
+              "Handles single taps, held triggers, and rapid multi-button combos without frame drops"
+            ],
+            [
+              "<strong>Scalable Key Badges (75%–200%)</strong>",
+              "Floating controller and keycap callouts pop beside the cat on press",
+              "{tag} adds a <code>75%–200%</code> badge size slider so badges stay subtle on desktops or readable on 1080p/4K streams"
+            ],
+            [
+              "<strong>Automatic Mode Handoff</strong>",
+              "Touch your keyboard, mouse, or graphics tablet pen to return instantly",
+              "Zero manual scene switching when moving between controller gaming, chat, and coding"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "marquee-multikey",
+        "h2": "3. 4-Mode RGB Marquee Lighting, Keycap Legends & Tail-Typing Toggles",
+        "p_html": "KuroCat keeps its 3-tab Settings window compact while preserving every granular toggle power users and streamers ask for — synchronized identically across macOS, Windows, and Linux:",
+        "cards": [
+          {
+            "tag": "Appearance & Sound · RGB Glow",
+            "h3": "4 Cross-Platform Keyboard Marquee Modes",
+            "p_html": "Toggle <strong>RGB Glow</strong> in <em>Appearance &amp; Sound</em> and pick from 4 synchronized marquee sweeps: (1) <strong>Cycle All (Auto-Rotate)</strong>, (2) <strong>Single Sweep (L → R)</strong>, (3) <strong>Loop Wrap (Seamless)</strong>, and (4) <strong>Ripple (Center → Edges)</strong>. Glow tints follow your active <code>.kurokb</code> colorway and incur zero overhead when toggled off."
+          },
+          {
+            "tag": "Detail Tweaks · Keycap Legends",
+            "h3": "Clean Keycap Legends On/Off Toggle",
+            "p_html": "Open <em>Interaction &amp; System → Detail Tweaks</em> to toggle <strong>Keycap Legends</strong> on or off at any time — show crisp 65% legends while typing or hide them for minimalist blank keycaps that highlight pastel and retro <code>.kurokb</code> colorways."
+          },
+          {
+            "tag": "Detail Tweaks · Multi-Key Typing",
+            "h3": "4 Multi-Key Typing Modes (Free Tail-Typing Control)",
+            "p_html": "Choose how your cat handles 3–4 simultaneous keys under <strong>Multi-Key Typing</strong>: (1) <strong>Hind Foot + Tail (3-Key / 4-Key)</strong>, (2) <strong>Hind Foot Only (No Tail)</strong>, (3) <strong>Tail Typing Only</strong>, or (4) <strong>Two Front Paws Only</strong> — full control over playful Easter eggs vs distraction-free typing."
+          },
+          {
+            "tag": "Appearance & Sound · Switch Acoustics",
+            "h3": "Mechanical Switch Sounds & Custom Sticker Outlines",
+            "p_html": "Pick built-in mechanical switch sound profiles (Linear Red, Tactile Brown, Clicky Blue, Mahjong) on a unified volume slider, plus customizable outer sticker outline colors so light or dark keyboards pop cleanly against any wallpaper."
+          }
+        ]
+      },
+      {
+        "id": "import-gamemode",
+        "h2": "4. Drag-and-Drop .kurokb Import, 3-OS Paths & v1.10.0 One-Click Game Mode",
+        "p_html": "Installing a <code>.kurokb</code> keyboard skin takes one drag-and-drop straight onto the cat window (up to <strong>16 mixed files</strong> per drop across <code>.kurocat</code>, <code>.kurokb</code>, and <code>.kuroplugin</code>). When launching competitive games, toggle <strong>{tag}'s one-click Game Mode</strong> in the tray menu or <em>Interaction &amp; System</em> to temporarily link <strong>Always Hold Mouse + Lock Eyes Center + Auto-Mute Purr</strong> — when you turn Game Mode off, every saved preference restores automatically without mutating your config. Explore the native engine in our <a href=\"/en/open-source-desktop-pet/\"><strong>Open-Source Native Pet Architecture Guide</strong></a> or troubleshoot permissions in the <a href=\"/en/faq/\"><strong>FAQ &amp; Troubleshooting Hub</strong></a>.",
+        "table": {
+          "headers": [
+            "Operating System",
+            "Local .kurokb Keyboard Directory",
+            "Drop & Game Mode Notes"
+          ],
+          "rows": [
+            [
+              "<strong>macOS 11+</strong>",
+              "<code>~/Library/Application Support/KuroCat/keyboards/</code>",
+              "Drag onto the cat window or import via menu bar; hold <code>Option</code> to recall Settings during full click-through"
+            ],
+            [
+              "<strong>Windows 7–11</strong>",
+              "<code>%APPDATA%\\KuroCat\\keyboards\\</code>",
+              "Drag onto the cat window; use <em>Restart as administrator</em> for elevated games; press <code>Ctrl+Alt+Shift+P</code> to recall menu"
+            ],
+            [
+              "<strong>Linux / UOS / Kylin</strong>",
+              "<code>~/.config/kurocat/keyboards/</code>",
+              "Follows <code>$XDG_CONFIG_HOME/kurocat/keyboards</code>; app upgrades never overwrite user-imported <code>.kurokb</code> themes"
+            ]
+          ]
+        },
+        "code": "# Verify KuroCat {tag} official installer SHA-256 against GitHub Release SHA256SUMS.txt\n# Windows PowerShell\nGet-FileHash .\\{win_file} -Algorithm SHA256\n# Expected: {win_sha}\n\n# macOS Terminal\nshasum -a 256 {mac_file}\n# Expected: {mac_sha}",
+        "ctas": [
+          [
+            "Download KuroCat {tag} Free",
+            "/en/download/",
+            "primary"
+          ],
+          [
+            "Browse 45+ Free .kurokb Keyboards",
+            "https://workshop.kurocat.cc/keyboards/",
+            "amber"
+          ],
+          [
+            "Explore 11 Free Plugins Guide",
+            "/en/kurocat-plugin-guide/",
+            "alt"
+          ],
+          [
+            "Open FAQ & Troubleshooting Hub",
+            "/en/faq/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "faq_h": "Gamepad & Mechanical Keyboard Desktop Pet FAQ",
+    "faq": [
+      [
+        "How do I install the 45+ free .kurokb mechanical keyboard skins in KuroCat?",
+        "Open the free Keyboard Skin Plaza at workshop.kurocat.cc/keyboards/, download any .kurokb theme file, and drag-and-drop it straight onto your desktop cat window. You can drop up to 16 mixed .kurocat, .kurokb, and .kuroplugin files at once, and switch or delete custom keyboard themes anytime under Settings -> Appearance & Sound."
+      ],
+      [
+        "Which gamepads does KuroCat support, and do I need extra drivers?",
+        "KuroCat natively supports Xbox, PlayStation, and Switch controller layouts over USB or Bluetooth with zero external remapping drivers. Connecting a controller switches the cat into gamepad grip automatically with live stick/button sync and scalable floating button badges."
+      ],
+      [
+        "What keyboard marquee lighting modes are included across macOS, Windows, and Linux?",
+        "All three platforms include a single-row RGB Glow toggle in Appearance & Sound with 4 synchronized marquee modes: Cycle All (Auto-Rotate), Single Sweep (L -> R), Loop Wrap (Seamless), and Ripple (Center -> Edges), adapting automatically to your active .kurokb colorway."
+      ],
+      [
+        "Can I turn off tail typing or hide the letters on the mechanical keyboard?",
+        "Yes. Under Settings -> Interaction & System -> Detail Tweaks, toggle Keycap Legends off for clean blank keycaps, and pick any of 4 Multi-Key Typing modes: Hind Foot + Tail (3-Key / 4-Key), Hind Foot Only (No Tail), Tail Typing Only, or Two Front Paws Only."
+      ],
+      [
+        "Does v1.10.0 one-click Game Mode overwrite my saved mouse or purr settings?",
+        "No. Toggling one-click Game Mode temporarily links Always Hold Mouse + Lock Eyes Center + Auto-Mute Purr while you play. As soon as you turn Game Mode off, your original persisted mouse-hold mode, gaze setting, and purr volume restore cleanly."
+      ],
+      [
+        "Where are imported .kurokb keyboard skins stored, and do updates preserve them?",
+        "Imported .kurokb skins are stored in your user data directory — ~/Library/Application Support/KuroCat/keyboards/ on macOS, %APPDATA%\\KuroCat\\keyboards\\ on Windows, and ~/.config/kurocat/keyboards/ on Linux — so upgrading KuroCat never erases your custom themes."
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat Official",
+        "/en/"
+      ],
+      [
+        "Download Center",
+        "/en/download/"
+      ],
+      [
+        "Keyboard Plaza (45+)",
+        "https://workshop.kurocat.cc/keyboards/",
+        true
+      ],
+      [
+        "Workshop Keyboards Guide",
+        "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
+        true
+      ],
+      [
+        "OBS Transparent Guide",
+        "/en/obs-guide/"
+      ],
+      [
+        "Open-Source Native Pet Guide",
+        "/en/open-source-desktop-pet/"
+      ],
+      [
+        "11 Free Plugins Guide",
+        "/en/kurocat-plugin-guide/"
+      ],
+      [
+        "Skins & Plugins Guide",
+        "/en/skins-and-plugins/"
+      ],
+      [
+        "Windows 10/11 Guide",
+        "/en/windows-desktop-pet/"
+      ],
+      [
+        "macOS Setup Guide",
+        "/en/macos-guide/"
+      ],
+      [
+        "FAQ & Troubleshooting",
+        "/en/faq/"
+      ],
+      [
+        "Security & SHA-256",
+        "/en/security/"
       ]
     ]
   }

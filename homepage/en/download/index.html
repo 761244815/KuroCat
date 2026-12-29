@@ -54,6 +54,44 @@
   "@context": "https://schema.org",
   "@graph": [
     {
+      "@type": "Person",
+      "@id": "https://kurocat.cc/#creator",
+      "name": "chanke17",
+      "url": "https://github.com/chanke17",
+      "sameAs": [
+        "https://github.com/chanke17",
+        "https://github.com/chanke17/KuroCat",
+        "https://x.com/ChankeDoki"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://kurocat.cc/#organization",
+      "name": "KuroCat",
+      "alternateName": [
+        "KuroCat 官网",
+        "KuroCat Official Website",
+        "kurocat.cc"
+      ],
+      "url": "https://kurocat.cc/",
+      "logo": "https://kurocat.cc/assets/favicon-192.png",
+      "founder": {
+        "@id": "https://kurocat.cc/#creator"
+      },
+      "sameAs": [
+        "https://kurocat.cc/",
+        "https://workshop.kurocat.cc/",
+        "https://github.com/chanke17/KuroCat",
+        "https://github.com/chanke17/KuroCat-Workshop",
+        "https://github.com/chanke17/homebrew-tap",
+        "https://x.com/ChankeDoki",
+        "https://chanke17.itch.io/kurocat",
+        "https://www.oschina.net/p/kurocat-native",
+        "https://zhuanlan.zhihu.com/p/2118849309533852423",
+        "https://www.bilibili.com/video/BV1S6UCzyEVk/"
+      ]
+    },
+    {
       "@type": "BreadcrumbList",
       "itemListElement": [
         {
@@ -80,15 +118,21 @@
       "isPartOf": {
         "@id": "https://kurocat.cc/#website"
       },
-      "dateModified": "2026-12-28"
+      "about": {
+        "@id": "https://kurocat.cc/#software"
+      },
+      "dateModified": "2026-12-29"
     },
     {
       "@type": "SoftwareApplication",
+      "@id": "https://kurocat.cc/#software",
       "name": "KuroCat",
+      "identifier": "github:chanke17/KuroCat",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "macOS 11+, Windows 7 SP1, Windows 8, Windows 10, Windows 11, Linux, UnionTech UOS 20, Kylin V10",
       "softwareVersion": "1.10.0",
-      "dateModified": "2026-12-28",
+      "dateModified": "2026-12-29",
+      "fileSize": "1731KB",
       "license": "https://opensource.org/licenses/MIT",
       "isAccessibleForFree": true,
       "offers": {
@@ -96,8 +140,19 @@
         "price": "0",
         "priceCurrency": "USD"
       },
+      "url": "https://kurocat.cc/en/",
       "downloadUrl": "https://kurocat.cc/en/download/",
+      "installUrl": "https://github.com/chanke17/KuroCat/releases/latest",
       "codeRepository": "https://github.com/chanke17/KuroCat",
+      "image": "https://kurocat.cc/assets/og-cover-en.png",
+      "description": "Download KuroCat v1.10.0 free (MIT, zero ads): 1.69 MB Windows .exe, 2.11 MB macOS Universal & 448 KB Linux .deb — 145+ skins, 11 plugins & SHA-256.",
+      "inLanguage": "en",
+      "author": {
+        "@id": "https://kurocat.cc/#creator"
+      },
+      "publisher": {
+        "@id": "https://kurocat.cc/#organization"
+      },
       "sameAs": [
         "https://kurocat.cc/",
         "https://workshop.kurocat.cc/",
@@ -474,7 +529,7 @@
           </details>
           <details class="dl-qa">
             <summary><span>How do I install the 145+ free cat skins and configure the 11 official plugins?</span><svg class="i i-xs" aria-hidden="true"><use href="#i-down" /></svg></summary>
-            <p>Download any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> add-on from <a href="https://workshop.kurocat.cc/skins/" target="_blank" rel="noopener">Skin Plaza</a> or <a href="https://workshop.kurocat.cc/plugins/" target="_blank" rel="noopener">Plugin Market</a>, then drag and drop it right onto your desktop cat — and configure plugins visually anytime in v1.10.0's native <strong>Plugin Settings…</strong> window. Full walkthrough in <a href="/en/skins-and-plugins/">Skins &amp; Plugins Guide</a>.</p>
+            <p>Download any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> add-on from <a href="https://workshop.kurocat.cc/skins/" target="_blank" rel="noopener">Skin Plaza</a> or <a href="https://workshop.kurocat.cc/plugins/" target="_blank" rel="noopener">Plugin Market</a>, then drag and drop it right onto your desktop cat — and configure plugins visually anytime in v1.10.0's native <strong>Plugin Settings…</strong> window. Full walkthrough in <a href="/en/skins-and-plugins/">Skins &amp; Plugins Guide</a> and our <a href="/en/gamepad-and-keyboard-pet/">Gamepad &amp; Mechanical Keyboard Guide</a>.</p>
           </details>
         </section>
 
@@ -526,6 +581,7 @@
           <ul>
             <li><a href="/en/skins-and-plugins/">Skins & Plugins Guide</a></li>
             <li><a href="/en/kurocat-plugin-guide/">11 Free Plugins Guide</a></li>
+            <li><a href="/en/gamepad-and-keyboard-pet/">Gamepad & Keyboard Guide</a></li>
             <li><a href="/en/typing-cat-skin-maker/">Photo-to-Cat Skin Maker Guide</a></li>
             <li><a href="https://workshop.kurocat.cc/#workshop" target="_blank" rel="noopener">Online Skin Workshop</a></li>
             <li><a href="https://workshop.kurocat.cc/#plaza" target="_blank" rel="noopener">Community skin plaza</a></li>

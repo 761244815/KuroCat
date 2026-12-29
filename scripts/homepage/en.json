@@ -27,6 +27,7 @@
   "skins_guide_href": "/en/skins-and-plugins/",
   "skin_maker_href": "/en/typing-cat-skin-maker/",
   "plugin_guide_href": "/en/kurocat-plugin-guide/",
+  "gamepad_kb_guide_href": "/en/gamepad-and-keyboard-pet/",
   "skins_maker_link": "Photo-to-Typing-Cat Skin Maker Guide",
   "open_source_guide_href": "/en/open-source-desktop-pet/",
   "changelog_href": "/en/changelog/",
@@ -192,6 +193,7 @@
   "foot_c2": "Workshop & Plugins",
   "foot_skins_guide": "Skins & Plugins Guide",
   "foot_plugin_guide": "11 Free Plugins Guide",
+  "foot_gamepad_kb_guide": "Gamepad & Keyboard Guide",
   "foot_skin_maker": "Photo-to-Cat Skin Maker Guide",
   "foot_ws": "Online Skin Workshop",
   "foot_plaza": "Community skin plaza",
@@ -425,7 +427,7 @@
     },
     {
       "q": "How do I install the 145+ free cat skins and configure the 11 official plugins?",
-      "a_html": "Download any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> add-on from <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">Skin Plaza</a> or <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">Plugin Market</a>, then drag and drop it right onto your desktop cat — and configure plugins visually anytime in v1.10.0's native <strong>Plugin Settings…</strong> window. Full walkthrough in <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>.",
+      "a_html": "Download any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> add-on from <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">Skin Plaza</a> or <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">Plugin Market</a>, then drag and drop it right onto your desktop cat — and configure plugins visually anytime in v1.10.0's native <strong>Plugin Settings…</strong> window. Full walkthrough in <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a> and our <a href=\"/en/gamepad-and-keyboard-pet/\">Gamepad &amp; Mechanical Keyboard Guide</a>.",
       "a_plain": "Download any .kurocat skin, .kurokb keyboard theme, or .kuroplugin add-on from workshop.kurocat.cc/skins/ or workshop.kurocat.cc/plugins/, drag and drop it right onto your desktop cat, and configure plugins visually in v1.10.0's native Plugin Settings window."
     }
   ],
