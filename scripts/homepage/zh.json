@@ -27,6 +27,7 @@
   "skins_guide_href": "/skins-and-plugins/",
   "skin_maker_href": "/typing-cat-skin-maker/",
   "plugin_guide_href": "/kurocat-plugin-guide/",
+  "gamepad_kb_guide_href": "/gamepad-and-keyboard-pet/",
   "skins_maker_link": "用猫咪照片一键做桌面打字猫皮肤教程",
   "open_source_guide_href": "/open-source-desktop-pet/",
   "changelog_href": "/changelog/",
@@ -192,6 +193,7 @@
   "foot_c2": "工坊与插件",
   "foot_skins_guide": "皮肤与插件指南",
   "foot_plugin_guide": "11 款插件全览与使用指南",
+  "foot_gamepad_kb_guide": "手柄与机械键盘指南",
   "foot_skin_maker": "照片一键做猫咪皮肤教程",
   "foot_ws": "在线皮肤工坊",
   "foot_plaza": "社区皮肤广场",
@@ -425,7 +427,7 @@
     },
     {
       "q": "装好后怎么快速换 145+ 款免费皮肤和配置 11 款官方插件？",
-      "a_html": "打开 <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">皮肤广场</a> 或 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">插件市场</a> 下载 <code>.kurocat</code>、<code>.kurokb</code> 或 <code>.kuroplugin</code> 文件，直接拖到桌面小猫身上松手即可生效，右键小猫可随时打开 v1.10.0 原生可视化「插件设置…」窗口调参或批量管理皮肤，完整玩法见 <a href=\"/skins-and-plugins/\">皮肤与插件指南</a>。",
+      "a_html": "打开 <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">皮肤广场</a> 或 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">插件市场</a> 下载 <code>.kurocat</code>、<code>.kurokb</code> 或 <code>.kuroplugin</code> 文件，直接拖到桌面小猫身上松手即可生效，右键小猫可随时打开 v1.10.0 原生可视化「插件设置…」窗口调参或批量管理皮肤，完整玩法见 <a href=\"/skins-and-plugins/\">皮肤与插件指南</a> 与 <a href=\"/gamepad-and-keyboard-pet/\">手柄与机械键盘皮肤指南</a>。",
       "a_plain": "打开皮肤广场（workshop.kurocat.cc/skins/）下载任意 .kurocat 皮肤或 .kurokb 键盘主题，或到插件市场（workshop.kurocat.cc/plugins/）下载番茄钟、密码捂眼、悬停半透等 11 款 .kuroplugin 插件，直接将文件拖到桌面小猫身上松手即可即时安装，右键小猫即可在 v1.10.0 原生可视化「插件设置…」弹窗随时调参或批量管理。"
     }
   ],

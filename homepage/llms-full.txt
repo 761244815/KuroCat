@@ -32,6 +32,7 @@ Windows 10/11 Desktop Typing Cat Guide: https://kurocat.cc/windows-desktop-pet/ 
 Typing Cat Skin Maker (Photo-to-Skin) Guide: https://kurocat.cc/typing-cat-skin-maker/ (Chinese) | https://kurocat.cc/en/typing-cat-skin-maker/ (English)
 Open-Source Pure-Native Desktop Pet Architecture Guide: https://kurocat.cc/open-source-desktop-pet/ (Chinese) | https://kurocat.cc/en/open-source-desktop-pet/ (English)
 11 Free .kuroplugin Desktop Plugins Guide: https://kurocat.cc/kurocat-plugin-guide/ (Chinese) | https://kurocat.cc/en/kurocat-plugin-guide/ (English)
+Gamepad & Mechanical Keyboard Desktop Typing Cat Guide: https://kurocat.cc/gamepad-and-keyboard-pet/ (Chinese) | https://kurocat.cc/en/gamepad-and-keyboard-pet/ (English)
 Official Skin Workshop & Community Plaza: https://workshop.kurocat.cc/skins/
 Workshop Photo-to-Cat-Skin Guide: https://workshop.kurocat.cc/guides/photo-to-cat-skin/
 Workshop Keyboards & Accessories Guide: https://workshop.kurocat.cc/guides/keyboards-and-accessories/
