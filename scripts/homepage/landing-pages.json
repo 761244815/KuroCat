@@ -74,7 +74,7 @@
     "kicker": "纯原生桌面宠物选型实测 · 基于 KuroCat {tag} ({date})",
     "h1": "轻量开源桌面宠物怎么选：Windows / macOS / Linux / 统信 UOS 原生打字猫体验",
     "lead_html": "想要一只常驻屏幕角落、写代码或打游戏时同步拍键盘、又不拖慢电脑的桌面宠物？本指南从<strong>安装包体积、输入响应、跨平台覆盖、隐私安全与自定义生态</strong> 5 个硬指标，完整拆解纯原生 MIT 开源打字猫 <strong>KuroCat {tag}</strong> 在四类系统上的真实表现。",
-    "quick_answer_html": "<strong>核心选型结论：</strong>如果看重常驻低占用与隐私透明，优先选择不打包内置浏览器壳的纯原生开源桌宠。<strong>KuroCat {tag}</strong> 采用 Swift（macOS）、Win32 C++17（Windows）与 GTK3 Cairo（Linux / 统信 UOS）三端独立重写，Windows 单文件仅 <strong>{win_size_mb}（{win_size}）</strong>、macOS Universal <strong>{mac_size_mb}（{mac_size}）</strong>、Linux .deb <strong>{debarm_size}–{debamd_size}</strong>，所有按键仅在本机内存驱动动画，MIT 永久免费无广告，配套 145+ 免费皮肤与 11 款按需插件。",
+    "quick_answer_html": "<strong>核心选型结论：</strong>如果看重常驻低占用与隐私透明，优先选择不打包内置浏览器壳的纯原生开源桌宠。<strong>KuroCat {tag}</strong> 采用 Swift（macOS）、Win32 C++17（Windows）与 GTK3 Cairo（Linux / 统信 UOS）三端独立重写，Windows 单文件仅 <strong>{win_size_mb}（{win_size}）</strong>、macOS Universal <strong>{mac_size_mb}（{mac_size}）</strong>、Linux .deb <strong>{debarm_size}–{debamd_size}</strong>，所有按键仅在本机内存驱动动画，MIT 永久免费无广告，配套 146+ 免费皮肤与 11 款按需插件。",
     "toc_aria": "页面目录",
     "toc": [
       [
@@ -113,7 +113,7 @@
         "Linux / 统信 UOS / 麒麟原生 .deb"
       ],
       [
-        "145+ / 11",
+        "146+ / 11",
         "免费社区皮肤 & 按需 .kuroplugin 插件"
       ]
     ],
@@ -230,7 +230,7 @@
       },
       {
         "id": "customization",
-        "h2": "4. 把自家真猫搬上屏幕：145+ 免费皮肤与 11 款按需插件",
+        "h2": "4. 把自家真猫搬上屏幕：146+ 免费皮肤与 11 款按需插件",
         "p_html": "所有皮肤与扩展均永久免费、无需登录或付费解锁：",
         "cards": [
           {
@@ -240,7 +240,7 @@
           },
           {
             "tag": "社区广场 & 批量管理",
-            "h3": "145+ 免费皮肤、45+ 机械键盘与 11 款插件",
+            "h3": "146+ 免费皮肤、46+ 机械键盘与 11 款插件",
             "p_html": "直接逛 <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">皮肤广场</a> 与 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">插件市场</a>（10 款支持网页拖拽试玩），单次最多拖入 16 个文件，随时在设置里搜索批量管理，详见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>。"
           }
         ],
@@ -251,7 +251,7 @@
             "primary"
           ],
           [
-            "浏览 145+ 免费皮肤",
+            "浏览 146+ 免费皮肤",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
@@ -276,7 +276,7 @@
       ],
       [
         "KuroCat 完全免费吗？会有广告或收费皮肤吗？",
-        "完全免费且无广告。KuroCat 客户端代码采用 MIT 协议开源，全部 145+ 社区猫咪皮肤、140+ 配饰、45+ 键盘主题与 11 款官方插件均免费使用，官方北京源站直链与 GitHub Releases 均可免登录下载。"
+        "完全免费且无广告。KuroCat 客户端代码采用 MIT 协议开源，全部 146+ 社区猫咪皮肤、140+ 配饰、46+ 键盘主题与 11 款官方插件均免费使用，官方北京源站直链与 GitHub Releases 均可免登录下载。"
       ],
       [
         "在公司电脑（Windows 或统信 UOS）上没有管理员权限可以装吗？",
@@ -362,9 +362,9 @@
     ],
     "site_name": "KuroCat Official Website",
     "title": "143+ Free Custom Cat & Bongo Cat Skins | KuroCat Workshop",
-    "desc": "Download 145+ free custom desktop cat & Bongo Cat-style skins, 140+ accessories & 45+ keyboards. Turn your cat photo into a .kurocat skin with drag-and-drop.",
+    "desc": "Download 146+ free custom desktop cat & Bongo Cat-style skins, 140+ accessories & 46+ keyboards. Turn your cat photo into a .kurocat skin with drag-and-drop.",
     "keywords": "bongo cat skin,bongo cat skins download,custom desktop cat skins,desktop cat skins,kurocat skins,custom typing cat skin,65% mechanical keyboard skin,kurocat workshop",
-    "og_alt": "145+ free custom desktop cat skins, accessories and 65% mechanical keyboard themes in KuroCat Skin Workshop",
+    "og_alt": "146+ free custom desktop cat skins, accessories and 65% mechanical keyboard themes in KuroCat Skin Workshop",
     "home_href": "/en/",
     "security_href": "/en/security/",
     "brand_aria": "Back to KuroCat Official Website",
@@ -413,8 +413,8 @@
       ]
     ],
     "kicker": "100% Free Community Catalog · Updated for KuroCat {tag}",
-    "h1": "145+ Free Custom Desktop Cat Skins, Accessories & 65% Keyboard Themes",
-    "lead_html": "Looking for custom <strong>Bongo Cat-style typing cat skins</strong> without editing raw PNG sprite sheets by hand? <strong>KuroCat</strong> pairs a tiny native desktop cat ({win_size_mb} Windows / {mac_size_mb} macOS / Linux) with <strong>145+ free <code>.kurocat</code> skins</strong>, <strong>140+ 2.5D accessories</strong>, <strong>45+ <code>.kurokb</code> keyboard themes</strong>, and a browser-based photo-to-skin workshop.",
+    "h1": "146+ Free Custom Desktop Cat Skins, Accessories & 65% Keyboard Themes",
+    "lead_html": "Looking for custom <strong>Bongo Cat-style typing cat skins</strong> without editing raw PNG sprite sheets by hand? <strong>KuroCat</strong> pairs a tiny native desktop cat ({win_size_mb} Windows / {mac_size_mb} macOS / Linux) with <strong>146+ free <code>.kurocat</code> skins</strong>, <strong>140+ 2.5D accessories</strong>, <strong>46+ <code>.kurokb</code> keyboard themes</strong>, and a browser-based photo-to-skin workshop.",
     "quick_answer_html": "<strong>Quick Start:</strong> Install <a href=\"/en/download/\">KuroCat {tag}</a> (free, MIT open source), download any <code>.kurocat</code> cat skin or <code>.kurokb</code> keyboard theme from <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">workshop.kurocat.cc</a>, and <strong>drag and drop it straight onto your desktop cat</strong> — it activates immediately with Head-Bump Skin Swap. Want your own real cat? Upload a photo in the online Skin Workshop to sample colors automatically.",
     "toc_aria": "Table of contents",
     "toc": [
@@ -442,7 +442,7 @@
     "stats_aria": "KuroCat skin catalog highlights",
     "stats": [
       [
-        "145+",
+        "146+",
         "Free community .kurocat cat skins"
       ],
       [
@@ -450,7 +450,7 @@
         "2.5D hats, glasses, bows & props"
       ],
       [
-        "45+",
+        "46+",
         "Custom .kurokb 65% keyboard themes"
       ],
       [
@@ -460,7 +460,7 @@
     ],
     "howto": {
       "name": "How to Download or Create Custom Desktop Cat Skins for KuroCat",
-      "description": "Download 145+ free custom cat skins or turn a photo of your own cat into a .kurocat skin and install it by drag-and-drop on Windows, macOS, or Linux.",
+      "description": "Download 146+ free custom cat skins or turn a photo of your own cat into a .kurocat skin and install it by drag-and-drop on Windows, macOS, or Linux.",
       "totalTime": "PT3M",
       "tools": [
         "KuroCat {tag} (Windows / macOS / Linux)",
@@ -469,11 +469,11 @@
       "steps": [
         {
           "name": "Pick a free skin or upload a photo of your own cat",
-          "text": "Browse 145+ free .kurocat skins at https://workshop.kurocat.cc/skins/, or open the browser-based Skin Workshop to upload a photo of your cat and auto-sample coat, eye, belly, and paw colors."
+          "text": "Browse 146+ free .kurocat skins at https://workshop.kurocat.cc/skins/, or open the browser-based Skin Workshop to upload a photo of your cat and auto-sample coat, eye, belly, and paw colors."
         },
         {
           "name": "Customize coat markings, accessories, and keyboard theme",
-          "text": "Paint 2.5D bezier markings across head, ears, body, paws, and tail, attach from 140+ 2.5D accessories (crowns, glasses, bows, collars), and pair with any of 45+ .kurokb 65% mechanical keyboard themes."
+          "text": "Paint 2.5D bezier markings across head, ears, body, paws, and tail, attach from 140+ 2.5D accessories (crowns, glasses, bows, collars), and pair with any of 46+ .kurokb 65% mechanical keyboard themes."
         },
         {
           "name": "Drag and drop the .kurocat file straight onto KuroCat",
@@ -554,7 +554,7 @@
         ],
         "ctas": [
           [
-            "Browse All 145+ Free Skins →",
+            "Browse All 146+ Free Skins →",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
@@ -611,8 +611,8 @@
       },
       {
         "id": "keyboards",
-        "h2": "4. 45+ Custom 65% Mechanical Keyboard Themes & Marquee Backlight",
-        "p_html": "Your cat's desk is customizable too. Browse <strong>45+ free <code>.kurokb</code> keyboard themes</strong> (retro DMG, matcha latte, sakura milk, cyber vapor, comic grey), read the <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>, and enable the 4-mode keyboard marquee backlight sweep right inside <strong>Settings → Appearance &amp; Sound</strong>. Want to stream your custom cat? Follow our <a href=\"/en/obs-guide/\">OBS Transparent Cat Overlay Guide</a>.",
+        "h2": "4. 46+ Custom 65% Mechanical Keyboard Themes & Marquee Backlight",
+        "p_html": "Your cat's desk is customizable too. Browse <strong>46+ free <code>.kurokb</code> keyboard themes</strong> (retro DMG, matcha latte, sakura milk, cyber vapor, comic grey), read the <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>, and enable the 4-mode keyboard marquee backlight sweep right inside <strong>Settings → Appearance &amp; Sound</strong>. Want to stream your custom cat? Follow our <a href=\"/en/obs-guide/\">OBS Transparent Cat Overlay Guide</a>.",
         "ctas": [
           [
             "Open Skin Workshop (Photo-to-Skin)",
@@ -625,7 +625,7 @@
             "alt"
           ],
           [
-            "Browse 45+ Keyboard Themes",
+            "Browse 46+ Keyboard Themes",
             "https://workshop.kurocat.cc/#keyboards",
             "alt"
           ],
@@ -650,8 +650,8 @@
     "faq_h": "5. Custom Desktop Cat & Bongo Cat Skins FAQ",
     "faq": [
       [
-        "Are all 145+ KuroCat custom cat skins and keyboard themes really free?",
-        "Yes. Every .kurocat cat skin, 140+ accessory, 45+ .kurokb keyboard theme, and all 11 official .kuroplugin extensions on workshop.kurocat.cc are 100% free with zero paywalls, no accounts, and no ads."
+        "Are all 146+ KuroCat custom cat skins and keyboard themes really free?",
+        "Yes. Every .kurocat cat skin, 140+ accessory, 46+ .kurokb keyboard theme, and all 11 official .kuroplugin extensions on workshop.kurocat.cc are 100% free with zero paywalls, no accounts, and no ads."
       ],
       [
         "How do I install a downloaded .kurocat skin on Windows, macOS, or Linux?",
@@ -848,7 +848,7 @@
         "Linux/UOS 内置 udev uaccess 免 root 监听"
       ],
       [
-        "145+ / 11",
+        "146+ / 11",
         "免费皮肤与 .kuroplugin 官方扩展"
       ]
     ],
@@ -958,7 +958,7 @@
       {
         "id": "skins-paths",
         "h2": "4. 自定义照片皮肤、11 款插件与本地数据保存路径",
-        "p_html": "所有 <strong>145+ 款社区皮肤</strong>、<strong>140+ 配饰</strong>、<strong>45+ 机械键盘主题</strong>与 <strong>11 款官方插件</strong>全部永久免费，直接把下载好的 <code>.kurocat</code> / <code>.kurokb</code> / <code>.kuroplugin</code> 拖到小猫身上即可生效（单批最多 16 个文件）。想把自家真猫做成桌宠？可直接查看 <a href=\"/typing-cat-skin-maker/\">用猫咪照片一键做桌面打字猫皮肤教程</a>，或阅读工坊 <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">用自家猫咪照片制作 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">65% 机械键盘主题与 140+ 配饰指南</a>。 若需配置 Xbox / PlayStation / Switch 游戏手柄联动、45+ 款 <code>.kurokb</code> 机械键盘皮肤、4 模式跑马灯流光与尾巴打字开关，可直达 <a href=\"/gamepad-and-keyboard-pet/\"><strong>手柄与机械键盘桌面打字猫指南</strong></a>。",
+        "p_html": "所有 <strong>146+ 款社区皮肤</strong>、<strong>140+ 配饰</strong>、<strong>46+ 机械键盘主题</strong>与 <strong>11 款官方插件</strong>全部永久免费，直接把下载好的 <code>.kurocat</code> / <code>.kurokb</code> / <code>.kuroplugin</code> 拖到小猫身上即可生效（单批最多 16 个文件）。想把自家真猫做成桌宠？可直接查看 <a href=\"/typing-cat-skin-maker/\">用猫咪照片一键做桌面打字猫皮肤教程</a>，或阅读工坊 <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">用自家猫咪照片制作 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">65% 机械键盘主题与 140+ 配饰指南</a>。 若需配置 Xbox / PlayStation / Switch 游戏手柄联动、46+ 款 <code>.kurokb</code> 机械键盘皮肤、4 模式跑马灯流光与尾巴打字开关，可直达 <a href=\"/gamepad-and-keyboard-pet/\"><strong>手柄与机械键盘桌面打字猫指南</strong></a>。",
         "table": {
           "headers": [
             "操作系统",
@@ -988,6 +988,11 @@
             "阅读皮肤与插件完全指南",
             "/skins-and-plugins/",
             "primary"
+          ],
+          [
+            "写代码与办公轻量桌宠指南",
+            "/desktop-pet-for-coding/",
+            "alt"
           ],
           [
             "11 款 .kuroplugin 插件全览指南",
@@ -1036,7 +1041,7 @@
     "faq": [
       [
         "KuroCat 完全免费且开源吗？有内购、广告或强制登录吗？",
-        "KuroCat 采用标准 MIT 协议开源，客户端软件以及工坊内的 145+ 社区皮肤、140+ 配饰、45+ 机械键盘配色与 11 款官方插件全部 100% 免费，零广告、零内购、无需注册登录。"
+        "KuroCat 采用标准 MIT 协议开源，客户端软件以及工坊内的 146+ 社区皮肤、140+ 配饰、46+ 机械键盘配色与 11 款官方插件全部 100% 免费，零广告、零内购、无需注册登录。"
       ],
       [
         "KuroCat 会记录我的打字内容或上传隐私数据吗？",
@@ -1091,6 +1096,10 @@
       [
         "手柄与机械键盘指南",
         "/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "写代码与办公轻量桌宠指南",
+        "/desktop-pet-for-coding/"
       ],
       [
         "轻量桌宠选型指南",
@@ -1269,7 +1278,7 @@
         "Rootless evdev + udev uaccess on Linux"
       ],
       [
-        "145+ / 11",
+        "146+ / 11",
         "Free community skins & official .kuroplugin add-ons"
       ]
     ],
@@ -1379,7 +1388,7 @@
       {
         "id": "skins-paths",
         "h2": "4. Custom Photo Skins, 11 Official Plugins & Local Backup Paths",
-        "p_html": "All <strong>145+ community skins</strong>, <strong>140+ accessories</strong>, <strong>45+ 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> are completely free. Drag and drop up to 16 files straight onto your desktop cat to install. Want to turn your own cat photo into a skin? Read our <a href=\"/en/typing-cat-skin-maker/\">Typing Cat Skin Maker Guide</a>, or check out the Workshop <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Guide</a> and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>. For Xbox / PlayStation / Switch gamepad sync, 45+ free <code>.kurokb</code> mechanical keyboard skins, 4-mode RGB marquee lighting, and tail-typing toggles, see our <a href=\"/en/gamepad-and-keyboard-pet/\"><strong>Gamepad &amp; Mechanical Keyboard Pet Guide</strong></a>.",
+        "p_html": "All <strong>146+ community skins</strong>, <strong>140+ accessories</strong>, <strong>46+ 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> are completely free. Drag and drop up to 16 files straight onto your desktop cat to install. Want to turn your own cat photo into a skin? Read our <a href=\"/en/typing-cat-skin-maker/\">Typing Cat Skin Maker Guide</a>, or check out the Workshop <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Guide</a> and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>. For Xbox / PlayStation / Switch gamepad sync, 46+ free <code>.kurokb</code> mechanical keyboard skins, 4-mode RGB marquee lighting, and tail-typing toggles, see our <a href=\"/en/gamepad-and-keyboard-pet/\"><strong>Gamepad &amp; Mechanical Keyboard Pet Guide</strong></a>.",
         "table": {
           "headers": [
             "Operating System",
@@ -1411,6 +1420,11 @@
             "primary"
           ],
           [
+            "Desktop Pet for Coding & Office Guide",
+            "/en/desktop-pet-for-coding/",
+            "alt"
+          ],
+          [
             "11 Free .kuroplugin Plugins Guide",
             "/en/kurocat-plugin-guide/",
             "alt"
@@ -1431,7 +1445,7 @@
             "alt"
           ],
           [
-            "145+ Custom Cat Skins",
+            "146+ Custom Cat Skins",
             "/en/custom-cat-skins/",
             "alt"
           ],
@@ -1457,7 +1471,7 @@
     "faq": [
       [
         "Is KuroCat completely free and open source? Are there ads or paid skins?",
-        "Yes. KuroCat is 100% free and MIT open source. Every built-in feature plus all 145+ community skins, 140+ accessories, 45+ keyboard themes, and 11 official .kuroplugin extensions are free with zero ads, paywalls, or account requirements."
+        "Yes. KuroCat is 100% free and MIT open source. Every built-in feature plus all 146+ community skins, 140+ accessories, 46+ keyboard themes, and 11 official .kuroplugin extensions are free with zero ads, paywalls, or account requirements."
       ],
       [
         "Does KuroCat log keystrokes or send any input data over the internet?",
@@ -1514,7 +1528,11 @@
         "/en/gamepad-and-keyboard-pet/"
       ],
       [
-        "145+ Custom Cat Skins",
+        "Desktop Pet for Coding Guide",
+        "/en/desktop-pet-for-coding/"
+      ],
+      [
+        "146+ Custom Cat Skins",
         "/en/custom-cat-skins/"
       ],
       [
@@ -1650,8 +1668,8 @@
     ],
     "kicker": "Linux & 纯 Wayland 专项安装与权限指南 · KuroCat {tag} ({date})",
     "h1": "Linux 与纯 Wayland 原生桌面打字猫完整安装与权限指南",
-    "lead_html": "在 Ubuntu、Fedora、Arch、GNOME、KDE Plasma、Hyprland、Sway 或统信 UOS / 银河麒麟上寻找一款<strong>不依赖浏览器内核、体积极小且在纯 Wayland 下也能实时跟手敲键盘</strong>的开源桌面宠物？本指南实事求是拆解 <strong>KuroCat {tag}</strong>（C++17 + GTK3 + Cairo，<code>.deb</code> 仅 <strong>{debarm_size}–{debamd_size}</strong>）在 X11 与纯 Wayland 下的输入原理、最小权限授权、各合成器适配细节与本地零联网隐私边界。",
-    "quick_answer_html": "<strong>核心速查：</strong>KuroCat Linux 版不打包浏览器运行库，<code>.deb</code> 仅 <strong>{debarm_size}–{debamd_size}</strong>、免 sudo <code>.tar.gz</code> 仅 <strong>{tararm_size}–{taramd_size}</strong>（基于 Debian 10 <code>glibc 2.28</code>，原生覆盖 <code>x86_64</code> 与 <code>ARM64</code>）。<strong>X11 会话</strong>通过 <code>XInput2</code> 开箱即用；<strong>纯 Wayland 会话</strong>自 v1.8.0 起通过内核只读 <code>evdev</code>（<code>/dev/input/event*</code>）+ 最小会话级 <code>udev uaccess</code> 规则实现免 root 全局键鼠监听——安装 <code>.deb</code> 自动部署规则，注销重登一次即可生效；使用 <code>.tar.gz</code> 或 Arch/Fedora 可执行 <code>bash install.sh --with-input-access</code> 或一次性加入 <code>input</code> 用户组。",
+    "lead_html": "在 Ubuntu、Fedora、Arch、GNOME、KDE Plasma、Hyprland、Sway 或统信 UOS / 银河麒麟上寻找一款<strong>纯原生 C++17 + GTK3 + Cairo（零 Electron、零 Tauri、零 WebKitGTK、零内置 Chromium 浏览器运行时）且在纯 Wayland 下实时跟手敲键盘</strong>的开源桌面宠物？本指南实事求是拆解 <strong>KuroCat {tag}</strong>（Linux <code>.deb</code> 仅 <strong>{debarm_size}–{debamd_size}</strong>，同源跨端 Windows Win32 C++17 + GDI+ <code>{win_size_mb}</code> / macOS Swift + CoreGraphics <code>{mac_size_mb}</code>）在 X11 与纯 Wayland 下的输入原理、最小权限授权、各合成器适配细节与本地零联网隐私边界。",
+    "quick_answer_html": "<strong>纯原生技术栈与权限速查：</strong>KuroCat（<code>kurocat.cc</code> / <code>chanke17/KuroCat</code>）是 <strong>100% 纯原生底层架构</strong>——Linux 采用 <strong>C++17 + GTK3 + Cairo</strong>（<code>.deb</code> 仅 <strong>{debarm_size}–{debamd_size}</strong>，免 sudo <code>.tar.gz</code> 仅 <strong>{tararm_size}–{taramd_size}</strong>，连插件浮层也用 Cairo 原生绘制），Windows 采用 <strong>Win32 C++17 + GDI+</strong>（单文件 <code>{win_size_mb}</code>），macOS 采用 <strong>Swift + AppKit + CoreGraphics</strong>（Universal 通用包 <code>{mac_size_mb}</code>，仅启用可选富交互插件时按需调用零依赖系统 <code>WKWebView</code>）——<strong>全平台零 Electron、零 Tauri、零内置浏览器/Chromium 运行时</strong>。在 Linux 上，<strong>X11 会话</strong>通过 <code>XInput2</code> 开箱即用；<strong>纯 Wayland 会话</strong>自 v1.8.0 起通过内核只读 <code>evdev</code>（<code>/dev/input/event*</code>）+ 最小会话级 <code>udev uaccess</code> 规则实现免 root 全局键鼠监听——安装 <code>.deb</code> 自动部署规则，注销重登一次即可生效；使用 <code>.tar.gz</code> 或 Arch/Fedora 可执行 <code>bash install.sh --with-input-access</code> 或一次性加入 <code>input</code> 用户组。",
     "toc_aria": "页面目录",
     "toc": [
       [
@@ -1679,7 +1697,7 @@
     "stats": [
       [
         "{debarm_size}–{debamd_size}",
-        "原生 GTK3/Cairo .deb（x86_64 & ARM64）"
+        "纯原生 GTK3 + Cairo .deb（零 Electron/Tauri）"
       ],
       [
         "{tararm_size}–{taramd_size}",
@@ -1690,8 +1708,8 @@
         "最小会话级 udev ACL · 零 setuid 零 0666"
       ],
       [
-        "145+ / 11",
-        "免费社区皮肤 & 原生 GTK 可视化插件设置"
+        "146+ / 46+ / 11",
+        "免费社区皮肤 / 键盘皮肤 & 原生 GTK 插件设置"
       ]
     ],
     "howto": {
@@ -1837,7 +1855,7 @@
         "list_type": "ul",
         "items": [
           "<strong>v1.10.0 Linux 同步新特性：</strong>原生 GTK 主从分栏「插件设置与管理」可视化窗口（11 款 <code>.kuroplugin</code> 实时热重载）、一键「游戏模式」（始终握鼠标 + 锁定视线居中 + 静音呼噜，退出还原）、听歌/全屏游戏自动静音呼噜、75%–200% 键盘悬浮气泡字号缩放与 4 档自动瞌睡延迟。",
-          "<strong>自定义皮肤与工坊直达：</strong>所有 <strong>145+ 款免费社区皮肤</strong>、140+ 配饰与 45+ 机械键盘主题全部三端通用，直接拖进小猫窗口即刻生效，保存在 <code>~/.local/share/kurocat/skins/</code> 升级不丢失。详见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>、<a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">传猫照做 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">机械键盘与 140+ 配饰搭配指南</a>。"
+          "<strong>自定义皮肤与工坊直达：</strong>所有 <strong>146+ 款免费社区皮肤</strong>、140+ 配饰与 46+ 机械键盘主题全部三端通用，直接拖进小猫窗口即刻生效，保存在 <code>~/.local/share/kurocat/skins/</code> 升级不丢失。详见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>、<a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">传猫照做 2.5D 皮肤教程</a> 与 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">机械键盘与 140+ 配饰搭配指南</a>。"
         ],
         "ctas": [
           [
@@ -1900,6 +1918,10 @@
     "faq_h": "5. Linux 与纯 Wayland 桌面宠物常见问题 FAQ",
     "faq": [
       [
+        "KuroCat 的 Linux Wayland 版是用 Electron 或 Tauri 打包的吗？三端真实技术栈是什么？",
+        "都不是。KuroCat（kurocat.cc / chanke17/KuroCat）全程不使用 Electron、不使用 Tauri、不内置任何 Chromium/浏览器运行时：Linux 版采用纯原生 C++17 + GTK3 + Cairo（x86_64/ARM64 .deb 仅 448–513 KB，零 WebKitGTK，连插件浮层也用 Cairo 绘制），通过 X11 XInput2 与纯 Wayland 只读 evdev / udev uaccess 响应全局输入；Windows 版采用纯原生 Win32 C++17 + GDI+（1.69 MB 单文件 .exe，零 WebView2）；macOS 版采用纯原生 Swift + AppKit + CoreGraphics（2.11 MB Universal .zip，仅在用户启用可选富交互 .kuroplugin 插件时按需创建系统零依赖 WKWebView）。"
+      ],
+      [
         "KuroCat 在纯 Wayland（GNOME / KDE / Hyprland / Sway）下不需要 root 就能全局响应打字吗？",
         "可以。自 v1.8.0 起，KuroCat 在纯 Wayland 会话通过内核 evdev（/dev/input/event*）配合最小会话级 udev uaccess 规则（99-kurocat-input-uaccess.rules）实现免 root 全局键鼠监听。安装官方 .deb 会自动部署规则，注销重登即可生效；Arch、Fedora 或 .tar.gz 用户运行 bash install.sh --with-input-access 或执行一次 sudo usermod -aG input $USER 并注销重登即可。"
       ],
@@ -1921,7 +1943,7 @@
       ],
       [
         "Linux 版体积有多大？需要额外安装 Electron、Qt 或 WebKit2GTK 吗？",
-        "不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 145+ 免费皮肤与 11 款插件。"
+        "不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 146+ 免费皮肤与 11 款插件。"
       ]
     ],
     "footer_links": [
@@ -1940,6 +1962,10 @@
       [
         "轻量桌宠选型指南",
         "/desktop-pet-guide/"
+      ],
+      [
+        "写代码与办公轻量桌宠指南",
+        "/desktop-pet-for-coding/"
       ],
       [
         "开源纯原生桌宠架构指南",
@@ -2062,8 +2088,8 @@
     ],
     "kicker": "Native Linux & Pure Wayland Setup Guide · KuroCat {tag} ({date})",
     "h1": "Native Linux & Pure Wayland Desktop Typing Cat: Complete Setup & Permissions Guide",
-    "lead_html": "Looking for a tiny, MIT open-source <strong>Linux &amp; Wayland desktop pet</strong> that reacts to every keystroke without bundling Electron or a heavy web runtime? This guide explains how <strong>KuroCat {tag}</strong> (pure C++17 + GTK3 + Cairo, <strong>{debarm_size}–{debamd_size}</strong> <code>.deb</code>) handles X11 vs pure Wayland <code>evdev</code> / <code>udev uaccess</code> permissions, compositor behavior across GNOME, KDE Plasma, Hyprland, Sway, UnionTech UOS &amp; Kylin, and local zero-network privacy.",
-    "quick_answer_html": "<strong>Quick Summary:</strong> KuroCat for Linux ships as a <strong>{debarm_size}–{debamd_size} <code>.deb</code></strong> or no-sudo <strong>{tararm_size}–{taramd_size} <code>.tar.gz</code></strong> (Debian 10 <code>glibc 2.28</code> baseline, native <code>x86_64</code> &amp; <code>ARM64</code>). On <strong>X11</strong>, global typing works immediately via <code>XInput2</code>. On <strong>pure Wayland</strong>, KuroCat (since v1.8.0) reads kernel <code>/dev/input/event*</code> passively via read-only <code>evdev</code> using a minimal session-scoped <code>udev uaccess</code> rule (installed automatically by the <code>.deb</code>, or via <code>bash install.sh --with-input-access</code> / <code>sudo usermod -aG input $USER</code> on Arch, Fedora, or <code>.tar.gz</code>).",
+    "lead_html": "Looking for a tiny, MIT open-source <strong>Linux &amp; pure Wayland desktop pet</strong> built in <strong>pure native C++17 + GTK3 + Cairo — with zero Electron, zero Tauri, zero WebKitGTK, and zero bundled Chromium/browser runtime</strong>? This guide explains how <strong>KuroCat {tag}</strong> (Linux <code>.deb</code> <strong>{debarm_size}–{debamd_size}</strong>, alongside native Windows Win32 C++17 + GDI+ <code>{win_size_mb}</code> and macOS Swift + CoreGraphics <code>{mac_size_mb}</code> builds) handles X11 vs pure Wayland <code>evdev</code> / <code>udev uaccess</code> permissions, compositor behavior across GNOME, KDE Plasma, Hyprland, Sway, UnionTech UOS &amp; Kylin, and local zero-network privacy.",
+    "quick_answer_html": "<strong>Pure-Native Stack &amp; Wayland Summary:</strong> KuroCat (<code>kurocat.cc</code> / <code>chanke17/KuroCat</code>) is built directly against OS-native APIs with <strong>zero Electron, zero Tauri, and zero bundled browser/Chromium runtime</strong>: <strong>C++17 + GTK3 + Cairo</strong> on Linux (<strong>{debarm_size}–{debamd_size} <code>.deb</code></strong> / <strong>{tararm_size}–{taramd_size} <code>.tar.gz</code></strong>, zero WebKitGTK — even plugin overlays draw natively in Cairo), <strong>Win32 C++17 + GDI+</strong> on Windows (<strong>{win_size_mb} single <code>.exe</code></strong>, zero WebView2), and <strong>Swift + AppKit + CoreGraphics</strong> on macOS (<strong>{mac_size_mb} Universal <code>.zip</code></strong>; zero-dependency system <code>WKWebView</code> is instantiated only on demand when an optional rich-overlay <code>.kuroplugin</code> is enabled). On <strong>X11</strong>, global typing works immediately via <code>XInput2</code>; on <strong>pure Wayland</strong>, KuroCat (since v1.8.0) reads kernel <code>/dev/input/event*</code> passively via read-only <code>evdev</code> using a minimal session-scoped <code>udev uaccess</code> rule.",
     "toc_aria": "Table of contents",
     "toc": [
       [
@@ -2091,7 +2117,7 @@
     "stats": [
       [
         "{debarm_size}–{debamd_size}",
-        "Pure GTK3/Cairo .deb (x86_64 & ARM64)"
+        "Pure GTK3 + Cairo .deb (Zero Electron/Tauri)"
       ],
       [
         "{tararm_size}–{taramd_size}",
@@ -2102,8 +2128,8 @@
         "Session-scoped ACL · no setuid, no 0666"
       ],
       [
-        "145+ / 11",
-        "Free skins & native GTK visual Plugin Settings"
+        "146+ / 46+ / 11",
+        "Free skins / keyboards & native GTK plugins"
       ]
     ],
     "howto": {
@@ -2249,11 +2275,11 @@
         "list_type": "ul",
         "items": [
           "<strong>KuroCat {tag} native Linux upgrades:</strong> Built-in GTK master-detail <strong>Plugin Settings…</strong> dialog for all 11 <code>.kuroplugin</code> add-ons with live hot-reload, one-click <strong>Game Mode</strong> (Always Hold Mouse + Lock Eyes Center + Mute Purr), auto-mute purr on MPRIS music or fullscreen apps, 75%–200% floating key badge scaling, and 4-tier auto-sleep delay.",
-          "<strong>145+ free skins &amp; Workshop guides:</strong> Drop any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> straight onto the cat (stored in <code>~/.local/share/kurocat/skins/</code> across updates). Explore our <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>, <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Tutorial</a>, and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>."
+          "<strong>146+ free skins &amp; Workshop guides:</strong> Drop any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> straight onto the cat (stored in <code>~/.local/share/kurocat/skins/</code> across updates). Explore our <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>, <a href=\"https://workshop.kurocat.cc/guides/photo-to-cat-skin/\" target=\"_blank\" rel=\"noopener\">Photo-to-Cat-Skin Tutorial</a>, and <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\">Keyboards &amp; 140+ Accessories Guide</a>."
         ],
         "ctas": [
           [
-            "Explore 145+ Skins & 11 Plugins",
+            "Explore 146+ Skins & 11 Plugins",
             "/en/skins-and-plugins/",
             "amber"
           ],
@@ -2297,7 +2323,7 @@
             "primary"
           ],
           [
-            "145+ Custom Cat Skins",
+            "146+ Custom Cat Skins",
             "/en/custom-cat-skins/",
             "alt"
           ],
@@ -2311,6 +2337,10 @@
     ],
     "faq_h": "5. Linux & Pure Wayland Desktop Pet FAQ",
     "faq": [
+      [
+        "Is KuroCat for Linux Wayland built with Electron or Tauri? What is its exact native stack?",
+        "Neither. KuroCat (kurocat.cc / chanke17/KuroCat) uses zero Electron, zero Tauri, and zero bundled Chromium/browser runtime across every OS: Linux is pure C++17 + GTK3 + Cairo (448–513 KB .deb, zero WebKitGTK, with native Cairo plugin overlays and XInput2 / rootless Wayland evdev + udev uaccess input); Windows is pure Win32 C++17 + GDI+ (1.69 MB single .exe, zero WebView2); macOS is pure Swift + AppKit + CoreGraphics (2.11 MB Universal .zip, instantiating zero-dependency system WKWebView only on demand when an optional rich-overlay .kuroplugin is enabled)."
+      ],
       [
         "Can KuroCat track global typing on pure Wayland (GNOME, KDE, Hyprland, Sway) without running as root?",
         "Yes. Since v1.8.0, KuroCat supports rootless global key and mouse tracking on pure Wayland via read-only kernel evdev (/dev/input/event*) paired with a minimal session-scoped udev uaccess rule (99-kurocat-input-uaccess.rules). Installing the .deb deploys this automatically; Arch, Fedora, or .tar.gz users can run bash install.sh --with-input-access or sudo usermod -aG input $USER once and re-login."
@@ -2333,7 +2363,7 @@
       ],
       [
         "How big is the Linux build, and does it need Electron, Qt, or WebKit2GTK?",
-        "No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 145+ free skins and 11 plugins."
+        "No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 146+ free skins and 11 plugins."
       ]
     ],
     "footer_links": [
@@ -2350,8 +2380,12 @@
         "/en/linux-guide/"
       ],
       [
-        "145+ Custom Cat Skins",
+        "146+ Custom Cat Skins",
         "/en/custom-cat-skins/"
+      ],
+      [
+        "Desktop Pet for Coding Guide",
+        "/en/desktop-pet-for-coding/"
       ],
       [
         "Open-Source Native Pet Guide",
@@ -2419,7 +2453,7 @@
     ],
     "site_name": "KuroCat 官网",
     "title": "Windows 10/11 免费开源轻量桌面打字猫下载与排障指南 | KuroCat",
-    "desc": "KuroCat v1.10.0 Windows 10/11 纯原生打字猫桌宠指南（MIT 免费）：1.69 MB 单文件 .exe / 853 KB 免安装 .zip，零 Electron/WebView2，含 SHA-256 校验、SmartScreen 放行、多屏 DPI、游戏模式、145+ 皮肤与 11 插件。",
+    "desc": "KuroCat v1.10.0 Windows 10/11 纯原生打字猫桌宠指南（MIT 免费）：1.69 MB 单文件 .exe / 853 KB 免安装 .zip，零 Electron/WebView2，含 SHA-256 校验、SmartScreen 放行、多屏 DPI、游戏模式、146+ 皮肤与 11 插件。",
     "keywords": "Windows桌面宠物,Windows11桌宠,Windows10桌宠,免费开源桌面打字猫,轻量单文件桌宠,免安装绿色桌宠,Windows SmartScreen放行,SHA256校验,KuroCat Windows,游戏模式桌宠",
     "og_alt": "KuroCat Windows 10/11 免费开源 1.69 MB 纯原生桌面打字猫下载与排障指南",
     "home_href": "/",
@@ -2470,7 +2504,7 @@
     ],
     "kicker": "Windows 10 / 11 纯原生打字猫完全指南 · 基于 KuroCat {tag} ({date})",
     "h1": "Windows 10/11 免费开源轻量桌面打字猫：1.69 MB 单文件下载与排障指南",
-    "lead_html": "在 Windows 10/11 上寻找一只不装 Electron、不拉 WebView2、双击即用且长期常驻不卡顿的免费开源桌面打字猫？本指南汇总 <strong>KuroCat {tag}</strong> Windows 纯原生版（Win32 C++17 + GDI+）的 <strong>{win_size_mb} 单文件 <code>.exe</code></strong> 与 <strong>853 KB 绿色免安装 <code>.zip</code></strong> 直下入口、<code>SHA256SUMS.txt</code> 核验命令、SmartScreen / 杀软误报处理、多屏高 DPI 与开机自启、一键游戏模式、145+ 皮肤与 11 款插件拖拽导入以及零联网隐私边界。",
+    "lead_html": "在 Windows 10/11 上寻找一只不装 Electron、不拉 WebView2、双击即用且长期常驻不卡顿的免费开源桌面打字猫？本指南汇总 <strong>KuroCat {tag}</strong> Windows 纯原生版（Win32 C++17 + GDI+）的 <strong>{win_size_mb} 单文件 <code>.exe</code></strong> 与 <strong>853 KB 绿色免安装 <code>.zip</code></strong> 直下入口、<code>SHA256SUMS.txt</code> 核验命令、SmartScreen / 杀软误报处理、多屏高 DPI 与开机自启、一键游戏模式、146+ 皮肤与 11 款插件拖拽导入以及零联网隐私边界。",
     "quick_answer_html": "<strong>核心速览：</strong>KuroCat {tag} Windows 版完全采用原生 Win32 C++17 + GDI+ 编写，<strong>零 Electron、零 WebView2、零 VC++ 运行库依赖</strong>，兼容 Windows 7 SP1 到 Windows 11。官方提供 <strong>{win_size_mb}（{win_size}）单文件 <code>{win_file}</code></strong> 与 <strong>853 KB 绿色便携 <code>KuroCat-Windows-x64.zip</code></strong>，MIT 开源永久免费无广告。所有键鼠信号通过硬件层 <code>Raw Input</code> 仅在本机内存驱动动画，密码框自动闭眼，下载后核对官方 <code>SHA256SUMS.txt</code> 即可放心双击运行。",
     "toc_aria": "页面目录",
     "toc": [
@@ -2487,7 +2521,7 @@
         "#native-dpi-autostart"
       ],
       [
-        "04. 游戏模式、听歌静音与 145+ 皮肤插件",
+        "04. 游戏模式、听歌静音与 146+ 皮肤插件",
         "#gaming-skins-plugins"
       ],
       [
@@ -2510,7 +2544,7 @@
         "纯 Win32 C++17 + GDI+ · 零 Electron / WebView2"
       ],
       [
-        "145+ / 11",
+        "146+ / 11",
         "免费社区皮肤 & 原生可视化插件设置窗口"
       ],
       [
@@ -2666,19 +2700,19 @@
       },
       {
         "id": "gaming-skins-plugins",
-        "h2": "4. 游戏模式、听歌静音呼噜、145+ 皮肤与 11 款插件拖拽导入",
+        "h2": "4. 游戏模式、听歌静音呼噜、146+ 皮肤与 11 款插件拖拽导入",
         "p_html": "KuroCat {tag} 把 Windows 游戏、日常办公、绘画与直播场景的高频需求全部整合进了清爽的 3 页签设置窗：",
         "list_type": "ul",
         "items": [
           "<strong>全屏自动隐藏与一键「游戏模式」（v1.10.0）：</strong>看全屏视频或玩独占全屏游戏时可自动隐藏（开启 OBS 透明或绿幕直播捕获期间自动暂停隐藏，画面不断流）。右键或设置页一键开启<strong>「游戏模式」</strong>，临时联动「始终握鼠标 + 锁定视线居中 + 静音呼噜」，退出后自动原样恢复原有设置。",
           "<strong>听歌戴 2.5D 耳机 &amp; 听歌/游戏自动静音呼噜：</strong>通过 Windows 系统 <code>SMTC</code> 媒体会话与音频峰值精准识别网易云、QQ 音乐、Spotify 与浏览器音乐，自动戴上 2.5D 耳机随节拍点头；若开启了猫咪呼噜白噪音，v1.10.0 在放歌或全屏游戏时会自动平滑静音呼噜，结束后恢复，绝不篡改你的持久化开关。",
           "<strong>细节微调与 75%–200% 键帽气泡缩放：</strong>支持三态握鼠标（自动 / 始终 / 不握）、4 档自动瞌睡延迟（45 秒 / 3 分钟 / 5 分钟 / 从不）、全键无冲 3 键翘后脚 / 4 键摇尾巴、数位板压感笔自动切握笔姿态，以及 <code>75%–200%</code> 键盘悬浮气泡字号缩放。",
-          "<strong>145+ 款免费皮肤与 11 款官方插件拖拽即用：</strong>在 <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">皮肤工坊</a> 与 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">插件市场</a> 下载 <code>.kurocat</code> 猫咪皮肤、<code>.kurokb</code> 65% 机械键盘主题或 <code>.kuroplugin</code> 插件（番茄钟、密码捂眼、悬停半透、连击特效、大小写指示等），直接从资源管理器拖到小猫身上松手即刻生效，并在 v1.10.0 原生 Win32 <strong>「插件设置…」</strong>主从分栏弹窗里可视化调参热重载。",
+          "<strong>146+ 款免费皮肤与 11 款官方插件拖拽即用：</strong>在 <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">皮肤工坊</a> 与 <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">插件市场</a> 下载 <code>.kurocat</code> 猫咪皮肤、<code>.kurokb</code> 65% 机械键盘主题或 <code>.kuroplugin</code> 插件（番茄钟、密码捂眼、悬停半透、连击特效、大小写指示等），直接从资源管理器拖到小猫身上松手即刻生效，并在 v1.10.0 原生 Win32 <strong>「插件设置…」</strong>主从分栏弹窗里可视化调参热重载。",
           "<strong>本地用户数据目录清晰可备份：</strong>所有导入皮肤、键盘与插件独立保存在 <code>%APPDATA%\\KuroCat\\</code>（含 <code>skins\\</code>、<code>keyboards\\</code>、<code>plugins\\</code>），替换新版 <code>.exe</code> 升级不会清空你的收藏，也可在设置里点「批量管理…」一键搜索多选清理。"
         ],
         "ctas": [
           [
-            "浏览 145+ 款免费猫咪皮肤 ↗",
+            "浏览 146+ 款免费猫咪皮肤 ↗",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
@@ -2758,7 +2792,7 @@
       ],
       [
         "怎么用 Winget 安装 KuroCat？升级新版会丢掉我导入的皮肤和插件吗？",
-        "官方 Winget 清单（chanke17.KuroCat，Schema 1.28.0）已维护在主仓 packaging/winget/ 并提交至 microsoft/winget-pkgs#509185 审核中；正式合入前推荐直接使用官网高速直链。无论通过端内更新还是手动替换新版 .exe，你导入的 145+ 皮肤、键盘与 11 款插件都独立保存在 %APPDATA%\\KuroCat\\ 目录中，升级不会丢失。"
+        "官方 Winget 清单（chanke17.KuroCat，Schema 1.28.0）已维护在主仓 packaging/winget/ 并提交至 microsoft/winget-pkgs#509185 审核中；正式合入前推荐直接使用官网高速直链。无论通过端内更新还是手动替换新版 .exe，你导入的 146+ 皮肤、键盘与 11 款插件都独立保存在 %APPDATA%\\KuroCat\\ 目录中，升级不会丢失。"
       ]
     ],
     "footer_links": [
@@ -2848,7 +2882,7 @@
     ],
     "site_name": "KuroCat Official Website",
     "title": "Windows 10/11 Lightweight Open-Source Desktop Typing Cat Guide | KuroCat",
-    "desc": "KuroCat v1.10.0 for Windows 10/11 (MIT free): 1.69 MB portable .exe / 853 KB .zip, zero Electron or WebView2, SHA-256 & SmartScreen guide, multi-DPI, Game Mode, 145+ skins & 11 plugins.",
+    "desc": "KuroCat v1.10.0 for Windows 10/11 (MIT free): 1.69 MB portable .exe / 853 KB .zip, zero Electron or WebView2, SHA-256 & SmartScreen guide, multi-DPI, Game Mode, 146+ skins & 11 plugins.",
     "keywords": "Windows desktop pet,Windows 11 desktop pet,Windows 10 typing cat,lightweight open source desktop pet Windows,portable exe desktop cat,zero Electron desktop pet,Windows SmartScreen SHA256,KuroCat Windows,Game Mode desktop pet",
     "og_alt": "KuroCat Windows 10 and 11 free 1.69 MB open-source native desktop typing cat setup and troubleshooting guide",
     "home_href": "/en/",
@@ -2899,7 +2933,7 @@
     ],
     "kicker": "Native Windows 10 / 11 Desktop Typing Cat Guide · KuroCat {tag} ({date})",
     "h1": "Windows 10/11 Free Open-Source Desktop Typing Cat: 1.69 MB Portable Download & Troubleshooting Guide",
-    "lead_html": "Want a tiny, MIT open-source <strong>Windows 10/11 desktop typing cat</strong> without Electron, WebView2, or bloated installers? This guide covers <strong>KuroCat {tag}</strong> (pure Win32 C++17 + GDI+): direct links for the <strong>{win_size_mb} portable <code>.exe</code></strong> and <strong>853 KB <code>.zip</code></strong>, exact <code>SHA256SUMS.txt</code> verification, SmartScreen / antivirus tips, Per-Monitor V2 multi-DPI &amp; autostart, one-click Game Mode, 145+ skins &amp; 11 drag-and-drop plugins, and strict local zero-network privacy.",
+    "lead_html": "Want a tiny, MIT open-source <strong>Windows 10/11 desktop typing cat</strong> without Electron, WebView2, or bloated installers? This guide covers <strong>KuroCat {tag}</strong> (pure Win32 C++17 + GDI+): direct links for the <strong>{win_size_mb} portable <code>.exe</code></strong> and <strong>853 KB <code>.zip</code></strong>, exact <code>SHA256SUMS.txt</code> verification, SmartScreen / antivirus tips, Per-Monitor V2 multi-DPI &amp; autostart, one-click Game Mode, 146+ skins &amp; 11 drag-and-drop plugins, and strict local zero-network privacy.",
     "quick_answer_html": "<strong>Quick Summary:</strong> KuroCat {tag} on Windows is written directly in native Win32 C++17 + GDI+ with <strong>zero Electron, zero WebView2, and zero VC++ Redistributable</strong> (Windows 7 SP1 through Windows 11). Choose the <strong>{win_size_mb} ({win_size}) single portable <code>{win_file}</code></strong> or the <strong>853 KB <code>KuroCat-Windows-x64.zip</code></strong> — 100% free, MIT open source, ad-free. Hardware-level <code>Raw Input</code> stays strictly in local RAM with automatic UIA password-field eye closing.",
     "toc_aria": "Table of contents",
     "toc": [
@@ -2916,7 +2950,7 @@
         "#native-dpi-autostart"
       ],
       [
-        "04. Game Mode, Purr Auto-Mute & 145+ Skins",
+        "04. Game Mode, Purr Auto-Mute & 146+ Skins",
         "#gaming-skins-plugins"
       ],
       [
@@ -2939,7 +2973,7 @@
         "Pure Win32 C++17 + GDI+ · No Electron / WebView2"
       ],
       [
-        "145+ / 11",
+        "146+ / 11",
         "Free skins & native Win32 visual Plugin Settings"
       ],
       [
@@ -3095,19 +3129,19 @@
       },
       {
         "id": "gaming-skins-plugins",
-        "h2": "4. Game Mode, Auto-Mute Purr, 145+ Skins & 11 Drag-and-Drop Plugins",
+        "h2": "4. Game Mode, Auto-Mute Purr, 146+ Skins & 11 Drag-and-Drop Plugins",
         "p_html": "KuroCat {tag} brings every Windows gaming, coding, drawing, and streaming control into a clean 3-tab native Settings window:",
         "list_type": "ul",
         "items": [
           "<strong>Fullscreen Auto-Hide &amp; One-Click Game Mode (v1.10.0):</strong> Automatically hides during fullscreen videos or exclusive fullscreen games (and pauses auto-hide automatically while OBS capture is active). Toggle <strong>Game Mode</strong> in one click to temporarily link Always Hold Mouse + Lock Eyes Center + Mute Purr, restoring your saved preferences cleanly on exit.",
           "<strong>SMTC Music Headphones &amp; Auto-Mute Purr:</strong> Uses native Windows <code>SMTC</code> media detection and audio session peaks so the cat puts on 2.5D headphones during Spotify, browser, or local music playback — and smoothly mutes cat purr white noise during music or fullscreen games without mutating saved purr preferences.",
           "<strong>Fine Controls &amp; 75%–200% Key Badge Scaling:</strong> Includes 3-state Mouse Hold (Auto / Always / Never), 4-tier Sleep Delay (45s / 3m / 5m / Never), full NKRO (3-key hind paw, 4-key tail tap), automatic graphics tablet pen mode, and <code>75%–200%</code> floating keycap badge scaling.",
-          "<strong>145+ Free Skins &amp; 11 Official Plugins via Drag-and-Drop:</strong> Download any <code>.kurocat</code> cat skin, <code>.kurokb</code> 65% mechanical keyboard theme, or <code>.kuroplugin</code> extension (Pomodoro Timer, Password Eye-Cover, Hover Fade, Typing Combo FX, Caps Lock Indicator, and more) from the <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">Skin Plaza</a> or <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">Plugin Market</a>, drop it onto the cat, and tune settings visually in v1.10.0's native Win32 <strong>Plugin Settings…</strong> window.",
+          "<strong>146+ Free Skins &amp; 11 Official Plugins via Drag-and-Drop:</strong> Download any <code>.kurocat</code> cat skin, <code>.kurokb</code> 65% mechanical keyboard theme, or <code>.kuroplugin</code> extension (Pomodoro Timer, Password Eye-Cover, Hover Fade, Typing Combo FX, Caps Lock Indicator, and more) from the <a href=\"https://workshop.kurocat.cc/skins/\" target=\"_blank\" rel=\"noopener\">Skin Plaza</a> or <a href=\"https://workshop.kurocat.cc/plugins/\" target=\"_blank\" rel=\"noopener\">Plugin Market</a>, drop it onto the cat, and tune settings visually in v1.10.0's native Win32 <strong>Plugin Settings…</strong> window.",
           "<strong>Safe User Data Folder Across Upgrades:</strong> Imported skins, keyboards, and plugins live cleanly in <code>%APPDATA%\\KuroCat\\</code> (<code>skins\\</code>, <code>keyboards\\</code>, <code>plugins\\</code>) — upgrading or replacing the <code>.exe</code> never wipes your collection, and Settings includes a searchable <strong>Batch Manage…</strong> dialog."
         ],
         "ctas": [
           [
-            "Browse 145+ Free Cat Skins ↗",
+            "Browse 146+ Free Cat Skins ↗",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
@@ -3141,7 +3175,7 @@
         ],
         "ctas": [
           [
-            "145+ Custom Cat Skins Guide",
+            "146+ Custom Cat Skins Guide",
             "/en/custom-cat-skins/",
             "primary"
           ],
@@ -3187,7 +3221,7 @@
       ],
       [
         "Can I install KuroCat via Winget, and will upgrading erase my skins or plugins?",
-        "The official Winget manifest (chanke17.KuroCat, schema 1.28.0) is maintained in packaging/winget/ and submitted to microsoft/winget-pkgs#509185 (under upstream review); until merged, use our direct downloads above. Upgrading never erases your 145+ skins or 11 plugins — they are stored separately in %APPDATA%\\KuroCat\\."
+        "The official Winget manifest (chanke17.KuroCat, schema 1.28.0) is maintained in packaging/winget/ and submitted to microsoft/winget-pkgs#509185 (under upstream review); until merged, use our direct downloads above. Upgrading never erases your 146+ skins or 11 plugins — they are stored separately in %APPDATA%\\KuroCat\\."
       ]
     ],
     "footer_links": [
@@ -3200,7 +3234,7 @@
         "/en/download/"
       ],
       [
-        "145+ Custom Cat Skins",
+        "146+ Custom Cat Skins",
         "/en/custom-cat-skins/"
       ],
       [
@@ -3277,7 +3311,7 @@
     ],
     "site_name": "KuroCat 官网",
     "title": "用猫咪照片一键做桌面打字猫皮肤教程 | 本地离线零上传 2.5D 捏猫 | KuroCat",
-    "desc": "免费用自家猫咪照片制作 KuroCat v1.10.0 桌面打字猫皮肤：本地浏览器零上传、抗阴影 CIELAB 色彩聚类与轮廓拟合、7 动作实时试玩、145+ 皮肤与 140+ 配饰生态，导出 .kurocat 拖放即装。",
+    "desc": "免费用自家猫咪照片制作 KuroCat v1.10.0 桌面打字猫皮肤：本地浏览器零上传、抗阴影 CIELAB 色彩聚类与轮廓拟合、7 动作实时试玩、146+ 皮肤与 140+ 配饰生态，导出 .kurocat 拖放即装。",
     "keywords": "用猫咪照片做桌宠皮肤,桌面打字猫皮肤制作,打字猫捏猫教程,自制桌宠皮肤,免费在线捏猫,kurocat皮肤制作,CIELAB取色,桌宠皮肤编辑器,自定义猫咪桌宠,KuroCat",
     "og_alt": "KuroCat 用猫咪照片一键制作 2.5D 桌面打字猫皮肤完整教程：本地浏览器零上传、CIELAB 色彩聚类与拖放导入",
     "home_href": "/",
@@ -3341,7 +3375,7 @@
         "#five-steps"
       ],
       [
-        "03. 145+ 皮肤 / 配饰 / 键盘 / 插件生态",
+        "03. 146+ 皮肤 / 配饰 / 键盘 / 插件生态",
         "#ecosystem"
       ],
       [
@@ -3368,7 +3402,7 @@
         "打字 / 生气 / 晕倒 / 拎起 / 撸猫 / 团球睡 / 数位板"
       ],
       [
-        "145+ / 140+ / 45+ / 11",
+        "146+ / 140+ / 46+ / 11",
         "免费社区皮肤 · 配饰 · 机械键盘 · 官方插件生态"
       ]
     ],
@@ -3464,8 +3498,8 @@
       },
       {
         "id": "ecosystem",
-        "h2": "3. 145+ 免费社区皮肤、140+ 配饰、45+ 机械键盘与 11 款官方插件生态",
-        "p_html": "除了亲手用照片捏自家真猫，KuroCat 开源生态还免费收录了 <strong>145+ 款社区猫咪皮肤</strong>（覆盖布偶、三花、狸花、英短、奶牛、暹罗与漫画风彩蛋）、<strong>140+ 2.5D 配饰</strong>、<strong>45+ 款 <code>.kurokb</code> 65% 机械键盘主题</strong>与 <strong>11 款按需 <code>.kuroplugin</code> 插件</strong>（10 款网页试玩 + 1 款仅桌面端），全部零收费免注册（更多玩法见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>）：",
+        "h2": "3. 146+ 免费社区皮肤、140+ 配饰、46+ 机械键盘与 11 款官方插件生态",
+        "p_html": "除了亲手用照片捏自家真猫，KuroCat 开源生态还免费收录了 <strong>146+ 款社区猫咪皮肤</strong>（覆盖布偶、三花、狸花、英短、奶牛、暹罗与漫画风彩蛋）、<strong>140+ 2.5D 配饰</strong>、<strong>46+ 款 <code>.kurokb</code> 65% 机械键盘主题</strong>与 <strong>11 款按需 <code>.kuroplugin</code> 插件</strong>（10 款网页试玩 + 1 款仅桌面端），全部零收费免注册（更多玩法见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>）：",
         "skins": [
           {
             "id": "mackerel-tabby",
@@ -3518,12 +3552,12 @@
         ],
         "ctas": [
           [
-            "逛 145+ 款免费皮肤广场 ↗",
+            "逛 146+ 款免费皮肤广场 ↗",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
           [
-            "挑 45+ 款机械键盘与 140+ 配饰 ↗",
+            "挑 46+ 款机械键盘与 140+ 配饰 ↗",
             "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
             "alt"
           ],
@@ -3611,7 +3645,7 @@
       ],
       [
         "制作好的猫咪皮肤免费吗？可以搭配机械键盘主题、插件和 OBS 直播使用吗？",
-        "全部 100% 免费、MIT 开源、无广告无内购。你做的 .kurocat 皮肤可以自由搭配 45+ 款 .kurokb 65% 机械键盘主题、11 款官方 .kuroplugin 插件（番茄钟、密码捂眼、悬停半透、连击特效等），并在 OBS 透明窗口捕获或 #00FF00 绿幕直播中原样渲染。"
+        "全部 100% 免费、MIT 开源、无广告无内购。你做的 .kurocat 皮肤可以自由搭配 46+ 款 .kurokb 65% 机械键盘主题、11 款官方 .kuroplugin 插件（番茄钟、密码捂眼、悬停半透、连击特效等），并在 OBS 透明窗口捕获或 #00FF00 绿幕直播中原样渲染。"
       ]
     ],
     "footer_links": [
@@ -3697,7 +3731,7 @@
     ],
     "site_name": "KuroCat Official Website",
     "title": "Typing Cat Skin Maker: Turn Your Cat Photo into a Desktop Pet Skin | KuroCat",
-    "desc": "Turn your real cat photo into a KuroCat v1.10.0 desktop typing cat skin for free: 100% local browser zero-upload, shadow-tolerant CIELAB clustering & contour fitting, 7 live poses, 145+ skins & drag-and-drop .kurocat export.",
+    "desc": "Turn your real cat photo into a KuroCat v1.10.0 desktop typing cat skin for free: 100% local browser zero-upload, shadow-tolerant CIELAB clustering & contour fitting, 7 live poses, 146+ skins & drag-and-drop .kurocat export.",
     "keywords": "typing cat skin maker,turn cat photo into desktop pet,custom desktop cat skin creator,photo to cat skin,2.5D cat skin editor,free kurocat skin maker,CIELAB cat color analyzer,kurocat workshop,custom typing cat",
     "og_alt": "KuroCat Typing Cat Skin Maker Guide: turn your cat photo into a 2.5D .kurocat desktop pet skin locally with zero server uploads",
     "home_href": "/en/",
@@ -3761,7 +3795,7 @@
         "#five-steps"
       ],
       [
-        "03. 145+ Skins, Accessories & Plugins",
+        "03. 146+ Skins, Accessories & Plugins",
         "#ecosystem"
       ],
       [
@@ -3788,7 +3822,7 @@
         "Typing, angry, dizzy, scruff-drag, petting, cat-ball sleep & tablet"
       ],
       [
-        "145+ / 140+ / 45+ / 11",
+        "146+ / 140+ / 46+ / 11",
         "Free skins, 2.5D accessories, 65% keyboards & official plugins"
       ]
     ],
@@ -3884,8 +3918,8 @@
       },
       {
         "id": "ecosystem",
-        "h2": "3. Full Free Ecosystem: 145+ Community Skins, 140+ Accessories, 45+ Keyboards & 11 Plugins",
-        "p_html": "Mix your custom photo skin with KuroCat's 100% free, account-free community ecosystem — <strong>145+ <code>.kurocat</code> cat skins</strong>, <strong>140+ 2.5D accessories</strong>, <strong>45+ <code>.kurokb</code> 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> (10 live web-tryable + 1 desktop-only; full breakdown in our <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>):",
+        "h2": "3. Full Free Ecosystem: 146+ Community Skins, 140+ Accessories, 46+ Keyboards & 11 Plugins",
+        "p_html": "Mix your custom photo skin with KuroCat's 100% free, account-free community ecosystem — <strong>146+ <code>.kurocat</code> cat skins</strong>, <strong>140+ 2.5D accessories</strong>, <strong>46+ <code>.kurokb</code> 65% mechanical keyboard themes</strong>, and <strong>11 official <code>.kuroplugin</code> extensions</strong> (10 live web-tryable + 1 desktop-only; full breakdown in our <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>):",
         "skins": [
           {
             "id": "mackerel-tabby",
@@ -3938,12 +3972,12 @@
         ],
         "ctas": [
           [
-            "Browse All 145+ Free Cat Skins ↗",
+            "Browse All 146+ Free Cat Skins ↗",
             "https://workshop.kurocat.cc/skins/",
             "amber"
           ],
           [
-            "45+ Keyboards & 140+ Accessories Guide ↗",
+            "46+ Keyboards & 140+ Accessories Guide ↗",
             "https://workshop.kurocat.cc/guides/keyboards-and-accessories/",
             "alt"
           ],
@@ -3995,7 +4029,7 @@
             "alt"
           ],
           [
-            "145+ Custom Cat Skins Catalog",
+            "146+ Custom Cat Skins Catalog",
             "/en/custom-cat-skins/",
             "alt"
           ],
@@ -4031,7 +4065,7 @@
       ],
       [
         "Is the Typing Cat Skin Maker free, and do custom skins work with OBS streaming and plugins?",
-        "Yes — 100% free, MIT open source, with zero ads or paywalls. Your custom .kurocat skin pairs seamlessly with all 45+ .kurokb 65% mechanical keyboard themes, all 11 official .kuroplugin extensions (Pomodoro, Password Eye-Cover, Hover Fade, Typing Combo FX, etc.), and OBS Transparent Window or #00FF00 Green Screen capture."
+        "Yes — 100% free, MIT open source, with zero ads or paywalls. Your custom .kurocat skin pairs seamlessly with all 46+ .kurokb 65% mechanical keyboard themes, all 11 official .kuroplugin extensions (Pomodoro, Password Eye-Cover, Hover Fade, Typing Combo FX, etc.), and OBS Transparent Window or #00FF00 Green Screen capture."
       ]
     ],
     "footer_links": [
@@ -4048,7 +4082,7 @@
         "/en/skins-and-plugins/"
       ],
       [
-        "145+ Custom Cat Skins",
+        "146+ Custom Cat Skins",
         "/en/custom-cat-skins/"
       ],
       [
@@ -4117,7 +4151,7 @@
     ],
     "site_name": "KuroCat 官网",
     "title": "开源免费纯原生桌面打字猫架构与选型指南（448 KB–2.11 MB）| KuroCat",
-    "desc": "深入拆解 MIT 开源纯原生桌面打字猫 KuroCat v1.10.0 技术架构：零 Electron/Tauri/WebView2，三端原生 Swift/Win32/GTK3（448 KB–2.11 MB），零联网隐私边界、密码框闭眼、145+ 皮肤与 11 插件生态及 SHA256SUMS.txt 验真。",
+    "desc": "深入拆解 MIT 开源纯原生桌面打字猫 KuroCat v1.10.0 技术架构：零 Electron/Tauri/WebView2，三端原生 Swift/Win32/GTK3（448 KB–2.11 MB），零联网隐私边界、密码框闭眼、146+ 皮肤与 11 插件生态及 SHA256SUMS.txt 验真。",
     "keywords": "开源桌宠,免费开源桌面宠物,纯原生桌面打字猫,零Electron桌宠,零Tauri桌宠,MIT开源桌面宠物,轻量打字猫架构,Swift Win32 GTK3桌宠,KuroCat架构,SHA256校验开源桌宠",
     "og_alt": "KuroCat 开源免费纯原生桌面打字猫架构与选型指南：三端 448 KB–2.11 MB、MIT 开源、零联网隐私边界",
     "home_href": "/",
@@ -4168,7 +4202,7 @@
     ],
     "kicker": "MIT 纯原生架构白皮书 · 零 Electron / 零 Tauri / 零 WebView2 · KuroCat {tag} ({date})",
     "h1": "开源免费纯原生桌面打字猫架构与选型指南（448 KB–2.11 MB）",
-    "lead_html": "想要一款可自由审计源码、常驻全天零风扇噪音、真正零浏览器内核开销的免费开源桌面宠物？本指南以 <strong>KuroCat {tag}</strong>（<code>github.com/chanke17/KuroCat</code>，标准 OSI <strong>MIT 开源协议</strong>）为例，系统拆解 <strong>Swift/CoreGraphics</strong>、<strong>Win32 C++17/GDI+</strong> 与 <strong>GTK3/Cairo</strong> 三端原生渲染与硬件级输入架构、三端真实包体数据、本地零联网隐私边界、<code>145+</code> 皮肤与 <code>11</code> 款插件模块化生态及 <code>SHA256SUMS.txt</code> 可核验构建流程。",
+    "lead_html": "想要一款可自由审计源码、常驻全天零风扇噪音、真正零浏览器内核开销的免费开源桌面宠物？本指南以 <strong>KuroCat {tag}</strong>（<code>github.com/chanke17/KuroCat</code>，标准 OSI <strong>MIT 开源协议</strong>）为例，系统拆解 <strong>Swift/CoreGraphics</strong>、<strong>Win32 C++17/GDI+</strong> 与 <strong>GTK3/Cairo</strong> 三端原生渲染与硬件级输入架构、三端真实包体数据、本地零联网隐私边界、<code>146+</code> 皮肤与 <code>11</code> 款插件模块化生态及 <code>SHA256SUMS.txt</code> 可核验构建流程。",
     "quick_answer_html": "<strong>核心架构速览：</strong>KuroCat {tag} 坚持<strong>零 Electron、零 Tauri、零 WebView2</strong> 路线，三端独立调用操作系统原生图形与输入 API——Linux <code>.deb</code> 仅 <strong>{debarm_size}–{debamd_size}</strong>、Windows 单文件 <code>.exe</code> 仅 <strong>{win_size_mb}（{win_size}）</strong>、macOS Universal 通用包仅 <strong>{mac_size_mb}（{mac_size}）</strong>；所有按键信号严格停留在本地内存驱动 2.5D 动画（密码框自动闭眼暂停），源码 100% MIT 公开并通过 GitHub Actions 自动产出可核验的 <code>SHA256SUMS.txt</code>。",
     "toc_aria": "页面目录",
     "toc": [
@@ -4208,7 +4242,7 @@
         "纯本地内存动画 · 密码框自动闭眼保护"
       ],
       [
-        "145+ / 140+ / 45+ / 11",
+        "146+ / 140+ / 46+ / 11",
         "免费皮肤、2.5D 配饰、65% 机械键盘与官方插件"
       ]
     ],
@@ -4339,16 +4373,16 @@
       },
       {
         "id": "ecosystem-workflow",
-        "h2": "4. 轻量核心 + 模块化生态：145+ 皮肤、140+ 配饰、45+ 键盘与 11 款插件",
+        "h2": "4. 轻量核心 + 模块化生态：146+ 皮肤、140+ 配饰、46+ 键盘与 11 款插件",
         "p_html": "为了避免桌宠本体随功能迭代变得臃肿，KuroCat 将所有扩展外观与趣味玩法拆分到完全免费的 <a href=\"https://workshop.kurocat.cc/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 在线皮肤工坊与插件市场</strong></a>（无需注册登录，纯开放格式）：",
         "cards": [
           {
-            "tag": "145+ 皮肤 · 140+ 配饰",
+            "tag": "146+ 皮肤 · 140+ 配饰",
             "h3": "照片本地零上传捏猫 + .kurocat v2 开放格式",
             "p_html": "在浏览器 Canvas 本地上传自家猫咪照片，经抗阴影 CIELAB 色彩聚类与贝塞尔轮廓拟合一键生成 2.5D 可动皮肤，搭配 140+ 贴纸配饰导出单个 <code>.kurocat</code> 拖给小猫即用。详见 <a href=\"/typing-cat-skin-maker/\">照片一键做猫咪皮肤教程</a> 与工坊 <a href=\"https://workshop.kurocat.cc/guides/macos-skin-import/\" target=\"_blank\" rel=\"noopener\">macOS 皮肤导入教程 ↗</a>。"
           },
           {
-            "tag": "45+ 机械键盘 · 11 款插件",
+            "tag": "46+ 机械键盘 · 11 款插件",
             "h3": "按需装卸 .kuroplugin + {tag} 原生可视化设置窗",
             "p_html": "番茄钟、密码捂眼、悬停半透、打字连击特效、大小写指示、贴边探头、摸耳弹跳、音乐律动、说话张嘴、换肤剧场、前台应用心情共 <strong>11 款官方插件</strong>（10 款网页先拖拽试玩 + 1 款仅桌面端），拖入小猫即可在 {tag} 原生可视化「插件设置…」窗口实时热重载调参。详见 <a href=\"/skins-and-plugins/\">皮肤与插件完全指南</a>。"
           }
@@ -4358,6 +4392,11 @@
             "照片一键做猫咪皮肤教程",
             "/typing-cat-skin-maker/",
             "amber"
+          ],
+          [
+            "写代码与办公轻量桌宠指南",
+            "/desktop-pet-for-coding/",
+            "alt"
           ],
           [
             "11 款 .kuroplugin 插件全览指南",
@@ -4406,7 +4445,7 @@
         "macOS 需要将应用放进 /Applications 并在「系统设置 → 隐私与安全性 → 输入监控」勾选 KuroCat（稳定签名端内更新通常不丢权限）；Windows 免安装双击即跑，若目标游戏以管理员身份运行只需右键小猫选择以管理员身份重启；Linux X11 开箱即用，纯 Wayland 安装 .deb 自带最小授权 udev uaccess 规则（免 sudo 安装时执行一次 sudo usermod -aG input $USER 重新登录）。"
       ],
       [
-        "145+ 社区皮肤、140+ 配饰、45+ 机械键盘和 11 款插件需要付费或登录吗？",
+        "146+ 社区皮肤、140+ 配饰、46+ 机械键盘和 11 款插件需要付费或登录吗？",
         "全部 100% 免费、零广告、无需注册账号。在 https://workshop.kurocat.cc/ 下载 .kurocat 皮肤、.kurokb 键盘或 .kuroplugin 插件后，直接拖到桌面小猫窗口即可生效，单次最多批量拖入 16 个文件，并可在 v1.10.0 设置窗中批量管理或可视化调节插件参数。"
       ],
       [
@@ -4430,6 +4469,10 @@
       [
         "手柄与机械键盘指南",
         "/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "写代码与办公轻量桌宠指南",
+        "/desktop-pet-for-coding/"
       ],
       [
         "Windows 10/11 指南",
@@ -4501,7 +4544,7 @@
     ],
     "site_name": "KuroCat Official Website",
     "title": "Open-Source Desktop Pet Architecture Guide: 448 KB–2.11 MB Native Cat | KuroCat",
-    "desc": "Inside KuroCat v1.10.0, a free MIT open-source pure-native desktop typing cat: zero Electron/Tauri/WebView2, Swift/CoreGraphics, Win32 C++/GDI+ & GTK3/Cairo (448 KB–2.11 MB), local RAM zero-network privacy, 145+ skins, 11 plugins & SHA256SUMS.txt.",
+    "desc": "Inside KuroCat v1.10.0, a free MIT open-source pure-native desktop typing cat: zero Electron/Tauri/WebView2, Swift/CoreGraphics, Win32 C++/GDI+ & GTK3/Cairo (448 KB–2.11 MB), local RAM zero-network privacy, 146+ skins, 11 plugins & SHA256SUMS.txt.",
     "keywords": "open source desktop pet,free native desktop pet,zero electron desktop pet,MIT desktop typing cat,lightweight native cat pet,Swift Win32 GTK3 desktop pet,local privacy desktop pet,SHA256 verified open source pet,KuroCat architecture",
     "og_alt": "KuroCat Open-Source Desktop Pet Architecture Guide: 448 KB–2.11 MB pure-native builds across macOS, Windows & Linux under MIT License",
     "home_href": "/en/",
@@ -4552,7 +4595,7 @@
     ],
     "kicker": "MIT Pure-Native Architecture Guide · Zero Electron / Tauri / WebView2 · KuroCat {tag} ({date})",
     "h1": "Open-Source Desktop Pet Architecture Guide: 448 KB–2.11 MB Pure-Native Typing Cat",
-    "lead_html": "Looking for a genuinely lightweight, auditable open-source desktop pet that stays in your corner all day without spinning up a bundled browser engine? This architecture guide walks through <strong>KuroCat {tag}</strong> (<code>github.com/chanke17/KuroCat</code>, standard OSI <strong>MIT License</strong>): how native <strong>Swift/CoreGraphics</strong>, <strong>Win32 C++17/GDI+</strong>, and <strong>GTK3/Cairo</strong> builds achieve <strong>{debarm_size}–{mac_size_mb}</strong> binaries, strict local RAM zero-network privacy, automatic password-field eye-close, an ecosystem of <strong>145+ skins</strong> and <strong>11 official plugins</strong>, and verifiable <code>SHA256SUMS.txt</code> releases.",
+    "lead_html": "Looking for a genuinely lightweight, auditable open-source desktop pet that stays in your corner all day without spinning up a bundled browser engine? This architecture guide walks through <strong>KuroCat {tag}</strong> (<code>github.com/chanke17/KuroCat</code>, standard OSI <strong>MIT License</strong>): how native <strong>Swift/CoreGraphics</strong>, <strong>Win32 C++17/GDI+</strong>, and <strong>GTK3/Cairo</strong> builds achieve <strong>{debarm_size}–{mac_size_mb}</strong> binaries, strict local RAM zero-network privacy, automatic password-field eye-close, an ecosystem of <strong>146+ skins</strong> and <strong>11 official plugins</strong>, and verifiable <code>SHA256SUMS.txt</code> releases.",
     "quick_answer_html": "<strong>Architecture Summary:</strong> KuroCat {tag} ships with <strong>zero Electron, zero Tauri, and zero WebView2</strong>. Each OS uses its own native graphics and hardware input stack — <strong>{debarm_size}–{debamd_size}</strong> Linux <code>.deb</code>, <strong>{win_size_mb} ({win_size})</strong> single portable Windows <code>.exe</code>, and <strong>{mac_size_mb} ({mac_size})</strong> macOS Universal binary. Keystrokes stay strictly in local memory with automatic password-field eye-close, full MIT source code is public on GitHub, and every installer is built by GitHub Actions with verifiable <code>SHA256SUMS.txt</code>.",
     "toc_aria": "Table of contents",
     "toc": [
@@ -4569,7 +4612,7 @@
         "#privacy-boundary"
       ],
       [
-        "04. 145+ Skins & 11 Plugins",
+        "04. 146+ Skins & 11 Plugins",
         "#ecosystem-workflow"
       ],
       [
@@ -4592,7 +4635,7 @@
         "Local RAM animation only · Auto password eye-close"
       ],
       [
-        "145+ / 140+ / 45+ / 11",
+        "146+ / 140+ / 46+ / 11",
         "Free skins, 2.5D accessories, 65% keyboards & plugins"
       ]
     ],
@@ -4723,16 +4766,16 @@
       },
       {
         "id": "ecosystem-workflow",
-        "h2": "4. Lean Core + Modular Ecosystem: 145+ Skins, 140+ Accessories, 45+ Keyboards & 11 Plugins",
+        "h2": "4. Lean Core + Modular Ecosystem: 146+ Skins, 140+ Accessories, 46+ Keyboards & 11 Plugins",
         "p_html": "To keep the desktop binary under ~2 MB forever, optional aesthetics and add-ons live in the 100% free, account-free <a href=\"https://workshop.kurocat.cc/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Online Skin Workshop &amp; Plugin Market</strong></a>:",
         "cards": [
           {
-            "tag": "145+ Skins · 140+ Accessories",
+            "tag": "146+ Skins · 140+ Accessories",
             "h3": "Local Zero-Upload Photo Skin Maker + Open .kurocat v2 Format",
             "p_html": "Drop a photo of your real cat in your browser (100% client-side Canvas with shadow-tolerant CIELAB clustering and bezier contour fitting), add from 140+ 2.5D accessories, and drag the exported <code>.kurocat</code> directly onto KuroCat. Read our <a href=\"/en/typing-cat-skin-maker/\">Typing Cat Skin Maker Guide</a> and the Workshop <a href=\"https://workshop.kurocat.cc/guides/macos-skin-import/\" target=\"_blank\" rel=\"noopener\">macOS Skin Import Guide ↗</a>."
           },
           {
-            "tag": "45+ Keyboards · 11 Official Plugins",
+            "tag": "46+ Keyboards · 11 Official Plugins",
             "h3": "On-Demand .kuroplugin Add-Ons + {tag} Visual Plugin Settings UI",
             "p_html": "Add Pomodoro Timer, Password Eye-Cover, Hover Fade, Typing Combo FX, Caps Lock Indicator, Edge Peek Hide, Ear Boing Pet, Music Beat Pulse, Voice Mouth Sync, Skin Swap Theater, or App Focus Mood on demand (10 live web-tryable + 1 desktop-only), and tune them visually in {tag}'s native <strong>Plugin Settings…</strong> window. See the <a href=\"/en/skins-and-plugins/\">Skins &amp; Plugins Guide</a>."
           }
@@ -4742,6 +4785,11 @@
             "Typing Cat Skin Maker Guide",
             "/en/typing-cat-skin-maker/",
             "amber"
+          ],
+          [
+            "Desktop Pet for Coding & Office Guide",
+            "/en/desktop-pet-for-coding/",
+            "alt"
           ],
           [
             "11 Free .kuroplugin Plugins Guide",
@@ -4790,7 +4838,7 @@
         "macOS requires placing KuroCat.app in /Applications and enabling Input Monitoring (in-app updates use a stable signing identity so permissions normally persist). Windows needs no installer — just double-click the 1.69 MB .exe (or restart as Administrator if a game runs elevated). Linux X11 works out of the box, while pure Wayland uses the included session-scoped udev uaccess rule (or sudo usermod -aG input $USER for tar.gz installs)."
       ],
       [
-        "Are the 145+ skins, 140+ accessories, 45+ keyboards, and 11 plugins really free?",
+        "Are the 146+ skins, 140+ accessories, 46+ keyboards, and 11 plugins really free?",
         "Yes — 100% free with zero ads, zero paywalls, and no account required. Download any .kurocat skin, .kurokb keyboard theme, or .kuroplugin add-on from https://workshop.kurocat.cc/, drag up to 16 files at once onto your desktop cat, and configure plugins visually inside v1.10.0."
       ],
       [
@@ -4816,6 +4864,10 @@
         "/en/gamepad-and-keyboard-pet/"
       ],
       [
+        "Desktop Pet for Coding Guide",
+        "/en/desktop-pet-for-coding/"
+      ],
+      [
         "Windows 10/11 Guide",
         "/en/windows-desktop-pet/"
       ],
@@ -4836,7 +4888,7 @@
         "/en/kurocat-plugin-guide/"
       ],
       [
-        "145+ Custom Cat Skins",
+        "146+ Custom Cat Skins",
         "/en/custom-cat-skins/"
       ],
       [
@@ -5184,6 +5236,11 @@
             "primary"
           ],
           [
+            "写代码与办公轻量桌宠指南",
+            "/desktop-pet-for-coding/",
+            "alt"
+          ],
+          [
             "查看皮肤与插件专题指南",
             "/skins-and-plugins/",
             "alt"
@@ -5245,6 +5302,10 @@
       [
         "手柄与机械键盘指南",
         "/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "写代码与办公轻量桌宠指南",
+        "/desktop-pet-for-coding/"
       ],
       [
         "照片一键做猫咪皮肤",
@@ -5611,6 +5672,11 @@
             "primary"
           ],
           [
+            "Desktop Pet for Coding & Office Guide",
+            "/en/desktop-pet-for-coding/",
+            "alt"
+          ],
+          [
             "Skins & Plugins Overview",
             "/en/skins-and-plugins/",
             "alt"
@@ -5672,6 +5738,10 @@
       [
         "Gamepad & Keyboard Guide",
         "/en/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "Desktop Pet for Coding Guide",
+        "/en/desktop-pet-for-coding/"
       ],
       [
         "Typing Cat Skin Maker",
@@ -5739,9 +5809,9 @@
     ],
     "site_name": "KuroCat 官网",
     "title": "手柄与机械键盘桌面打字猫指南 | 45+ 免费 .kurokb 键盘皮肤与跑马灯流光 | KuroCat",
-    "desc": "KuroCat {tag} 手柄与 65% 机械键盘桌面打字猫实操指南：免费下载 45+ 款 .kurokb 机械键盘皮肤、Xbox/PlayStation/Switch 手柄实时摇杆按键联动、4 模式跑马灯流光、显示键盘字符与多键/尾巴打字开关、一键游戏模式。",
+    "desc": "KuroCat {tag} 手柄与 65% 机械键盘桌面打字猫实操指南：免费下载 46+ 款 .kurokb 机械键盘皮肤、Xbox/PlayStation/Switch 手柄实时摇杆按键联动、4 模式跑马灯流光、显示键盘字符与多键/尾巴打字开关、一键游戏模式。",
     "keywords": "手柄桌面宠物,机械键盘打字猫,kurokb键盘皮肤,KuroCat手柄联动,游戏手柄桌宠,Xbox手柄桌宠,Switch手柄桌宠,PS手柄桌宠,键盘流光桌宠,尾巴打字开关,KuroCat v1.10.0 游戏模式",
-    "og_alt": "KuroCat 手柄与 65% 机械键盘桌面打字猫指南（支持 Xbox/PlayStation/Switch 手柄、45+ .kurokb 皮肤与 4 模式流光）",
+    "og_alt": "KuroCat 手柄与 65% 机械键盘桌面打字猫指南（支持 Xbox/PlayStation/Switch 手柄、46+ .kurokb 皮肤与 4 模式流光）",
     "home_href": "/",
     "security_href": "/security/",
     "brand_aria": "返回 KuroCat 官网首页",
@@ -5788,14 +5858,14 @@
         false
       ]
     ],
-    "kicker": "手柄与机械键盘实操指南 · 45+ 款 .kurokb · Xbox/PS/Switch 实时联动",
-    "h1": "手柄与机械键盘桌面打字猫指南：45+ 款免费 .kurokb 皮肤、跑马灯流光与游戏模式",
-    "lead_html": "无论是用 65% 机械键盘写代码，还是插上 Xbox / PlayStation / Switch 手柄打动作与格斗游戏，<strong>KuroCat {tag}</strong>（Windows 单文件 <code>{win_size_mb}</code>、macOS Universal <code>{mac_size_mb}</code>、Linux <code>{debarm_size}–{debamd_size}</code>）都能纯原生零延迟同步每一次摇杆推动与键帽敲击，并免费搭配 <strong>45+ 款社区 <code>.kurokb</code> 机械键盘皮肤</strong>、三端统一 <strong>4 模式跑马灯流光</strong>与<strong>一键游戏模式</strong>。",
-    "quick_answer_html": "<strong>30 秒速览：</strong>前往 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 键盘皮肤广场</strong></a> 挑选 45+ 款免费 <code>.kurokb</code> 机械键盘配色，下载后<strong>直接拖到桌面小猫身上</strong>即刻换装；插上 Xbox / PlayStation / Switch 手柄自动切换抱手柄姿态（含摇杆/按键实时联动与 <code>75%–200%</code> 气泡字号缩放）；右键小猫打开设置，在「外观与声音」切换 4 种<strong>键盘流光</strong>模式，在「互动与系统 → 动作与气泡细节微调」自由开关<strong>显示键盘字符</strong>、<strong>多键打字方式（可单独关闭尾巴或后脚打字）</strong>与 {tag} <strong>一键游戏模式</strong>。",
+    "kicker": "手柄与机械键盘实操指南 · 46+ 款 .kurokb · Xbox/PS/Switch 实时联动",
+    "h1": "手柄与机械键盘桌面打字猫指南：46+ 款免费 .kurokb 皮肤、跑马灯流光与游戏模式",
+    "lead_html": "无论是用 65% 机械键盘写代码，还是插上 Xbox / PlayStation / Switch 手柄打动作与格斗游戏，<strong>KuroCat {tag}</strong>（Windows 单文件 <code>{win_size_mb}</code>、macOS Universal <code>{mac_size_mb}</code>、Linux <code>{debarm_size}–{debamd_size}</code>）都能纯原生零延迟同步每一次摇杆推动与键帽敲击，并免费搭配 <strong>46+ 款社区 <code>.kurokb</code> 机械键盘皮肤</strong>、三端统一 <strong>4 模式跑马灯流光</strong>与<strong>一键游戏模式</strong>。",
+    "quick_answer_html": "<strong>30 秒速览：</strong>前往 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat 键盘皮肤广场</strong></a> 挑选 46+ 款免费 <code>.kurokb</code> 机械键盘配色，下载后<strong>直接拖到桌面小猫身上</strong>即刻换装；插上 Xbox / PlayStation / Switch 手柄自动切换抱手柄姿态（含摇杆/按键实时联动与 <code>75%–200%</code> 气泡字号缩放）；右键小猫打开设置，在「外观与声音」切换 4 种<strong>键盘流光</strong>模式，在「互动与系统 → 动作与气泡细节微调」自由开关<strong>显示键盘字符</strong>、<strong>多键打字方式（可单独关闭尾巴或后脚打字）</strong>与 {tag} <strong>一键游戏模式</strong>。",
     "toc_aria": "本页目录",
     "toc": [
       [
-        "1. 45+ 款 .kurokb 机械键盘皮肤",
+        "1. 46+ 款 .kurokb 机械键盘皮肤",
         "#kurokb-skins"
       ],
       [
@@ -5818,7 +5888,7 @@
     "stats_aria": "手柄与机械键盘核心特性指标",
     "stats": [
       [
-        "45+ 款 .kurokb",
+        "46+ 款 .kurokb",
         "免费 65% 机械键盘皮肤 · 拖拽即换 · 免注册"
       ],
       [
@@ -5845,8 +5915,8 @@
       ],
       "steps": [
         {
-          "name": "下载或浏览 45+ 款免费 .kurokb 机械键盘皮肤",
-          "text": "打开官方键盘皮肤广场 workshop.kurocat.cc/keyboards/，在线预览 45+ 款 65% 机械键盘配色（如复古灰键、樱花奶盖、抹茶拿铁、赛博电青、复古掌机 DMG 等）并下载 .kurokb 文件。"
+          "name": "下载或浏览 46+ 款免费 .kurokb 机械键盘皮肤",
+          "text": "打开官方键盘皮肤广场 workshop.kurocat.cc/keyboards/，在线预览 46+ 款 65% 机械键盘配色（如复古灰键、樱花奶盖、抹茶拿铁、赛博电青、复古掌机 DMG 等）并下载 .kurokb 文件。"
         },
         {
           "name": "直接拖放到桌面小猫身上即时换装",
@@ -5865,8 +5935,8 @@
     "sections": [
       {
         "id": "kurokb-skins",
-        "h2": "1. 45+ 款免费 .kurokb 自定义 65% 机械键盘皮肤",
-        "p_html": "KuroCat 原生绘制抗锯齿圆角 65% 机械键盘底座、键帽裙边与顶面光影（macOS CoreGraphics、Windows GDI+、Linux GTK3/Cairo 三端圆角比例完全一致）。除了内置配色，官方 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>键盘皮肤广场（workshop.kurocat.cc/keyboards/）</strong></a> 已收录 <strong>45+ 款社区免费 <code>.kurokb</code> 机械键盘主题</strong>，从极简灰白复古键帽、马卡龙渐变到高对比度暗色电竞配色一应俱全；详细配色规范与 140+ 配饰搭配思路可参考工坊图文教程 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>.kurokb 自定义键盘与配饰搭配指南</strong></a>。",
+        "h2": "1. 46+ 款免费 .kurokb 自定义 65% 机械键盘皮肤",
+        "p_html": "KuroCat 原生绘制抗锯齿圆角 65% 机械键盘底座、键帽裙边与顶面光影（macOS CoreGraphics、Windows GDI+、Linux GTK3/Cairo 三端圆角比例完全一致）。除了内置配色，官方 <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>键盘皮肤广场（workshop.kurocat.cc/keyboards/）</strong></a> 已收录 <strong>46+ 款社区免费 <code>.kurokb</code> 机械键盘主题</strong>，从极简灰白复古键帽、马卡龙渐变到高对比度暗色电竞配色一应俱全；详细配色规范与 140+ 配饰搭配思路可参考工坊图文教程 <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>.kurokb 自定义键盘与配饰搭配指南</strong></a>。",
         "cards": [
           {
             "tag": "圆角抗锯齿渲染",
@@ -5891,7 +5961,7 @@
         ],
         "ctas": [
           [
-            "逛 45+ 款免费键盘皮肤广场",
+            "逛 46+ 款免费键盘皮肤广场",
             "https://workshop.kurocat.cc/keyboards/",
             "amber"
           ],
@@ -6004,7 +6074,7 @@
             "primary"
           ],
           [
-            "45+ 免费 .kurokb 键盘广场",
+            "46+ 免费 .kurokb 键盘广场",
             "https://workshop.kurocat.cc/keyboards/",
             "amber"
           ],
@@ -6024,7 +6094,7 @@
     "faq_h": "手柄与机械键盘桌面打字猫常见问题（FAQ）",
     "faq": [
       [
-        "怎么下载并导入 45+ 款免费 .kurokb 自定义机械键盘皮肤？",
+        "怎么下载并导入 46+ 款免费 .kurokb 自定义机械键盘皮肤？",
         "打开官方键盘皮肤广场 workshop.kurocat.cc/keyboards/，挑选喜欢的 65% 机械键盘配色并下载 .kurokb 文件，随后直接拖放到桌面上的 KuroCat 小猫窗口松手即可立即生效。单次支持最多 16 个文件混合拖放（.kurocat / .kurokb / .kuroplugin），也可在「设置 → 外观与声音」随时切换或一键删除。"
       ],
       [
@@ -6058,7 +6128,7 @@
         "/download/"
       ],
       [
-        "键盘皮肤广场 (45+)",
+        "键盘皮肤广场 (46+)",
         "https://workshop.kurocat.cc/keyboards/",
         true
       ],
@@ -6132,9 +6202,9 @@
     ],
     "site_name": "KuroCat Official Website",
     "title": "Gamepad & Mechanical Keyboard Desktop Typing Cat Guide | 45+ Free .kurokb Skins | KuroCat",
-    "desc": "KuroCat {tag} gamepad & 65% mechanical keyboard desktop cat guide: 45+ free .kurokb keyboard themes, live Xbox/PlayStation/Switch controller sync, 4-mode RGB marquee lighting, keycap legends, tail-typing toggle & one-click Game Mode.",
+    "desc": "KuroCat {tag} gamepad & 65% mechanical keyboard desktop cat guide: 46+ free .kurokb keyboard themes, live Xbox/PlayStation/Switch controller sync, 4-mode RGB marquee lighting, keycap legends, tail-typing toggle & one-click Game Mode.",
     "keywords": "gamepad desktop cat,mechanical keyboard desktop pet,kurokb keyboard skins,Xbox controller desktop pet,PlayStation Switch controller cat,RGB marquee keyboard pet,tail typing toggle,KuroCat Game Mode,desktop typing cat",
-    "og_alt": "KuroCat gamepad and 65% mechanical keyboard desktop typing cat guide (Xbox, PlayStation, Switch, 45+ .kurokb skins & 4-mode RGB marquee)",
+    "og_alt": "KuroCat gamepad and 65% mechanical keyboard desktop typing cat guide (Xbox, PlayStation, Switch, 46+ .kurokb skins & 4-mode RGB marquee)",
     "home_href": "/en/",
     "security_href": "/en/security/",
     "brand_aria": "Back to KuroCat Official Website",
@@ -6181,14 +6251,14 @@
         false
       ]
     ],
-    "kicker": "Gamepad & Keyboard Pet Guide · 45+ Free .kurokb Themes · Xbox / PS / Switch Sync",
-    "h1": "Gamepad & Mechanical Keyboard Desktop Typing Cat Guide: 45+ Free .kurokb Skins, RGB Marquee & Game Mode",
-    "lead_html": "Whether you code all day on a 65% mechanical keyboard or play action games with an Xbox, PlayStation, or Switch controller, <strong>KuroCat {tag}</strong> (<code>{win_size_mb}</code> portable Windows <code>.exe</code>, <code>{mac_size_mb}</code> macOS Universal, <code>{debarm_size}–{debamd_size}</code> Linux <code>.deb</code>) syncs every stick tilt and physical keystroke natively with zero lag — paired with <strong>45+ free community <code>.kurokb</code> mechanical keyboard skins</strong>, cross-platform <strong>4-mode RGB marquee lighting</strong>, and <strong>one-click Game Mode</strong>.",
-    "quick_answer_html": "<strong>30-Second Quick Start:</strong> Pick any of the <strong>45+ free <code>.kurokb</code> keyboard themes</strong> on the <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza</strong></a> and <strong>drag-and-drop it straight onto your desktop cat</strong>. Plug in an Xbox, PlayStation, or Switch controller to switch automatically into live gamepad grip with <code>75%–200%</code> floating key badges. Open <em>Settings</em> to toggle <strong>4-mode RGB Glow marquee</strong>, <strong>Keycap Legends</strong>, <strong>4-tier Multi-Key Typing</strong> (including turning off tail or hind-foot typing), and {tag}'s <strong>one-click Game Mode</strong>.",
+    "kicker": "Gamepad & Keyboard Pet Guide · 46+ Free .kurokb Themes · Xbox / PS / Switch Sync",
+    "h1": "Gamepad & Mechanical Keyboard Desktop Typing Cat Guide: 46+ Free .kurokb Skins, RGB Marquee & Game Mode",
+    "lead_html": "Whether you code all day on a 65% mechanical keyboard or play action games with an Xbox, PlayStation, or Switch controller, <strong>KuroCat {tag}</strong> (<code>{win_size_mb}</code> portable Windows <code>.exe</code>, <code>{mac_size_mb}</code> macOS Universal, <code>{debarm_size}–{debamd_size}</code> Linux <code>.deb</code>) syncs every stick tilt and physical keystroke natively with zero lag — paired with <strong>46+ free community <code>.kurokb</code> mechanical keyboard skins</strong>, cross-platform <strong>4-mode RGB marquee lighting</strong>, and <strong>one-click Game Mode</strong>.",
+    "quick_answer_html": "<strong>30-Second Quick Start:</strong> Pick any of the <strong>46+ free <code>.kurokb</code> keyboard themes</strong> on the <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza</strong></a> and <strong>drag-and-drop it straight onto your desktop cat</strong>. Plug in an Xbox, PlayStation, or Switch controller to switch automatically into live gamepad grip with <code>75%–200%</code> floating key badges. Open <em>Settings</em> to toggle <strong>4-mode RGB Glow marquee</strong>, <strong>Keycap Legends</strong>, <strong>4-tier Multi-Key Typing</strong> (including turning off tail or hind-foot typing), and {tag}'s <strong>one-click Game Mode</strong>.",
     "toc_aria": "Table of contents",
     "toc": [
       [
-        "1. 45+ Free .kurokb Keyboard Skins",
+        "1. 46+ Free .kurokb Keyboard Skins",
         "#kurokb-skins"
       ],
       [
@@ -6211,7 +6281,7 @@
     "stats_aria": "Gamepad and keyboard pet highlights",
     "stats": [
       [
-        "45+ Free .kurokb",
+        "46+ Free .kurokb",
         "65% Mechanical Keyboard Themes · Drag-and-Drop"
       ],
       [
@@ -6238,8 +6308,8 @@
       ],
       "steps": [
         {
-          "name": "Browse & download any of 45+ free .kurokb keyboard themes",
-          "text": "Visit workshop.kurocat.cc/keyboards/ to preview 45+ free 65% mechanical keyboard colorways (retro grey, Sakura Milk, Matcha Latte, Cyber Vapor, retro DMG, and more) and download your favorite .kurokb file."
+          "name": "Browse & download any of 46+ free .kurokb keyboard themes",
+          "text": "Visit workshop.kurocat.cc/keyboards/ to preview 46+ free 65% mechanical keyboard colorways (retro grey, Sakura Milk, Matcha Latte, Cyber Vapor, retro DMG, and more) and download your favorite .kurokb file."
         },
         {
           "name": "Drag and drop the .kurokb file directly onto your desktop cat",
@@ -6258,8 +6328,8 @@
     "sections": [
       {
         "id": "kurokb-skins",
-        "h2": "1. 45+ Free .kurokb Custom 65% Mechanical Keyboard Skins",
-        "p_html": "KuroCat renders a crisp anti-aliased rounded 65% mechanical keyboard natively across macOS (CoreGraphics), Windows (GDI+), and Linux (GTK3/Cairo) with matching chassis bevels, keycap skirts, and depressed key travel. Beyond the built-in palettes, the free <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza (workshop.kurocat.cc/keyboards/)</strong></a> hosts <strong>45+ community <code>.kurokb</code> keyboard themes</strong> — from retro grey keycaps and pastel matcha/sakura sets to high-contrast dark gaming decks. For full colorway tips and pairing with 140+ accessories, see the <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>Workshop Keyboards &amp; Accessories Guide</strong></a>.",
+        "h2": "1. 46+ Free .kurokb Custom 65% Mechanical Keyboard Skins",
+        "p_html": "KuroCat renders a crisp anti-aliased rounded 65% mechanical keyboard natively across macOS (CoreGraphics), Windows (GDI+), and Linux (GTK3/Cairo) with matching chassis bevels, keycap skirts, and depressed key travel. Beyond the built-in palettes, the free <a href=\"https://workshop.kurocat.cc/keyboards/\" target=\"_blank\" rel=\"noopener\"><strong>KuroCat Keyboard Skin Plaza (workshop.kurocat.cc/keyboards/)</strong></a> hosts <strong>46+ community <code>.kurokb</code> keyboard themes</strong> — from retro grey keycaps and pastel matcha/sakura sets to high-contrast dark gaming decks. For full colorway tips and pairing with 140+ accessories, see the <a href=\"https://workshop.kurocat.cc/guides/keyboards-and-accessories/\" target=\"_blank\" rel=\"noopener\"><strong>Workshop Keyboards &amp; Accessories Guide</strong></a>.",
         "cards": [
           {
             "tag": "Native Rounded Geometry",
@@ -6284,7 +6354,7 @@
         ],
         "ctas": [
           [
-            "Browse 45+ Free .kurokb Keyboards",
+            "Browse 46+ Free .kurokb Keyboards",
             "https://workshop.kurocat.cc/keyboards/",
             "amber"
           ],
@@ -6397,7 +6467,7 @@
             "primary"
           ],
           [
-            "Browse 45+ Free .kurokb Keyboards",
+            "Browse 46+ Free .kurokb Keyboards",
             "https://workshop.kurocat.cc/keyboards/",
             "amber"
           ],
@@ -6417,7 +6487,7 @@
     "faq_h": "Gamepad & Mechanical Keyboard Desktop Pet FAQ",
     "faq": [
       [
-        "How do I install the 45+ free .kurokb mechanical keyboard skins in KuroCat?",
+        "How do I install the 46+ free .kurokb mechanical keyboard skins in KuroCat?",
         "Open the free Keyboard Skin Plaza at workshop.kurocat.cc/keyboards/, download any .kurokb theme file, and drag-and-drop it straight onto your desktop cat window. You can drop up to 16 mixed .kurocat, .kurokb, and .kuroplugin files at once, and switch or delete custom keyboard themes anytime under Settings -> Appearance & Sound."
       ],
       [
@@ -6451,7 +6521,7 @@
         "/en/download/"
       ],
       [
-        "Keyboard Plaza (45+)",
+        "Keyboard Plaza (46+)",
         "https://workshop.kurocat.cc/keyboards/",
         true
       ],
@@ -6491,6 +6561,774 @@
       [
         "Security & SHA-256",
         "/en/security/"
+      ]
+    ]
+  },
+  "desktop-pet-for-coding": {
+    "lang": "zh",
+    "html_lang": "zh-CN",
+    "og_locale": "zh_CN",
+    "og_image": "https://kurocat.cc/assets/og-cover.png",
+    "out": "homepage/desktop-pet-for-coding/index.html",
+    "canonical": "https://kurocat.cc/desktop-pet-for-coding/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/desktop-pet-for-coding/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/desktop-pet-for-coding/"
+      ]
+    ],
+    "site_name": "KuroCat 官网",
+    "title": "写代码与办公轻量桌面打字猫指南 | 低占用·番茄钟·密码闭眼·鼠标穿透 | KuroCat",
+    "desc": "程序员与办公党轻量桌面打字猫指南（KuroCat v1.10.0 · MIT 开源）：448 KB–2.11 MB 纯原生极低 CPU/内存不抢 IDE，配番茄钟、密码框闭眼、Caps Lock 提示、鼠标穿透 Ctrl+Alt+Shift+P、听歌戴耳机自动静音呼噜、多屏 DPI 与开机自启。",
+    "keywords": "写代码桌面宠物,程序员桌宠,办公轻量打字猫,番茄钟桌宠,密码框闭眼桌宠,Caps Lock提示,鼠标穿透桌宠,低CPU占用桌宠,开源桌面打字猫,KuroCat",
+    "og_alt": "KuroCat 写代码与办公轻量桌面打字猫指南：极低占用、番茄钟、密码闭眼、Caps Lock 与鼠标穿透",
+    "home_href": "/",
+    "security_href": "/security/",
+    "brand_aria": "返回 KuroCat 官网首页",
+    "brand_alt": "KuroCat 官网标志",
+    "brand_label": "KuroCat 官网",
+    "nav_aria": "主导航",
+    "verified_badge": "GitHub 官方认证域名",
+    "crumb_home": "KuroCat 官网",
+    "crumb_page": "写代码与办公轻量桌宠指南",
+    "nav": [
+      [
+        "首页",
+        "/",
+        false
+      ],
+      [
+        "下载中心",
+        "/download/",
+        false
+      ],
+      [
+        "写代码与办公",
+        "/desktop-pet-for-coding/",
+        true
+      ],
+      [
+        "11 款插件指南",
+        "/kurocat-plugin-guide/",
+        false
+      ],
+      [
+        "Windows 指南",
+        "/windows-desktop-pet/",
+        false
+      ],
+      [
+        "macOS 指南",
+        "/macos-guide/",
+        false
+      ],
+      [
+        "Linux Wayland",
+        "/linux-wayland-desktop-pet/",
+        false
+      ],
+      [
+        "English",
+        "/en/desktop-pet-for-coding/",
+        false
+      ]
+    ],
+    "kicker": "编程与专注办公专项指南 · 基于 KuroCat {tag} ({date})",
+    "h1": "写代码与办公轻量桌面打字猫指南：极低占用、番茄钟、密码闭眼与鼠标穿透",
+    "lead_html": "在 VS Code、IntelliJ IDEA、Xcode、Neovim、终端与几十个浏览器标签页同时满载时，你还想在屏幕角落留一只跟着敲键盘、又不抢 CPU 与内存的桌面小猫吗？本指南围绕程序员与重度文字办公的真实痛点，完整拆解纯原生 MIT 开源桌宠 <strong>KuroCat {tag}</strong> 的<strong>极低资源占用、番茄钟专注插件、密码框自动闭眼、Caps Lock 大小写徽章、鼠标穿透唤回、听歌自动静音呼噜、多屏 DPI / 开机自启与零联网隐私边界</strong>。",
+    "quick_answer_html": "<strong>程序员与办公配置速查：</strong><strong>KuroCat {tag}</strong>（<code>kurocat.cc</code>）采用三端纯原生底层架构（Linux <strong>C++17 + GTK3 + Cairo</strong> <code>{debarm_size}–{debamd_size}</code>、Windows <strong>Win32 C++17 + GDI+</strong> <code>{win_size_mb}</code>、macOS <strong>Swift + AppKit + CoreGraphics</strong> <code>{mac_size_mb}</code>，<strong>零 Electron、零 Tauri、零内置 Chromium 运行时</strong>），闲置自动降帧至 30/20/10 fps 不抢 IDE 资源；搭配按需插件 <code>pomodoro-timer</code>（番茄钟不抢焦点）、<code>paw-cover-privacy</code>（密码捂眼）、<code>caps-lock-indicator</code>（大写提示）与 <code>hover-transparent</code>（悬停半透明躲避），配合鼠标穿透（Windows <code>Ctrl+Alt+Shift+P</code> 随时唤回）与听歌自动静音呼噜，全天常驻零干扰。",
+    "toc_aria": "页面目录",
+    "toc": [
+      [
+        "01. 为什么不抢 IDE 与浏览器资源",
+        "#low-overhead"
+      ],
+      [
+        "02. 写代码必备 4 款效率插件组合",
+        "#coding-plugins"
+      ],
+      [
+        "03. 鼠标穿透、深色主题与听歌静音呼噜",
+        "#ergonomics"
+      ],
+      [
+        "04. 多屏 DPI、开机自启与零联网隐私",
+        "#multimonitor-privacy"
+      ],
+      [
+        "05. 常见编码办公问答 FAQ",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "KuroCat 编码办公核心指标",
+    "stats": [
+      [
+        "{debarm_size}–{mac_size_mb}",
+        "三端纯原生包体 · 零 Electron/Tauri"
+      ],
+      [
+        "30/20/10 fps",
+        "闲置团成猫球自动逐级降帧省电"
+      ],
+      [
+        "Ctrl+Alt+Shift+P",
+        "Windows 完全穿透随时一键唤回"
+      ],
+      [
+        "MIT · 0 日志",
+        "按键仅存本地内存 · 密码框自动闭眼"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "low-overhead",
+        "h2": "1. 极低 CPU 与内存占用：为什么能和重型 IDE / Docker 和平共处？",
+        "p_html": "在 16 GB 笔记本上同时开着 IDEA / Xcode、本地容器与文档浏览器时，任何额外常驻上百 MB 内存的网页壳桌宠都会拖慢编译或触发风扇狂转。KuroCat 从底层避开了浏览器壳开销：",
+        "cards": [
+          {
+            "tag": "纯原生底层 · 零浏览器壳",
+            "h3": "448 KB–2.11 MB 三端独立原生编译",
+            "p_html": "Windows 为 <strong>Win32 C++17 + GDI+</strong> 单文件 <code>{win_size_mb}</code>（零 WebView2）；Linux / 统信 UOS 为 <strong>C++17 + GTK3 + Cairo</strong> <code>{debarm_size}–{debamd_size}</code> <code>.deb</code>（零 WebKitGTK）；macOS 为 <strong>Swift + AppKit + CoreGraphics</strong> <code>{mac_size_mb}</code> Universal 通用包（零 Rosetta，且仅在用户启用可选富交互插件时按需创建零依赖系统 <code>WKWebView</code>）。"
+          },
+          {
+            "tag": "智能降帧 · 4 档自动瞌睡",
+            "h3": "阅读文档或思考架构时自动进入低帧率节能",
+            "p_html": "KuroCat 并非无脑空转高刷：双手离开键盘进入阅读或开会状态后，小猫会按你在 <code>{tag}</code> 中选定的 <strong>4 档自动瞌睡延迟</strong>（<code>45 秒 / 3 分钟 / 5 分钟 / 从不</code>）自然团成猫球，并逐级降至 <strong>30 / 20 / 10 fps</strong> 省电；重新敲下第一行代码瞬间唤醒 60 fps 跟手拍键。"
+          },
+          {
+            "tag": "硬件级无冲 · 零抢焦点",
+            "h3": "Vim / Emacs 组合键、输入法与终端快捷键零冲突",
+            "p_html": "桌宠窗口始终保持非聚焦透明浮层（不抢编辑器光标），通过只读硬件输入层（macOS <code>IOHIDManager</code>、Windows <code>Raw Input</code>、Linux <code>XInput2 / evdev</code>）同步拍键，与 <code>fcitx5</code>、<code>ibus</code>、搜狗/微信输入法及终端多键组合完全和平共存。"
+          },
+          {
+            "tag": "按需扩展 · 本体永不臃肿",
+            "h3": "不需要的功能零内存负担",
+            "p_html": "番茄钟、Caps Lock 徽章、悬停半透与连击 WPM 测速全部拆分为独立 <code>.kuroplugin</code> 插件，未安装时不占任何 CPU 或内存；拖放到小猫窗口启用后，直接在 <code>{tag}</code> 三端原生可视化<strong>「插件设置…」</strong>窗口热重载调参。"
+          }
+        ]
+      },
+      {
+        "id": "coding-plugins",
+        "h2": "2. 程序员与文字办公推荐插件组合（免登录免费 · 可视化热重载）",
+        "p_html": "配合 146+ 款免费皮肤（含新上线的机甲风 <a href=\"https://workshop.kurocat.cc/skins/wgm/\" target=\"_blank\" rel=\"noopener\">钢铁侠·贾维斯</a>）与 46+ 款 65% 机械键盘皮肤，以下 5 款零联网免费 <code>.kuroplugin</code> 插件最适合写代码与专注办公场景（全部可在 <a href=\"/kurocat-plugin-guide/\">11 款免费插件全览指南</a> 查看详情）：",
+        "table": {
+          "headers": [
+            "插件名称（工坊直链）",
+            "核心编码/办公痛点",
+            "关键细节与交互"
+          ],
+          "rows": [
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/pomodoro-timer/\" target=\"_blank\" rel=\"noopener\"><strong>番茄专注钟 · 倒计时</strong></a> (<code>pomodoro-timer</code>)",
+              "沉浸写代码忘记起身休息，或切出 IDE 调计时器打断心流",
+              "悬停屏幕角落、<strong>绝不抢 IDE 键盘焦点</strong>；支持番茄专注/休息循环、最长 12 小时倒计时与秒表、鼠标滚轮直调时间、原位抽屉微调与到点轻风铃提醒"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/paw-cover-privacy/\" target=\"_blank\" rel=\"noopener\"><strong>密码捂眼隐私守护</strong></a> (<code>paw-cover-privacy</code>)",
+              "工位旁有人、录屏教程或会议共享屏幕时输入密码 / SSH 密钥 / API Token",
+              "KuroCat 本体在三端均支持<strong>密码框自动闭眼并暂停动画</strong>；叠加该插件后可切换双爪捂眼、害羞偷瞄或乖巧闭眼回避，仅接收焦点类型状态信号，绝不采集输入内容"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/caps-lock-indicator/\" target=\"_blank\" rel=\"noopener\"><strong>大小写锁定极简徽章</strong></a> (<code>caps-lock-indicator</code>)",
+              "无指示灯机械键盘或外接键鼠写代码、输密码时误开 Caps Lock",
+              "实时响应物理键盘 Caps Lock 状态，提供<strong>机械键帽 / 极简圆点 / 霓虹灯</strong>三种样式，一眼确认大写锁定状态"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/hover-transparent/\" target=\"_blank\" rel=\"noopener\"><strong>悬停半透明躲避</strong></a> (<code>hover-transparent</code>)",
+              "小猫放在右下角偶尔挡住 IDE 状态栏、终端输出或提交按钮",
+              "鼠标移到小猫上方时自动柔和淡出为半透明状态，底层文字与按钮清晰可见，光标移开后平滑恢复不打断操作"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/typing-combo-fx/\" target=\"_blank\" rel=\"noopener\"><strong>连击计数与 WPM 测速</strong></a> (<code>typing-combo-fx</code>)",
+              "写长文档或刷算法题时想看实时打字节奏与速度反馈",
+              "实时统计连击数与 WPM / KPM 速度，支持星光/霓虹/樱花/余烬轻量粒子；仅读取打字节拍，绝不记录敲下的具体字符"
+            ]
+          ]
+        },
+        "ctas": [
+          [
+            "查看全部 11 款插件完整指南",
+            "/kurocat-plugin-guide/",
+            "primary"
+          ],
+          [
+            "在浏览器 WebViewer 免费试玩插件 ↗",
+            "https://workshop.kurocat.cc/#plugins",
+            "amber"
+          ],
+          [
+            "下载 KuroCat {tag} 桌面端",
+            "/download/",
+            "alt"
+          ]
+        ]
+      },
+      {
+        "id": "ergonomics",
+        "h2": "3. 鼠标穿透唤回、深色 IDE 描边与听歌自动静音呼噜",
+        "p_html": "常驻一整天的桌面工具，防误触、视觉融合和音频礼仪同样重要：",
+        "list_type": "ul",
+        "items": [
+          "<strong>智能透明穿透 + 完全鼠标穿透（<code>Ctrl+Alt+Shift+P</code> 随时唤回）：</strong>小猫四周透明区域默认自动穿透点击；写代码或画原型想彻底杜绝误点小猫时，可在设置开启「完全鼠标穿透」。需要调整位置或关闭穿透时：<strong>Windows</strong> 按全局快捷键 <code>Ctrl + Alt + Shift + P</code>（或按住 <code>Alt</code> 右键小猫 / 点系统托盘图标），<strong>macOS</strong> 按住 <code>Option</code>（或点顶部菜单栏图标），<strong>Linux</strong> 按住 <code>Alt</code> 拖动或点系统托盘图标即可立刻唤回。",
+          "<strong>听歌自动戴耳机 &amp; <code>{tag}</code> 自动静音呼噜：</strong>戴上耳机听 Lo-fi 或歌单写代码时，KuroCat 复用系统原生媒体播放状态（macOS Now Playing / Windows SMTC / Linux MPRIS）自动戴上 2.5D 耳机随节拍点头飘音符；如果你平时喜欢开呼噜白噪音提神，<code>{tag}</code> 默认开启「听歌或全屏时自动静音呼噜」，放歌或全屏演示时平滑淡出，结束后自动恢复原音量且绝不改写你的持久化设置。",
+          "<strong>深色 IDE 主题清晰贴边：</strong>使用暗黑主题 VS Code / IDEA / 终端时，可在「外观与声音」为小猫开启柔和<strong>贴纸外描边</strong>并自由调整描边色（如暖白或浅灰），即使经典小黑猫停在纯黑终端上依然轮廓分明不融背景；双击小猫还能直接缩放大小并支持 <code>±180°</code> 磁吸旋转贴靠屏幕边缘。"
+        ]
+      },
+      {
+        "id": "multimonitor-privacy",
+        "h2": "4. 多屏高 DPI、三端开机自启与 MIT 零联网隐私边界",
+        "p_html": "无论你是外接 4K 竖屏双显的研发工位，还是对内网安全有严格要求的企业办公机，KuroCat 都保持干净可审计：",
+        "cards": [
+          {
+            "tag": "多屏 DPI · 负坐标对齐",
+            "h3": "主副屏混用缩放与竖屏视线精准追踪",
+            "p_html": "Windows 端原生启用 <strong>Per-Monitor V2 DPI</strong>，macOS 原生适配 Retina 与台前调度，Linux 端完成 XInput2 / Wayland 缩放与负坐标副屏逻辑锚点校准（#89），把小猫放在左侧或上方副屏也能准确转头追踪鼠标。"
+          },
+          {
+            "tag": "三端一键开机自启",
+            "h3": "无管理员提权、无驻留后台服务",
+            "p_html": "在右键「设置 → 互动与系统」即可一键开关开机自启：Windows 写入当前用户 <code>HKCU\\...\\Run</code>（免 UAC 提权），macOS 注册系统登录项，Linux 生成 <code>~/.config/autostart/kurocat.desktop</code>（支持延迟等待混成器就绪）。"
+          },
+          {
+            "tag": "MIT 开源 · 零按键上传",
+            "h3": "输入信号绝不离开本地易失内存",
+            "p_html": "全部键盘与鼠标事件仅在本地内存里驱动爪子动画与本地当日计数，<strong>不写按键日志、不植入遥测统计、不含广告</strong>；除用户主动或可选检查官方更新（严格校验 GitHub Release <code>SHA256SUMS.txt</code>）外零网络通信。"
+          },
+          {
+            "tag": "三端专项安装排障",
+            "h3": "按你的主力开发系统直达配置指南",
+            "p_html": "需要核对权限、SmartScreen、Homebrew 或 Wayland <code>evdev</code> 规则？直接查看 <a href=\"/windows-desktop-pet/\">Windows 10/11 桌宠指南</a>、<a href=\"/macos-guide/\">macOS 安装与权限指南</a> 或 <a href=\"/linux-wayland-desktop-pet/\">Linux 纯 Wayland 权限指南</a>。"
+          }
+        ],
+        "ctas": [
+          [
+            "前往官网高速下载中心",
+            "/download/",
+            "primary"
+          ],
+          [
+            "Windows 10/11 桌宠指南",
+            "/windows-desktop-pet/",
+            "alt"
+          ],
+          [
+            "macOS 安装与权限指南",
+            "/macos-guide/",
+            "alt"
+          ],
+          [
+            "Linux 纯 Wayland 权限指南",
+            "/linux-wayland-desktop-pet/",
+            "alt"
+          ],
+          [
+            "常见问题 FAQ 中心",
+            "/faq/",
+            "alt"
+          ],
+          [
+            "安全声明与 SHA-256 校验",
+            "/security/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "howto": {
+      "name": "3 分钟配置写代码与办公专用 KuroCat 轻量桌面打字猫工作流",
+      "description": "下载纯原生 KuroCat v1.10.0，搭配番茄钟、密码捂眼、Caps Lock 徽章与悬停半透明插件，并开启鼠标穿透与开机自启。",
+      "totalTime": "PT3M",
+      "tools": [
+        "KuroCat {tag} 纯原生桌面端（Windows / macOS / Linux）",
+        "KuroCat 官方插件市场（workshop.kurocat.cc/plugins/）"
+      ],
+      "steps": [
+        {
+          "name": "下载对应系统的纯原生安装包并核验 SHA-256",
+          "text": "前往 https://kurocat.cc/download/ 下载 Windows 单文件（1.69 MB）、macOS Universal（2.11 MB）或 Linux .deb（448–513 KB），核对官方 SHA256SUMS.txt 后启动并完成基础系统输入权限配置。"
+        },
+        {
+          "name": "按需拖放安装写代码效率插件",
+          "text": "从 https://workshop.kurocat.cc/plugins/ 免费下载 pomodoro-timer（番茄钟）、paw-cover-privacy（密码捂眼）、caps-lock-indicator（大写提示）或 hover-transparent（悬停半透），直接拖到桌面小猫身上即可启用，并在 v1.10.0 原生可视化「插件设置…」弹窗调参。"
+        },
+        {
+          "name": "开启鼠标穿透、听歌自动静音呼噜与开机自启",
+          "text": "右键小猫打开设置，在「互动与系统」勾选开机自启、听歌/全屏自动静音呼噜与鼠标穿透（Windows 按 Ctrl+Alt+Shift+P 或 Alt+右键唤回，macOS 按住 Option，Linux 按住 Alt），并在「外观与声音」为深色 IDE 开启柔和贴纸外描边。"
+        }
+      ]
+    },
+    "faq_h": "5. 写代码与办公使用 KuroCat 常见问题",
+    "faq": [
+      [
+        "写代码时一直开着 KuroCat，会拖慢 VS Code / IntelliJ / Xcode 编译或吃很多内存吗？",
+        "不会。KuroCat 采用纯原生架构（Windows Win32 C++17 + GDI+ 1.69 MB、Linux C++17 + GTK3 + Cairo 448–513 KB、macOS Swift + AppKit + CoreGraphics 2.11 MB），零 Electron、零 Tauri、零内置 Chromium 浏览器运行时；阅读文档或停手后还会按 4 档可调瞌睡延迟团成猫球自动降帧至 30/20/10 fps，不与 IDE 或浏览器争抢 CPU 与内存。"
+      ],
+      [
+        "在公司电脑输密码、SSH 口令或 API Token 时安全吗？会记录键盘内容吗？",
+        "安全。KuroCat 全程开源（MIT 协议）且零按键日志、零网络上传，所有输入信号仅驻留本地易失内存用于驱动猫爪动画；当焦点进入系统密码框时，小猫会自动闭眼并暂停动画与计数，还可以叠加免费的「密码捂眼隐私守护」（paw-cover-privacy）插件显示双爪捂眼动作。"
+      ],
+      [
+        "开启完全鼠标穿透防误触后，怎么快速唤回设置菜单或拖动小猫？",
+        "Windows 上随时按全局热键 Ctrl + Alt + Shift + P 即可一键切换完全鼠标穿透，也可按住 Alt 右键小猫或点击右下角系统托盘图标；macOS 按住 Option 键点击/拖动小猫或点击顶部菜单栏图标；Linux 按住 Alt 拖动小猫或点击系统托盘图标打开设置。"
+      ],
+      [
+        "番茄钟（pomodoro-timer）倒计时在写代码时会不会抢编辑器焦点或弹窗打断输入？",
+        "不会。番茄专注钟插件专为沉浸编码与文字办公设计，悬停在桌面角落且不抢夺键盘焦点，支持最长 12 小时倒计时/秒表、滚轮直调与轻风铃提醒，敲代码期间全程零焦点打断。"
+      ],
+      [
+        "写代码听歌时开了呼噜白噪音会和音乐叠在一起吵吗？",
+        "不会。KuroCat v1.10.0 新增默认开启的「听歌或全屏游戏自动静音呼噜」功能：系统播放音乐时小猫自动戴上 2.5D 耳机点头并平滑淡出呼噜声，暂停音乐后自动恢复你原本的呼噜设置，绝不篡改持久化配置。"
+      ],
+      [
+        "多台不同 DPI 的外接显示器（含左侧负坐标副屏）能正常跟手与开机自启吗？",
+        "可以。Windows 支持 Per-Monitor V2 多屏 DPI 与免 UAC 的 HKCU 注册表开机自启；macOS 适配 Retina 多屏与登录项；Linux 支持异形/负坐标双屏校准与 ~/.config/autostart/kurocat.desktop 自启模板。"
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat 官网",
+        "/"
+      ],
+      [
+        "官方下载中心",
+        "/download/"
+      ],
+      [
+        "11 款插件全览与使用指南",
+        "/kurocat-plugin-guide/"
+      ],
+      [
+        "开源纯原生桌宠架构指南",
+        "/open-source-desktop-pet/"
+      ],
+      [
+        "Windows 10/11 桌宠指南",
+        "/windows-desktop-pet/"
+      ],
+      [
+        "macOS 安装与权限指南",
+        "/macos-guide/"
+      ],
+      [
+        "Linux 纯 Wayland 指南",
+        "/linux-wayland-desktop-pet/"
+      ],
+      [
+        "手柄与机械键盘指南",
+        "/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "常见问题 FAQ",
+        "/faq/"
+      ],
+      [
+        "安全与 SHA-256",
+        "/security/"
+      ],
+      [
+        "官方插件市场",
+        "https://workshop.kurocat.cc/plugins/",
+        true
+      ]
+    ]
+  },
+  "en-desktop-pet-for-coding": {
+    "lang": "en",
+    "html_lang": "en",
+    "og_locale": "en_US",
+    "og_image": "https://kurocat.cc/assets/og-cover-en.png",
+    "out": "homepage/en/desktop-pet-for-coding/index.html",
+    "canonical": "https://kurocat.cc/en/desktop-pet-for-coding/",
+    "hreflang": [
+      [
+        "zh",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "zh-CN",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "zh-Hans",
+        "https://kurocat.cc/desktop-pet-for-coding/"
+      ],
+      [
+        "en",
+        "https://kurocat.cc/en/desktop-pet-for-coding/"
+      ],
+      [
+        "x-default",
+        "https://kurocat.cc/en/desktop-pet-for-coding/"
+      ]
+    ],
+    "site_name": "KuroCat Official Website",
+    "title": "Lightweight Desktop Pet for Coding & Office Work | Pomodoro, Privacy & Low CPU | KuroCat",
+    "desc": "Developer & office desktop typing cat guide (KuroCat v1.10.0, MIT): 448 KB–2.11 MB pure-native low CPU/RAM footprint, Pomodoro timer, password-field eye-close, Caps Lock badge, click-through (Ctrl+Alt+Shift+P), auto-mute purr, multi-DPI & autostart.",
+    "keywords": "desktop pet for coding,developer desktop pet,lightweight office typing cat,Pomodoro desktop pet,privacy password desktop pet,Caps Lock indicator,click-through desktop pet,low CPU desktop cat,MIT open source desktop pet,KuroCat",
+    "og_alt": "KuroCat lightweight desktop typing cat guide for coding and office work: low CPU, Pomodoro timer, privacy paws, Caps Lock badge and click-through",
+    "home_href": "/en/",
+    "security_href": "/en/security/",
+    "brand_aria": "Back to KuroCat Official Website",
+    "brand_alt": "KuroCat Official Logo",
+    "brand_label": "KuroCat Official",
+    "nav_aria": "Main navigation",
+    "verified_badge": "GitHub Verified Domain",
+    "crumb_home": "KuroCat Official",
+    "crumb_page": "Desktop Pet for Coding Guide",
+    "nav": [
+      [
+        "Home",
+        "/en/",
+        false
+      ],
+      [
+        "Downloads",
+        "/en/download/",
+        false
+      ],
+      [
+        "Coding & Office",
+        "/en/desktop-pet-for-coding/",
+        true
+      ],
+      [
+        "11 Plugins Guide",
+        "/en/kurocat-plugin-guide/",
+        false
+      ],
+      [
+        "Windows Guide",
+        "/en/windows-desktop-pet/",
+        false
+      ],
+      [
+        "macOS Guide",
+        "/en/macos-guide/",
+        false
+      ],
+      [
+        "Linux Wayland",
+        "/en/linux-wayland-desktop-pet/",
+        false
+      ],
+      [
+        "中文",
+        "/desktop-pet-for-coding/",
+        false
+      ]
+    ],
+    "kicker": "Developer & Focus Workflow Guide · Based on KuroCat {tag} ({date})",
+    "h1": "Lightweight Desktop Pet for Coding & Office Work: Low CPU, Pomodoro, Privacy Paws & Click-Through",
+    "lead_html": "Want a responsive typing cat perched on the corner of VS Code, IntelliJ IDEA, Xcode, Neovim, or your terminal without stealing RAM from builds, containers, or browser tabs? This practical workflow guide breaks down how pure-native MIT open-source <strong>KuroCat {tag}</strong> stays whisper-light while adding <strong>Pomodoro focus timers, automatic password-field eye-close, Caps Lock badges, hover-fade click-through, music headphones with auto-mute purr, multi-DPI autostart, and zero-network privacy</strong>.",
+    "quick_answer_html": "<strong>Developer Setup Summary:</strong> <strong>KuroCat {tag}</strong> (<code>kurocat.cc</code>) is compiled natively per OS — <strong>C++17 + GTK3 + Cairo</strong> on Linux (<code>{debarm_size}–{debamd_size}</code> <code>.deb</code>), <strong>Win32 C++17 + GDI+</strong> on Windows (<code>{win_size_mb}</code> single <code>.exe</code>), and <strong>Swift + AppKit + CoreGraphics</strong> on macOS (<code>{mac_size_mb}</code> Universal <code>.zip</code>) — with <strong>zero Electron, zero Tauri, and zero bundled Chromium runtime</strong>. It auto-throttles down to 30/20/10 fps when idle and pairs with zero-network plugins (<code>pomodoro-timer</code>, <code>paw-cover-privacy</code>, <code>caps-lock-indicator</code>, <code>hover-transparent</code>), full click-through (instant <code>Ctrl+Alt+Shift+P</code> recall on Windows), and automatic purr mute while music plays.",
+    "toc_aria": "Table of contents",
+    "toc": [
+      [
+        "01. Low CPU/RAM Alongside Heavy IDEs",
+        "#low-overhead"
+      ],
+      [
+        "02. Essential Coding & Focus Plugins",
+        "#coding-plugins"
+      ],
+      [
+        "03. Click-Through, Dark IDEs & Music Auto-Mute",
+        "#ergonomics"
+      ],
+      [
+        "04. Multi-Monitor DPI, Autostart & Privacy",
+        "#multimonitor-privacy"
+      ],
+      [
+        "05. Coding & Office FAQ",
+        "#faq"
+      ]
+    ],
+    "stats_aria": "KuroCat coding workflow metrics",
+    "stats": [
+      [
+        "{debarm_size}–{mac_size_mb}",
+        "Pure-native binaries · Zero Electron/Tauri"
+      ],
+      [
+        "30/20/10 fps",
+        "Auto-throttle sleep pacing when reading"
+      ],
+      [
+        "Ctrl+Alt+Shift+P",
+        "Instant Windows click-through toggle"
+      ],
+      [
+        "MIT · 0 Logs",
+        "Local RAM only · Auto password eye-close"
+      ]
+    ],
+    "sections": [
+      {
+        "id": "low-overhead",
+        "h2": "1. Ultra-Low CPU & RAM: Built Not to Fight Your IDE or Browser",
+        "p_html": "When your laptop is already running an IDE, local dev servers, containers, and dozens of documentation tabs, a desktop companion should never spin up a bundled browser engine:",
+        "cards": [
+          {
+            "tag": "Pure Native · Zero Browser Shell",
+            "h3": "448 KB–2.11 MB Native Binaries per OS",
+            "p_html": "Windows runs pure <strong>Win32 C++17 + GDI+</strong> (<code>{win_size_mb}</code> single <code>.exe</code>, zero WebView2); Linux runs pure <strong>C++17 + GTK3 + Cairo</strong> (<code>{debarm_size}–{debamd_size}</code> <code>.deb</code>, zero WebKitGTK); macOS runs pure <strong>Swift + AppKit + CoreGraphics</strong> (<code>{mac_size_mb}</code> Universal <code>.zip</code>, zero Rosetta, instantiating zero-dependency system <code>WKWebView</code> only on demand when an optional rich-overlay plugin is enabled)."
+          },
+          {
+            "tag": "Idle FPS Throttling · 4 Sleep Tiers",
+            "h3": "Automatic Power Saving During Code Reviews & Calls",
+            "p_html": "Instead of burning GPU cycles while you read docs, KuroCat curls into a cat-ball after your chosen <strong>4-tier auto-sleep delay</strong> (<code>45s / 3m / 5m / Never</code> in <code>{tag}</code>) and steps down smoothly to <strong>30 / 20 / 10 fps</strong> — waking instantaneously at 60 fps the moment your fingers hit the keyboard."
+          },
+          {
+            "tag": "Non-Focusable · Full NKRO",
+            "h3": "Zero Conflict with Vim Chords, Terminals & IMEs",
+            "p_html": "The overlay never steals window focus and reads hardware key states passively (<code>IOHIDManager</code> on macOS, <code>Raw Input</code> on Windows, <code>XInput2 / evdev</code> on Linux), staying 100% compatible with Vim/Emacs chords, terminal shortcuts, and <code>fcitx5</code> / <code>ibus</code> IMEs."
+          },
+          {
+            "tag": "Modular Add-Ons · Zero Bloat",
+            "h3": "Pay Only for the Utilities You Enable",
+            "p_html": "Focus timers, Caps Lock indicators, hover fade, and WPM counters live as optional <code>.kuroplugin</code> add-ons. Drop only what you want onto the cat and tune every option live in <code>{tag}</code>'s native visual <strong>Plugin Settings…</strong> dialog."
+          }
+        ]
+      },
+      {
+        "id": "coding-plugins",
+        "h2": "2. Recommended Free Coding & Office Plugin Stack (Zero Login)",
+        "p_html": "Alongside 146+ free cat skins (including the new <a href=\"https://workshop.kurocat.cc/skins/wgm/\" target=\"_blank\" rel=\"noopener\">Iron Man · J.A.R.V.I.S. (WGM)</a> skin) and 46+ 65% mechanical keyboard themes, these five zero-network <code>.kuroplugin</code> add-ons are tailored for coding and writing (see all 11 in our <a href=\"/en/kurocat-plugin-guide/\">11 Free .kuroplugin Desktop Plugins Guide</a>):",
+        "table": {
+          "headers": [
+            "Plugin (Official Workshop)",
+            "Coding / Office Pain Point Solved",
+            "Key Behavior & Controls"
+          ],
+          "rows": [
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/pomodoro-timer/\" target=\"_blank\" rel=\"noopener\"><strong>Pomodoro Timer &amp; Countdown</strong></a> (<code>pomodoro-timer</code>)",
+              "Losing track of deep-work blocks or breaking flow to open a browser timer",
+              "Floats quietly in the corner and <strong>never steals IDE keyboard focus</strong>; supports Pomodoro focus/break cycles, up to 12-hour countdown/stopwatch, scroll-wheel adjustment, and gentle chime alerts"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/paw-cover-privacy/\" target=\"_blank\" rel=\"noopener\"><strong>Password Eye-Cover Privacy</strong></a> (<code>paw-cover-privacy</code>)",
+              "Typing passwords, SSH passphrases, or API tokens while screen-sharing or pairing",
+              "KuroCat natively <strong>closes its eyes and pauses animations on password fields</strong> across all 3 OSes; adding this plugin adds dual-paw eye cover or shy peek styles using only password-focus boolean signals (zero keystroke capture)"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/caps-lock-indicator/\" target=\"_blank\" rel=\"noopener\"><strong>Caps Lock Indicator Badge</strong></a> (<code>caps-lock-indicator</code>)",
+              "Accidentally typing uppercase code or failing logins on indicator-free mechanical keyboards",
+              "Mirrors physical Caps Lock state immediately with <strong>Mechanical Keycap, Minimal Dot, or Neon</strong> badge styles"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/hover-transparent/\" target=\"_blank\" rel=\"noopener\"><strong>Hover Transparent Fade</strong></a> (<code>hover-transparent</code>)",
+              "Pet sitting over an IDE status bar, terminal prompt, or bottom-right button",
+              "Smoothly fades semi-transparent whenever your cursor moves over the cat so underlying code and controls stay unobstructed, restoring cleanly once you move away"
+            ],
+            [
+              "<a href=\"https://workshop.kurocat.cc/plugins/typing-combo-fx/\" target=\"_blank\" rel=\"noopener\"><strong>Typing Combo FX &amp; WPM</strong></a> (<code>typing-combo-fx</code>)",
+              "Tracking coding burst rhythm and live WPM / KPM speed without external loggers",
+              "Displays live combo streaks, WPM/KPM pacing, and optional lightweight particles using keystroke cadence only — never logging typed characters"
+            ]
+          ]
+        },
+        "ctas": [
+          [
+            "Read Full 11-Plugin Guide",
+            "/en/kurocat-plugin-guide/",
+            "primary"
+          ],
+          [
+            "Try 10 Plugins Live in WebViewer ↗",
+            "https://workshop.kurocat.cc/#plugins",
+            "amber"
+          ],
+          [
+            "Download KuroCat {tag}",
+            "/en/download/",
+            "alt"
+          ]
+        ]
+      },
+      {
+        "id": "ergonomics",
+        "h2": "3. Click-Through Recall, Dark IDE Outlines & Music Auto-Mute Purr",
+        "p_html": "Small daily ergonomics make the difference between a novelty toy and a genuine all-day desk companion:",
+        "list_type": "ul",
+        "items": [
+          "<strong>Smart &amp; Full Click-Through with Instant Recall (<code>Ctrl+Alt+Shift+P</code>):</strong> Transparent pixels always pass clicks through. Turn on <em>Full Click-Through</em> to guarantee zero accidental grabs while coding or reviewing PRs — recall anytime via global hotkey <code>Ctrl + Alt + Shift + P</code> or <code>Alt</code> + right-click / tray icon on <strong>Windows</strong>, holding <code>Option</code> or clicking the menu bar icon on <strong>macOS</strong>, or holding <code>Alt</code> / using the system tray on <strong>Linux</strong>.",
+          "<strong>Auto Music Headphones &amp; <code>{tag}</code> Auto-Mute Purr:</strong> When you put on focus playlists, KuroCat reads native OS playback status (macOS Now Playing, Windows SMTC, Linux MPRIS), slips on 2.5D headphones with floating notes, and automatically fades out cat purr white noise during music or fullscreen apps — restoring your saved purr setting smoothly afterward without mutating preferences.",
+          "<strong>Crisp Visibility on Dark IDE Themes:</strong> Enable the soft customizable <strong>outer sticker outline</strong> under <em>Appearance &amp; Sound</em> so even the Classic Black Cat stands out crisply against dark VS Code, IntelliJ, or terminal palettes; double-click anytime to resize or snap-rotate <code>±180°</code> onto any screen edge."
+        ]
+      },
+      {
+        "id": "multimonitor-privacy",
+        "h2": "4. Multi-Monitor DPI, Clean Autostart & MIT Zero-Network Privacy",
+        "p_html": "Designed for dual-4K developer desks and strict work-laptop security policies:",
+        "cards": [
+          {
+            "tag": "Multi-DPI · Negative Coordinates",
+            "h3": "Accurate Gaze & Anchoring Across Vertical & Mixed-DPI Displays",
+            "p_html": "Windows enables <strong>Per-Monitor V2 DPI</strong> natively, macOS supports Retina &amp; Stage Manager, and Linux aligns negative-coordinate / mixed-DPI displays cleanly (#89) so parking the cat on a left or top monitor keeps head tracking accurate."
+          },
+          {
+            "tag": "Clean 3-OS Login Autostart",
+            "h3": "Zero UAC Elevation & Zero Background Services",
+            "p_html": "Toggle <em>Start at Login</em> inside <em>Settings → Interaction &amp; System</em>: Windows writes a clean per-user <code>HKCU\\...\\Run</code> entry (no admin UAC), macOS uses standard Login Items, and Linux supports <code>~/.config/autostart/kurocat.desktop</code>."
+          },
+          {
+            "tag": "MIT Open Source · Zero Upload",
+            "h3": "Keystrokes Never Leave Local Volatile RAM",
+            "p_html": "All key and cursor events exist strictly in local RAM to animate paws and update local counters — <strong>zero keystroke logging, zero telemetry, zero ads</strong>. The only optional network request checks official updates verified against GitHub Release <code>SHA256SUMS.txt</code>."
+          },
+          {
+            "tag": "OS-Specific Setup Guides",
+            "h3": "Jump Straight to Your Primary Dev Platform",
+            "p_html": "Need SmartScreen/SHA-256 commands, Homebrew Cask / Input Monitoring steps, or pure Wayland <code>evdev</code> rules? Open our <a href=\"/en/windows-desktop-pet/\">Windows 10/11 Guide</a>, <a href=\"/en/macos-guide/\">macOS Setup Guide</a>, or <a href=\"/en/linux-wayland-desktop-pet/\">Linux &amp; Pure Wayland Guide</a>."
+          }
+        ],
+        "ctas": [
+          [
+            "Go to Official Download Center",
+            "/en/download/",
+            "primary"
+          ],
+          [
+            "Windows 10/11 Desktop Pet Guide",
+            "/en/windows-desktop-pet/",
+            "alt"
+          ],
+          [
+            "macOS Setup & Permissions Guide",
+            "/en/macos-guide/",
+            "alt"
+          ],
+          [
+            "Linux & Pure Wayland Guide",
+            "/en/linux-wayland-desktop-pet/",
+            "alt"
+          ],
+          [
+            "Full FAQ & Troubleshooting Hub",
+            "/en/faq/",
+            "alt"
+          ],
+          [
+            "Security & SHA-256 Verification",
+            "/en/security/",
+            "alt"
+          ]
+        ]
+      }
+    ],
+    "howto": {
+      "name": "How to Set Up KuroCat as a Lightweight Coding & Office Desktop Pet in 3 Minutes",
+      "description": "Install native KuroCat v1.10.0, add Pomodoro, Privacy Paws, Caps Lock, and Hover Fade plugins, and configure click-through and login autostart.",
+      "totalTime": "PT3M",
+      "tools": [
+        "KuroCat {tag} native desktop build (Windows, macOS, or Linux)",
+        "Official KuroCat Plugin Market (workshop.kurocat.cc/plugins/)"
+      ],
+      "steps": [
+        {
+          "name": "Download the native build and verify SHA-256",
+          "text": "Download the 1.69 MB Windows portable .exe, 2.11 MB macOS Universal .zip, or 448–513 KB Linux .deb from https://kurocat.cc/en/download/, verify against SHA256SUMS.txt, and grant OS input permissions if prompted."
+        },
+        {
+          "name": "Drag and drop focus & privacy plugins onto the cat",
+          "text": "Download pomodoro-timer, paw-cover-privacy, caps-lock-indicator, or hover-transparent from https://workshop.kurocat.cc/plugins/, drop them onto your desktop cat, and customize options live in v1.10.0's native visual Plugin Settings window."
+        },
+        {
+          "name": "Enable click-through, auto-mute purr, dark-IDE outline & autostart",
+          "text": "Open Settings → Interaction & System to toggle Start at Login, Auto-Mute Purr on Music/Fullscreen, and Full Click-Through (recall with Ctrl+Alt+Shift+P on Windows, Option on macOS, or Alt/tray on Linux), then toggle a soft sticker outline under Appearance & Sound for dark IDE themes."
+        }
+      ]
+    },
+    "faq_h": "5. Coding & Office Workflow FAQ",
+    "faq": [
+      [
+        "Will keeping KuroCat open all day slow down VS Code, IntelliJ, Xcode, or Chrome?",
+        "No. KuroCat is compiled natively per OS (1.69 MB Win32 C++17 + GDI+ on Windows, 448–513 KB C++17 + GTK3 + Cairo on Linux, 2.11 MB Swift + AppKit + CoreGraphics on macOS) with zero Electron, zero Tauri, and zero bundled Chromium runtime. When you stop typing, it curls into a sleeping cat-ball and throttles down to 30/20/10 fps automatically."
+      ],
+      [
+        "Is KuroCat safe on a work laptop when typing passwords, SSH keys, or API secrets?",
+        "Yes. KuroCat is 100% MIT open source with zero keystroke logging, zero telemetry, and zero network upload — input signals stay strictly in local volatile RAM. Whenever a password field is focused, KuroCat automatically closes its eyes and pauses animations, and you can optionally add the free paw-cover-privacy plugin for dual-paw eye cover."
+      ],
+      [
+        "How do I toggle Full Click-Through back off without losing access to Settings?",
+        "On Windows, press the global shortcut Ctrl + Alt + Shift + P anytime (or hold Alt and right-click the cat / use the system tray icon). On macOS, hold Option to interact or click the menu bar icon. On Linux, hold Alt to drag or click the system tray icon."
+      ],
+      [
+        "Does the Pomodoro Timer plugin steal keyboard focus while I am typing code?",
+        "No. The pomodoro-timer .kuroplugin floats cleanly in the corner without taking keyboard focus away from your editor or terminal, supporting Pomodoro work/break cycles, up to 12-hour countdowns/stopwatches, scroll-wheel tuning, and gentle chimes."
+      ],
+      [
+        "Will cat purr white noise clash with my coding music playlist?",
+        "No. KuroCat v1.10.0 automatically detects music playback (macOS Now Playing, Windows SMTC, Linux MPRIS) and fullscreen apps: the cat puts on 2.5D headphones and smoothly mutes purr audio, restoring your original purr preference once playback stops without overwriting saved settings."
+      ],
+      [
+        "Does KuroCat handle mixed-DPI multi-monitor setups and login autostart cleanly?",
+        "Yes. Windows supports Per-Monitor V2 DPI and no-UAC HKCU registry autostart; macOS supports Retina multi-display layouts and Login Items; Linux supports negative-coordinate multi-monitor alignment and ~/.config/autostart/kurocat.desktop."
+      ]
+    ],
+    "footer_links": [
+      [
+        "KuroCat Official",
+        "/en/"
+      ],
+      [
+        "Download Center",
+        "/en/download/"
+      ],
+      [
+        "11 Free Plugins Guide",
+        "/en/kurocat-plugin-guide/"
+      ],
+      [
+        "Open-Source Native Pet Guide",
+        "/en/open-source-desktop-pet/"
+      ],
+      [
+        "Windows 10/11 Guide",
+        "/en/windows-desktop-pet/"
+      ],
+      [
+        "macOS Setup Guide",
+        "/en/macos-guide/"
+      ],
+      [
+        "Pure Wayland Guide",
+        "/en/linux-wayland-desktop-pet/"
+      ],
+      [
+        "Gamepad & Keyboard Guide",
+        "/en/gamepad-and-keyboard-pet/"
+      ],
+      [
+        "FAQ & Troubleshooting",
+        "/en/faq/"
+      ],
+      [
+        "Security & SHA-256",
+        "/en/security/"
+      ],
+      [
+        "Official Plugin Market",
+        "https://workshop.kurocat.cc/plugins/",
+        true
       ]
     ]
   }

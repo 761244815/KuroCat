@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Linux / Wayland 与统信 UOS、银河麒麟安装与排障指南 | KuroCat 官网</title>
-  <meta name="description" content="KuroCat v1.10.0 纯原生 Linux 与统信 UOS / 银河麒麟桌宠指南（MIT 免费 · 448 KB）：含 Wayland evdev 免 root 权限、免 sudo tar.gz、UOS 防黑底、145+ 皮肤与 11 插件。" />
+  <meta name="description" content="KuroCat v1.10.0 纯原生 Linux 与统信 UOS / 银河麒麟桌宠指南（MIT 免费 · 448 KB）：C++17 + GTK3/Cairo 零 Electron/Tauri，含 Wayland evdev 免 root 权限、免 sudo tar.gz、UOS 防黑底、146+ 皮肤与 11 插件。" />
   <meta name="keywords" content="Linux桌宠,统信UOS桌宠,银河麒麟桌宠,Wayland桌宠,KuroCat Linux,Deepin特效模式黑底,evdev input用户组,fcitx5桌宠,Linux开机自启动desktop,KuroCat官网" />
   <meta name="author" content="chanke17" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="zh_CN" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:title" content="Linux / Wayland 与统信 UOS、银河麒麟安装与排障指南 | KuroCat 官网" />
-  <meta property="og:description" content="KuroCat v1.10.0 纯原生 Linux / Wayland 与统信 UOS / 银河麒麟安装排障指南（MIT 免费 · 448 KB）：免 root evdev、免 sudo tar.gz 与 145+ 皮肤 / 11 插件。" />
+  <meta property="og:description" content="KuroCat v1.10.0 纯原生 Linux / Wayland 与统信 UOS / 银河麒麟安装排障指南（MIT 免费 · 448 KB）：C++17 + GTK3/Cairo 零 Electron/Tauri，免 root evdev、免 sudo tar.gz 与 146+ 皮肤 / 11 插件。" />
   <meta property="og:url" content="https://kurocat.cc/linux-uos-guide/" />
   <meta property="og:image" content="https://kurocat.cc/assets/og-cover.png" />
   <meta property="og:image:width" content="1200" />
@@ -77,7 +77,7 @@
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Linux (Ubuntu, Debian, Arch, Fedora, Deepin), UnionTech UOS 20, Kylin V10 (x86_64 & ARM64)",
         "softwareVersion": "1.10.0",
-        "dateModified": "2026-12-25",
+        "dateModified": "2026-12-30",
         "fileSize": "513KB",
         "license": "https://opensource.org/licenses/MIT",
         "isAccessibleForFree": true,
@@ -344,7 +344,7 @@
 
     <span class="kicker">Linux / 国产系统纯原生指南 · 同步最新 v1.10.0 (2026-12-22)</span>
     <h1>Linux / Wayland 与统信 UOS、银河麒麟安装与排障指南</h1>
-    <p class="lead"><strong>KuroCat</strong>（唯一官网 <code>kurocat.cc</code>，开源主仓 <code>github.com/chanke17/KuroCat</code>）Linux 版采用纯 <strong>C++17 + GTK3 / Cairo</strong> 原生构建，<strong>零 Electron、零 Tauri、零 WebKit2GTK 依赖</strong>。<strong>自 v1.8.0 起已原生支持 X11 与纯 Wayland（<code>evdev</code> + <code>udev uaccess</code> 免 root 全局键鼠监听，并非只能跑 X11）</strong>；基于 Debian 10（<code>glibc 2.28</code>）基线编译，<code>.deb</code> 仅 <strong>448–513 KB</strong>，原生覆盖 Ubuntu、Debian、Arch、Fedora、Deepin、<strong>统信 UOS 20</strong> 与 <strong>银河麒麟 Kylin V10</strong>（<code>x86_64</code> 与飞腾/鲲鹏 <code>ARM64</code>）。</p>
+    <p class="lead"><strong>KuroCat</strong>（唯一官网 <code>kurocat.cc</code>，开源主仓 <code>github.com/chanke17/KuroCat</code>）是 <strong>100% 纯原生跨平台架构</strong>：Linux 版采用纯 <strong>C++17 + GTK3 + Cairo</strong> 原生构建（<code>.deb</code> 仅 <strong>448–513 KB</strong>，连插件浮层也用 Cairo 原生绘制，<strong>零 Electron、零 Tauri、零 WebKitGTK、零内置浏览器/Chromium 运行时</strong>；同源 Windows 版为纯原生 Win32 C++17 + GDI+ <code>1.69 MB</code> 单文件 <code>.exe</code>，macOS 版为纯原生 Swift + AppKit + CoreGraphics <code>2.11 MB</code> Universal <code>.zip</code>）。<strong>自 v1.8.0 起已原生支持 X11 与纯 Wayland（<code>evdev</code> + <code>udev uaccess</code> 免 root 全局键鼠监听，并非只能跑 X11）</strong>；基于 Debian 10（<code>glibc 2.28</code>）基线编译，原生覆盖 Ubuntu、Debian、Arch、Fedora、Deepin、<strong>统信 UOS 20</strong> 与 <strong>银河麒麟 Kylin V10</strong>（<code>x86_64</code> 与飞腾/鲲鹏 <code>ARM64</code>）。</p>
 
     <nav class="toc" aria-label="页面目录">
       <a href="#compare-uos">00. UOS / Linux 桌宠对比</a>
@@ -489,7 +489,7 @@ EOF</code></pre>
         <a class="cta" href="/download/?os=linux">前往下载 Linux / UOS / 麒麟 v1.10.0 →</a>
         <a class="cta cta-alt" href="/linux-wayland-desktop-pet/">纯 Wayland 桌面宠物与 evdev 权限专项指南</a>
         <a class="cta cta-alt" href="https://workshop.kurocat.cc/guides/linux-skin-import/" target="_blank" rel="noopener">Linux 皮肤与插件导入教程 ↗</a>
-        <a class="cta cta-alt" href="/skins-and-plugins/">浏览 145+ 款免费皮肤与 11 款插件</a>
+        <a class="cta cta-alt" href="/skins-and-plugins/">浏览 146+ 款免费皮肤与 11 款插件</a>
         <a class="cta cta-alt" href="/security/">核对 Linux SHA-256 校验值</a>
         <a class="cta cta-alt" href="/obs-guide/">OBS 直播透明捕获指南</a>
       </div>
@@ -532,6 +532,7 @@ EOF</code></pre>
         <a href="/">KuroCat 官网</a> ·
         <a href="/download/">国内高速下载</a> ·
         <a href="/linux-wayland-desktop-pet/">Linux 纯 Wayland 指南</a> ·
+        <a href="/desktop-pet-for-coding/">写代码与办公轻量桌宠指南</a> ·
         <a href="/macos-guide/">macOS 指南</a> ·
         <a href="/skins-and-plugins/">皮肤与插件指南</a> ·
         <a href="/changelog/">更新日志 (v1.10.0)</a> ·

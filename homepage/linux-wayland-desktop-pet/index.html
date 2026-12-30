@@ -69,7 +69,7 @@
       "inLanguage": "zh-CN",
       "mainEntityOfPage": "https://kurocat.cc/linux-wayland-desktop-pet/",
       "image": "https://kurocat.cc/assets/og-cover.png",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Person",
         "name": "chanke17",
@@ -138,6 +138,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "KuroCat 的 Linux Wayland 版是用 Electron 或 Tauri 打包的吗？三端真实技术栈是什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "都不是。KuroCat（kurocat.cc / chanke17/KuroCat）全程不使用 Electron、不使用 Tauri、不内置任何 Chromium/浏览器运行时：Linux 版采用纯原生 C++17 + GTK3 + Cairo（x86_64/ARM64 .deb 仅 448–513 KB，零 WebKitGTK，连插件浮层也用 Cairo 绘制），通过 X11 XInput2 与纯 Wayland 只读 evdev / udev uaccess 响应全局输入；Windows 版采用纯原生 Win32 C++17 + GDI+（1.69 MB 单文件 .exe，零 WebView2）；macOS 版采用纯原生 Swift + AppKit + CoreGraphics（2.11 MB Universal .zip，仅在用户启用可选富交互 .kuroplugin 插件时按需创建系统零依赖 WKWebView）。"
+          }
+        },
+        {
+          "@type": "Question",
           "name": "KuroCat 在纯 Wayland（GNOME / KDE / Hyprland / Sway）下不需要 root 就能全局响应打字吗？",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -181,7 +189,7 @@
           "name": "Linux 版体积有多大？需要额外安装 Electron、Qt 或 WebKit2GTK 吗？",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 145+ 免费皮肤与 11 款插件。"
+            "text": "不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 146+ 免费皮肤与 11 款插件。"
           }
         }
       ]
@@ -514,8 +522,8 @@
 
     <span class="kicker">Linux &amp; 纯 Wayland 专项安装与权限指南 · KuroCat v1.10.0 (2026-12-22)</span>
     <h1>Linux 与纯 Wayland 原生桌面打字猫完整安装与权限指南</h1>
-    <p class="lead">在 Ubuntu、Fedora、Arch、GNOME、KDE Plasma、Hyprland、Sway 或统信 UOS / 银河麒麟上寻找一款<strong>不依赖浏览器内核、体积极小且在纯 Wayland 下也能实时跟手敲键盘</strong>的开源桌面宠物？本指南实事求是拆解 <strong>KuroCat v1.10.0</strong>（C++17 + GTK3 + Cairo，<code>.deb</code> 仅 <strong>448 KB–513 KB</strong>）在 X11 与纯 Wayland 下的输入原理、最小权限授权、各合成器适配细节与本地零联网隐私边界。</p>
-    <div class="quick-answer"><strong>核心速查：</strong>KuroCat Linux 版不打包浏览器运行库，<code>.deb</code> 仅 <strong>448 KB–513 KB</strong>、免 sudo <code>.tar.gz</code> 仅 <strong>584 KB–634 KB</strong>（基于 Debian 10 <code>glibc 2.28</code>，原生覆盖 <code>x86_64</code> 与 <code>ARM64</code>）。<strong>X11 会话</strong>通过 <code>XInput2</code> 开箱即用；<strong>纯 Wayland 会话</strong>自 v1.8.0 起通过内核只读 <code>evdev</code>（<code>/dev/input/event*</code>）+ 最小会话级 <code>udev uaccess</code> 规则实现免 root 全局键鼠监听——安装 <code>.deb</code> 自动部署规则，注销重登一次即可生效；使用 <code>.tar.gz</code> 或 Arch/Fedora 可执行 <code>bash install.sh --with-input-access</code> 或一次性加入 <code>input</code> 用户组。</div>
+    <p class="lead">在 Ubuntu、Fedora、Arch、GNOME、KDE Plasma、Hyprland、Sway 或统信 UOS / 银河麒麟上寻找一款<strong>纯原生 C++17 + GTK3 + Cairo（零 Electron、零 Tauri、零 WebKitGTK、零内置 Chromium 浏览器运行时）且在纯 Wayland 下实时跟手敲键盘</strong>的开源桌面宠物？本指南实事求是拆解 <strong>KuroCat v1.10.0</strong>（Linux <code>.deb</code> 仅 <strong>448 KB–513 KB</strong>，同源跨端 Windows Win32 C++17 + GDI+ <code>1.69 MB</code> / macOS Swift + CoreGraphics <code>2.11 MB</code>）在 X11 与纯 Wayland 下的输入原理、最小权限授权、各合成器适配细节与本地零联网隐私边界。</p>
+    <div class="quick-answer"><strong>纯原生技术栈与权限速查：</strong>KuroCat（<code>kurocat.cc</code> / <code>chanke17/KuroCat</code>）是 <strong>100% 纯原生底层架构</strong>——Linux 采用 <strong>C++17 + GTK3 + Cairo</strong>（<code>.deb</code> 仅 <strong>448 KB–513 KB</strong>，免 sudo <code>.tar.gz</code> 仅 <strong>584 KB–634 KB</strong>，连插件浮层也用 Cairo 原生绘制），Windows 采用 <strong>Win32 C++17 + GDI+</strong>（单文件 <code>1.69 MB</code>），macOS 采用 <strong>Swift + AppKit + CoreGraphics</strong>（Universal 通用包 <code>2.11 MB</code>，仅启用可选富交互插件时按需调用零依赖系统 <code>WKWebView</code>）——<strong>全平台零 Electron、零 Tauri、零内置浏览器/Chromium 运行时</strong>。在 Linux 上，<strong>X11 会话</strong>通过 <code>XInput2</code> 开箱即用；<strong>纯 Wayland 会话</strong>自 v1.8.0 起通过内核只读 <code>evdev</code>（<code>/dev/input/event*</code>）+ 最小会话级 <code>udev uaccess</code> 规则实现免 root 全局键鼠监听——安装 <code>.deb</code> 自动部署规则，注销重登一次即可生效；使用 <code>.tar.gz</code> 或 Arch/Fedora 可执行 <code>bash install.sh --with-input-access</code> 或一次性加入 <code>input</code> 用户组。</div>
 
     <nav class="toc" aria-label="页面目录">
       <a href="#x11-vs-wayland">01. X11 与纯 Wayland 输入架构</a>
@@ -526,10 +534,10 @@
     </nav>
 
     <section class="stats" aria-label="KuroCat Linux 与 Wayland 核心指标">
-      <div class="stat"><strong>448 KB–513 KB</strong><span>原生 GTK3/Cairo .deb（x86_64 &amp; ARM64）</span></div>
+      <div class="stat"><strong>448 KB–513 KB</strong><span>纯原生 GTK3 + Cairo .deb（零 Electron/Tauri）</span></div>
       <div class="stat"><strong>584 KB–634 KB</strong><span>免 sudo 用户目录 .tar.gz（UOS/麒麟友好）</span></div>
       <div class="stat"><strong>TAG+=&quot;uaccess&quot;</strong><span>最小会话级 udev ACL · 零 setuid 零 0666</span></div>
-      <div class="stat"><strong>145+ / 11</strong><span>免费社区皮肤 &amp; 原生 GTK 可视化插件设置</span></div>
+      <div class="stat"><strong>146+ / 46+ / 11</strong><span>免费社区皮肤 / 键盘皮肤 &amp; 原生 GTK 插件设置</span></div>
     </section>
 
     <section class="box" id="x11-vs-wayland">
@@ -594,7 +602,7 @@ sudo usermod -aG input &quot;$USER&quot;</code></pre>
       </tbody></table></div>
       <ul>
         <li><strong>v1.10.0 Linux 同步新特性：</strong>原生 GTK 主从分栏「插件设置与管理」可视化窗口（11 款 <code>.kuroplugin</code> 实时热重载）、一键「游戏模式」（始终握鼠标 + 锁定视线居中 + 静音呼噜，退出还原）、听歌/全屏游戏自动静音呼噜、75%–200% 键盘悬浮气泡字号缩放与 4 档自动瞌睡延迟。</li>
-        <li><strong>自定义皮肤与工坊直达：</strong>所有 <strong>145+ 款免费社区皮肤</strong>、140+ 配饰与 45+ 机械键盘主题全部三端通用，直接拖进小猫窗口即刻生效，保存在 <code>~/.local/share/kurocat/skins/</code> 升级不丢失。详见 <a href="/skins-and-plugins/">皮肤与插件完全指南</a>、<a href="https://workshop.kurocat.cc/guides/photo-to-cat-skin/" target="_blank" rel="noopener">传猫照做 2.5D 皮肤教程</a> 与 <a href="https://workshop.kurocat.cc/guides/keyboards-and-accessories/" target="_blank" rel="noopener">机械键盘与 140+ 配饰搭配指南</a>。</li>
+        <li><strong>自定义皮肤与工坊直达：</strong>所有 <strong>146+ 款免费社区皮肤</strong>、140+ 配饰与 46+ 机械键盘主题全部三端通用，直接拖进小猫窗口即刻生效，保存在 <code>~/.local/share/kurocat/skins/</code> 升级不丢失。详见 <a href="/skins-and-plugins/">皮肤与插件完全指南</a>、<a href="https://workshop.kurocat.cc/guides/photo-to-cat-skin/" target="_blank" rel="noopener">传猫照做 2.5D 皮肤教程</a> 与 <a href="https://workshop.kurocat.cc/guides/keyboards-and-accessories/" target="_blank" rel="noopener">机械键盘与 140+ 配饰搭配指南</a>。</li>
       </ul>
       <div class="cta-row">
         <a class="cta cta-amber" href="/skins-and-plugins/">查看皮肤与 11 款插件指南</a>
@@ -627,6 +635,10 @@ sha256sum KuroCat-Linux-arm64.deb
     <section class="box" id="faq">
       <h2>5. Linux 与纯 Wayland 桌面宠物常见问题 FAQ</h2>
       <details class="qa" open>
+        <summary>KuroCat 的 Linux Wayland 版是用 Electron 或 Tauri 打包的吗？三端真实技术栈是什么？</summary>
+        <p>都不是。KuroCat（kurocat.cc / chanke17/KuroCat）全程不使用 Electron、不使用 Tauri、不内置任何 Chromium/浏览器运行时：Linux 版采用纯原生 C++17 + GTK3 + Cairo（x86_64/ARM64 .deb 仅 448–513 KB，零 WebKitGTK，连插件浮层也用 Cairo 绘制），通过 X11 XInput2 与纯 Wayland 只读 evdev / udev uaccess 响应全局输入；Windows 版采用纯原生 Win32 C++17 + GDI+（1.69 MB 单文件 .exe，零 WebView2）；macOS 版采用纯原生 Swift + AppKit + CoreGraphics（2.11 MB Universal .zip，仅在用户启用可选富交互 .kuroplugin 插件时按需创建系统零依赖 WKWebView）。</p>
+      </details>
+      <details class="qa">
         <summary>KuroCat 在纯 Wayland（GNOME / KDE / Hyprland / Sway）下不需要 root 就能全局响应打字吗？</summary>
         <p>可以。自 v1.8.0 起，KuroCat 在纯 Wayland 会话通过内核 evdev（/dev/input/event*）配合最小会话级 udev uaccess 规则（99-kurocat-input-uaccess.rules）实现免 root 全局键鼠监听。安装官方 .deb 会自动部署规则，注销重登即可生效；Arch、Fedora 或 .tar.gz 用户运行 bash install.sh --with-input-access 或执行一次 sudo usermod -aG input $USER 并注销重登即可。</p>
       </details>
@@ -648,7 +660,7 @@ sha256sum KuroCat-Linux-arm64.deb
       </details>
       <details class="qa">
         <summary>Linux 版体积有多大？需要额外安装 Electron、Qt 或 WebKit2GTK 吗？</summary>
-        <p>不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 145+ 免费皮肤与 11 款插件。</p>
+        <p>不需要任何浏览器内核或 Qt 运行库。KuroCat v1.10.0 Linux 版是纯 C++17 + GTK3 + Cairo 原生程序，.deb 仅 448–513 KB、.tar.gz 仅 584–634 KB，基于 Debian 10（glibc 2.28）编译，仅需系统常规自带的 libgtk-3-0 与 libxi6，即可畅享 146+ 免费皮肤与 11 款插件。</p>
       </details>
     </section>
 
@@ -658,6 +670,7 @@ sha256sum KuroCat-Linux-arm64.deb
         <a href="/download/">官方下载中心</a> ·
         <a href="/linux-uos-guide/">Linux / 统信 UOS 排障</a> ·
         <a href="/desktop-pet-guide/">轻量桌宠选型指南</a> ·
+        <a href="/desktop-pet-for-coding/">写代码与办公轻量桌宠指南</a> ·
         <a href="/open-source-desktop-pet/">开源纯原生桌宠架构指南</a> ·
         <a href="/faq/">常见问题 FAQ</a> ·
         <a href="/macos-guide/">macOS 安装指南</a> ·

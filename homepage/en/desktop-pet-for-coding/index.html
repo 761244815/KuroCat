@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lightweight Desktop Pet for Coding &amp; Office Work | Pomodoro, Privacy &amp; Low CPU | KuroCat</title>
+  <meta name="description" content="Developer &amp; office desktop typing cat guide (KuroCat v1.10.0, MIT): 448 KB–2.11 MB pure-native low CPU/RAM footprint, Pomodoro timer, password-field eye-close, Caps Lock badge, click-through (Ctrl+Alt+Shift+P), auto-mute purr, multi-DPI &amp; autostart." />
+  <meta name="keywords" content="desktop pet for coding,developer desktop pet,lightweight office typing cat,Pomodoro desktop pet,privacy password desktop pet,Caps Lock indicator,click-through desktop pet,low CPU desktop cat,MIT open source desktop pet,KuroCat" />
+  <meta name="author" content="chanke17" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#fbf8f3" />
+  <link rel="canonical" href="https://kurocat.cc/en/desktop-pet-for-coding/" />
+  <link rel="alternate" hreflang="zh" href="https://kurocat.cc/desktop-pet-for-coding/" />
+  <link rel="alternate" hreflang="zh-CN" href="https://kurocat.cc/desktop-pet-for-coding/" />
+  <link rel="alternate" hreflang="zh-Hans" href="https://kurocat.cc/desktop-pet-for-coding/" />
+  <link rel="alternate" hreflang="en" href="https://kurocat.cc/en/desktop-pet-for-coding/" />
+  <link rel="alternate" hreflang="x-default" href="https://kurocat.cc/en/desktop-pet-for-coding/" />
+  <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs.txt" />
+  <link rel="alternate" type="text/plain" href="/llms-full.txt" title="LLMs Full Documentation" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="KuroCat Official Website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Lightweight Desktop Pet for Coding &amp; Office Work | Pomodoro, Privacy &amp; Low CPU | KuroCat" />
+  <meta property="og:description" content="Developer &amp; office desktop typing cat guide (KuroCat v1.10.0, MIT): 448 KB–2.11 MB pure-native low CPU/RAM footprint, Pomodoro timer, password-field eye-close, Caps Lock badge, click-through (Ctrl+Alt+Shift+P), auto-mute purr, multi-DPI &amp; autostart." />
+  <meta property="og:url" content="https://kurocat.cc/en/desktop-pet-for-coding/" />
+  <meta property="og:image" content="https://kurocat.cc/assets/og-cover-en.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="KuroCat lightweight desktop typing cat guide for coding and office work: low CPU, Pomodoro timer, privacy paws, Caps Lock badge and click-through" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lightweight Desktop Pet for Coding &amp; Office Work | Pomodoro, Privacy &amp; Low CPU | KuroCat" />
+  <meta name="twitter:description" content="Developer &amp; office desktop typing cat guide (KuroCat v1.10.0, MIT): 448 KB–2.11 MB pure-native low CPU/RAM footprint, Pomodoro timer, password-field eye-close, Caps Lock badge, click-through (Ctrl+Alt+Shift+P), auto-mute purr, multi-DPI &amp; autostart." />
+  <meta name="twitter:image" content="https://kurocat.cc/assets/og-cover-en.png" />
+  <meta name="twitter:image:alt" content="KuroCat lightweight desktop typing cat guide for coding and office work: low CPU, Pomodoro timer, privacy paws, Caps Lock badge and click-through" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png" />
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "KuroCat Official",
+          "item": "https://kurocat.cc/en/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Desktop Pet for Coding Guide",
+          "item": "https://kurocat.cc/en/desktop-pet-for-coding/"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://kurocat.cc/en/desktop-pet-for-coding/#article",
+      "headline": "Lightweight Desktop Pet for Coding & Office Work: Low CPU, Pomodoro, Privacy Paws & Click-Through",
+      "description": "Developer & office desktop typing cat guide (KuroCat v1.10.0, MIT): 448 KB–2.11 MB pure-native low CPU/RAM footprint, Pomodoro timer, password-field eye-close, Caps Lock badge, click-through (Ctrl+Alt+Shift+P), auto-mute purr, multi-DPI & autostart.",
+      "inLanguage": "en",
+      "mainEntityOfPage": "https://kurocat.cc/en/desktop-pet-for-coding/",
+      "image": "https://kurocat.cc/assets/og-cover-en.png",
+      "dateModified": "2026-12-30",
+      "author": {
+        "@type": "Person",
+        "name": "chanke17",
+        "url": "https://github.com/chanke17"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://kurocat.cc/#organization",
+        "name": "KuroCat",
+        "url": "https://kurocat.cc/",
+        "logo": "https://kurocat.cc/assets/favicon-192.png",
+        "sameAs": [
+          "https://kurocat.cc/",
+          "https://workshop.kurocat.cc/",
+          "https://github.com/chanke17/KuroCat",
+          "https://github.com/chanke17/KuroCat-Workshop",
+          "https://github.com/chanke17/homebrew-tap",
+          "https://x.com/ChankeDoki",
+          "https://chanke17.itch.io/kurocat",
+          "https://www.oschina.net/p/kurocat-native",
+          "https://zhuanlan.zhihu.com/p/2118849309533852423",
+          "https://www.bilibili.com/video/BV1S6UCzyEVk/"
+        ]
+      }
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to Set Up KuroCat as a Lightweight Coding & Office Desktop Pet in 3 Minutes",
+      "description": "Install native KuroCat v1.10.0, add Pomodoro, Privacy Paws, Caps Lock, and Hover Fade plugins, and configure click-through and login autostart.",
+      "inLanguage": "en",
+      "totalTime": "PT3M",
+      "tool": [
+        {
+          "@type": "HowToTool",
+          "name": "KuroCat v1.10.0 native desktop build (Windows, macOS, or Linux)"
+        },
+        {
+          "@type": "HowToTool",
+          "name": "Official KuroCat Plugin Market (workshop.kurocat.cc/plugins/)"
+        }
+      ],
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Download the native build and verify SHA-256",
+          "text": "Download the 1.69 MB Windows portable .exe, 2.11 MB macOS Universal .zip, or 448–513 KB Linux .deb from https://kurocat.cc/en/download/, verify against SHA256SUMS.txt, and grant OS input permissions if prompted."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "Drag and drop focus & privacy plugins onto the cat",
+          "text": "Download pomodoro-timer, paw-cover-privacy, caps-lock-indicator, or hover-transparent from https://workshop.kurocat.cc/plugins/, drop them onto your desktop cat, and customize options live in v1.10.0's native visual Plugin Settings window."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Enable click-through, auto-mute purr, dark-IDE outline & autostart",
+          "text": "Open Settings → Interaction & System to toggle Start at Login, Auto-Mute Purr on Music/Fullscreen, and Full Click-Through (recall with Ctrl+Alt+Shift+P on Windows, Option on macOS, or Alt/tray on Linux), then toggle a soft sticker outline under Appearance & Sound for dark IDE themes."
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will keeping KuroCat open all day slow down VS Code, IntelliJ, Xcode, or Chrome?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. KuroCat is compiled natively per OS (1.69 MB Win32 C++17 + GDI+ on Windows, 448–513 KB C++17 + GTK3 + Cairo on Linux, 2.11 MB Swift + AppKit + CoreGraphics on macOS) with zero Electron, zero Tauri, and zero bundled Chromium runtime. When you stop typing, it curls into a sleeping cat-ball and throttles down to 30/20/10 fps automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is KuroCat safe on a work laptop when typing passwords, SSH keys, or API secrets?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. KuroCat is 100% MIT open source with zero keystroke logging, zero telemetry, and zero network upload — input signals stay strictly in local volatile RAM. Whenever a password field is focused, KuroCat automatically closes its eyes and pauses animations, and you can optionally add the free paw-cover-privacy plugin for dual-paw eye cover."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I toggle Full Click-Through back off without losing access to Settings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "On Windows, press the global shortcut Ctrl + Alt + Shift + P anytime (or hold Alt and right-click the cat / use the system tray icon). On macOS, hold Option to interact or click the menu bar icon. On Linux, hold Alt to drag or click the system tray icon."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the Pomodoro Timer plugin steal keyboard focus while I am typing code?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The pomodoro-timer .kuroplugin floats cleanly in the corner without taking keyboard focus away from your editor or terminal, supporting Pomodoro work/break cycles, up to 12-hour countdowns/stopwatches, scroll-wheel tuning, and gentle chimes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will cat purr white noise clash with my coding music playlist?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. KuroCat v1.10.0 automatically detects music playback (macOS Now Playing, Windows SMTC, Linux MPRIS) and fullscreen apps: the cat puts on 2.5D headphones and smoothly mutes purr audio, restoring your original purr preference once playback stops without overwriting saved settings."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does KuroCat handle mixed-DPI multi-monitor setups and login autostart cleanly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Windows supports Per-Monitor V2 DPI and no-UAC HKCU registry autostart; macOS supports Retina multi-display layouts and Login Items; Linux supports negative-coordinate multi-monitor alignment and ~/.config/autostart/kurocat.desktop."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
+
+  <style>
+    :root {
+      --bg: #fbf8f3;
+      --surface: #ffffff;
+      --surface-soft: #f6f1ea;
+      --border: #e7dfd5;
+      --ink: #2b2623;
+      --muted: #6e655f;
+      --amber: #f7b329;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      margin: 0;
+      padding: 0;
+      line-height: 1.72;
+    }
+    html.launch-dismissed .launch-bar { display: none; }
+    .launch-bar {
+      position: relative;
+      z-index: 20;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 40px;
+      background: #C9362B;
+      background: linear-gradient(180deg, #C9362B 0%, #B92B22 100%);
+      color: #FFFFFF;
+      border-bottom: 1px solid rgba(92, 16, 11, .45);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, .14);
+    }
+    .launch-link {
+      flex: 1 1 auto;
+      min-width: 0;
+      min-height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8px 44px;
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      letter-spacing: .01em;
+      line-height: 1.4;
+      text-align: center;
+      text-wrap: balance;
+      transition: background-color .2s ease;
+    }
+    .launch-link:hover { background: rgba(255, 255, 255, .09); }
+    .launch-link:focus-visible { outline: 2px solid #FFFFFF; outline-offset: -3px; border-radius: 4px; }
+    .launch-copy { display: inline; max-width: 100%; }
+    .launch-arrow { display: inline-block; margin-left: 6px; font-weight: 700; transition: transform .22s ease; }
+    .launch-link:hover .launch-arrow, .launch-link:focus-visible .launch-arrow { transform: translateX(3px); }
+    .launch-close {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: rgba(255, 255, 255, .82);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: background-color .2s, color .2s;
+    }
+    .launch-close:hover { background: rgba(255, 255, 255, .18); color: #FFFFFF; }
+    .launch-close:focus-visible { outline: 2px solid #FFFFFF; outline-offset: 2px; }
+    main { max-width: 980px; margin: 0 auto; padding: 28px 20px 48px; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 17px;
+      color: var(--ink);
+      text-decoration: none;
+    }
+    .brand-mark { width: 32px; height: 32px; border-radius: 8px; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 10px 16px; font-size: 14px; }
+    .nav-links a { color: var(--muted); text-decoration: none; }
+    .nav-links a:hover, .nav-links a.active { color: var(--ink); font-weight: 600; }
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eef7df;
+      color: #244a14;
+      border: 1px solid #c9e2a4;
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 30px; line-height: 1.28; margin: 0 0 12px; }
+    h2 { font-size: 21px; margin: 0 0 10px; }
+    h3 { font-size: 16px; margin: 0 0 6px; }
+    .lead { font-size: 16px; color: #47403b; margin: 0 0 18px; }
+    .quick-answer {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--amber);
+      border-radius: 12px;
+      padding: 15px 18px;
+      margin: 0 0 20px;
+      font-size: 14.5px;
+      color: #3a332f;
+    }
+    .quick-answer strong { color: var(--ink); }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 22px; }
+    .toc a {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      text-decoration: none;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+    }
+    .toc a:hover { border-color: var(--ink); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+      margin: 18px 0 24px;
+    }
+    .stat {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .stat strong { display: block; font-size: 20px; line-height: 1.25; margin-bottom: 4px; }
+    .stat span { font-size: 13px; color: var(--muted); }
+    .box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      margin: 18px 0;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin-top: 12px;
+    }
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+    }
+    .card p { margin: 6px 0 0; font-size: 14px; color: #47403b; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--surface-soft);
+      color: #5b524c;
+      margin-bottom: 6px;
+    }
+    .skin-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .skin-card {
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform .18s ease, border-color .18s ease;
+    }
+    .skin-card:hover { transform: translateY(-2px); border-color: var(--ink); }
+    .skin-thumb {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface-soft);
+      padding: 14px;
+      aspect-ratio: 4 / 3;
+    }
+    .skin-thumb img {
+      max-width: 100%;
+      max-height: 100%;
+      width: auto;
+      height: auto;
+      object-fit: contain;
+    }
+    .skin-info { padding: 11px 13px 13px; }
+    .skin-info strong { display: block; font-size: 14.5px; line-height: 1.3; }
+    .skin-info span { display: block; font-size: 12.5px; color: var(--muted); margin-top: 3px; }
+    .table-wrap { overflow-x: auto; margin-top: 12px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+      min-width: 560px;
+    }
+    th, td {
+      padding: 11px 12px;
+      border-bottom: 1px solid #efe9e0;
+      text-align: left;
+      vertical-align: top;
+    }
+    th { background: var(--surface-soft); font-weight: 600; }
+    ol, ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 8px; font-size: 14.5px; }
+    pre {
+      background: #231f1d;
+      color: #f7f4ee;
+      padding: 12px 14px;
+      border-radius: 10px;
+      overflow-x: auto;
+      font-size: 13px;
+      line-height: 1.55;
+      margin: 10px 0;
+    }
+    pre code { background: transparent; padding: 0; color: inherit; font-size: inherit; }
+    code { background: #f3ede4; padding: 2px 6px; border-radius: 4px; font-size: 13px; word-break: break-word; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--ink);
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .cta-alt {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+    .cta-amber { background: var(--amber); color: var(--ink); }
+    details.qa { border-top: 1px solid #efe9e0; padding: 12px 0; }
+    details.qa:first-of-type { border-top: none; padding-top: 4px; }
+    details.qa summary { font-weight: 600; cursor: pointer; }
+    details.qa p { margin: 8px 0 0; font-size: 14px; color: #47403b; }
+    footer {
+      margin-top: 34px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    footer a { color: var(--ink); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+    @media (max-width: 600px) {
+      .launch-link { padding: 8px 40px 8px 14px; font-size: 13px; line-height: 1.42; }
+      .launch-close { right: 8px; width: 24px; height: 24px; }
+      main { padding: 20px 14px 40px; }
+      h1 { font-size: 24px; }
+      .box { padding: 18px 16px; }
+    }
+  </style>
+  <script>
+    try {
+      if (sessionStorage.getItem('kuro-potepup-dismissed') === '1') {
+        document.documentElement.classList.add('launch-dismissed');
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <aside class="launch-bar" id="launchBar" aria-label="New launch announcement: PotePup typing dog desktop pet is now live">
+    <a class="launch-link" href="https://potepup.kurocat.cc/" target="_blank" rel="noopener noreferrer"><span class="launch-copy">PotePup typing dog desktop pet is now live — try it!<span class="launch-arrow" aria-hidden="true">→</span></span></a>
+    <button class="launch-close" type="button" id="dismissLaunchBar" aria-label="Dismiss launch banner for this session"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 6.5l11 11m0-11-11 11"/></svg></button>
+  </aside>
+  <main>
+    <header class="topbar">
+      <a class="brand" href="/en/" aria-label="Back to KuroCat Official Website">
+        <img class="brand-mark" src="/assets/favicon.svg" alt="KuroCat Official Logo" width="32" height="32" />
+        <span>KuroCat Official</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/en/">Home</a>
+        <a href="/en/download/">Downloads</a>
+        <a class="active" href="/en/desktop-pet-for-coding/">Coding &amp; Office</a>
+        <a href="/en/kurocat-plugin-guide/">11 Plugins Guide</a>
+        <a href="/en/windows-desktop-pet/">Windows Guide</a>
+        <a href="/en/macos-guide/">macOS Guide</a>
+        <a href="/en/linux-wayland-desktop-pet/">Linux Wayland</a>
+        <a href="/desktop-pet-for-coding/">中文</a>
+      </nav>
+    </header>
+
+    <span class="kicker">Developer &amp; Focus Workflow Guide · Based on KuroCat v1.10.0 (2026-12-22)</span>
+    <h1>Lightweight Desktop Pet for Coding &amp; Office Work: Low CPU, Pomodoro, Privacy Paws &amp; Click-Through</h1>
+    <p class="lead">Want a responsive typing cat perched on the corner of VS Code, IntelliJ IDEA, Xcode, Neovim, or your terminal without stealing RAM from builds, containers, or browser tabs? This practical workflow guide breaks down how pure-native MIT open-source <strong>KuroCat v1.10.0</strong> stays whisper-light while adding <strong>Pomodoro focus timers, automatic password-field eye-close, Caps Lock badges, hover-fade click-through, music headphones with auto-mute purr, multi-DPI autostart, and zero-network privacy</strong>.</p>
+    <div class="quick-answer"><strong>Developer Setup Summary:</strong> <strong>KuroCat v1.10.0</strong> (<code>kurocat.cc</code>) is compiled natively per OS — <strong>C++17 + GTK3 + Cairo</strong> on Linux (<code>448 KB–513 KB</code> <code>.deb</code>), <strong>Win32 C++17 + GDI+</strong> on Windows (<code>1.69 MB</code> single <code>.exe</code>), and <strong>Swift + AppKit + CoreGraphics</strong> on macOS (<code>2.11 MB</code> Universal <code>.zip</code>) — with <strong>zero Electron, zero Tauri, and zero bundled Chromium runtime</strong>. It auto-throttles down to 30/20/10 fps when idle and pairs with zero-network plugins (<code>pomodoro-timer</code>, <code>paw-cover-privacy</code>, <code>caps-lock-indicator</code>, <code>hover-transparent</code>), full click-through (instant <code>Ctrl+Alt+Shift+P</code> recall on Windows), and automatic purr mute while music plays.</div>
+
+    <nav class="toc" aria-label="Table of contents">
+      <a href="#low-overhead">01. Low CPU/RAM Alongside Heavy IDEs</a>
+      <a href="#coding-plugins">02. Essential Coding &amp; Focus Plugins</a>
+      <a href="#ergonomics">03. Click-Through, Dark IDEs &amp; Music Auto-Mute</a>
+      <a href="#multimonitor-privacy">04. Multi-Monitor DPI, Autostart &amp; Privacy</a>
+      <a href="#faq">05. Coding &amp; Office FAQ</a>
+    </nav>
+
+    <section class="stats" aria-label="KuroCat coding workflow metrics">
+      <div class="stat"><strong>448 KB–2.11 MB</strong><span>Pure-native binaries · Zero Electron/Tauri</span></div>
+      <div class="stat"><strong>30/20/10 fps</strong><span>Auto-throttle sleep pacing when reading</span></div>
+      <div class="stat"><strong>Ctrl+Alt+Shift+P</strong><span>Instant Windows click-through toggle</span></div>
+      <div class="stat"><strong>MIT · 0 Logs</strong><span>Local RAM only · Auto password eye-close</span></div>
+    </section>
+
+    <section class="box" id="low-overhead">
+      <h2>1. Ultra-Low CPU &amp; RAM: Built Not to Fight Your IDE or Browser</h2>
+      <p>When your laptop is already running an IDE, local dev servers, containers, and dozens of documentation tabs, a desktop companion should never spin up a bundled browser engine:</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">Pure Native · Zero Browser Shell</span>
+          <h3>448 KB–2.11 MB Native Binaries per OS</h3>
+          <p>Windows runs pure <strong>Win32 C++17 + GDI+</strong> (<code>1.69 MB</code> single <code>.exe</code>, zero WebView2); Linux runs pure <strong>C++17 + GTK3 + Cairo</strong> (<code>448 KB–513 KB</code> <code>.deb</code>, zero WebKitGTK); macOS runs pure <strong>Swift + AppKit + CoreGraphics</strong> (<code>2.11 MB</code> Universal <code>.zip</code>, zero Rosetta, instantiating zero-dependency system <code>WKWebView</code> only on demand when an optional rich-overlay plugin is enabled).</p>
+        </article>
+        <article class="card">
+          <span class="tag">Idle FPS Throttling · 4 Sleep Tiers</span>
+          <h3>Automatic Power Saving During Code Reviews &amp; Calls</h3>
+          <p>Instead of burning GPU cycles while you read docs, KuroCat curls into a cat-ball after your chosen <strong>4-tier auto-sleep delay</strong> (<code>45s / 3m / 5m / Never</code> in <code>v1.10.0</code>) and steps down smoothly to <strong>30 / 20 / 10 fps</strong> — waking instantaneously at 60 fps the moment your fingers hit the keyboard.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Non-Focusable · Full NKRO</span>
+          <h3>Zero Conflict with Vim Chords, Terminals &amp; IMEs</h3>
+          <p>The overlay never steals window focus and reads hardware key states passively (<code>IOHIDManager</code> on macOS, <code>Raw Input</code> on Windows, <code>XInput2 / evdev</code> on Linux), staying 100% compatible with Vim/Emacs chords, terminal shortcuts, and <code>fcitx5</code> / <code>ibus</code> IMEs.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Modular Add-Ons · Zero Bloat</span>
+          <h3>Pay Only for the Utilities You Enable</h3>
+          <p>Focus timers, Caps Lock indicators, hover fade, and WPM counters live as optional <code>.kuroplugin</code> add-ons. Drop only what you want onto the cat and tune every option live in <code>v1.10.0</code>'s native visual <strong>Plugin Settings…</strong> dialog.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="box" id="coding-plugins">
+      <h2>2. Recommended Free Coding &amp; Office Plugin Stack (Zero Login)</h2>
+      <p>Alongside 146+ free cat skins (including the new <a href="https://workshop.kurocat.cc/skins/wgm/" target="_blank" rel="noopener">Iron Man · J.A.R.V.I.S. (WGM)</a> skin) and 46+ 65% mechanical keyboard themes, these five zero-network <code>.kuroplugin</code> add-ons are tailored for coding and writing (see all 11 in our <a href="/en/kurocat-plugin-guide/">11 Free .kuroplugin Desktop Plugins Guide</a>):</p>
+      <div class="table-wrap"><table><thead><tr><th>Plugin (Official Workshop)</th><th>Coding / Office Pain Point Solved</th><th>Key Behavior &amp; Controls</th></tr></thead><tbody>
+        <tr><td><a href="https://workshop.kurocat.cc/plugins/pomodoro-timer/" target="_blank" rel="noopener"><strong>Pomodoro Timer &amp; Countdown</strong></a> (<code>pomodoro-timer</code>)</td><td>Losing track of deep-work blocks or breaking flow to open a browser timer</td><td>Floats quietly in the corner and <strong>never steals IDE keyboard focus</strong>; supports Pomodoro focus/break cycles, up to 12-hour countdown/stopwatch, scroll-wheel adjustment, and gentle chime alerts</td></tr>
+        <tr><td><a href="https://workshop.kurocat.cc/plugins/paw-cover-privacy/" target="_blank" rel="noopener"><strong>Password Eye-Cover Privacy</strong></a> (<code>paw-cover-privacy</code>)</td><td>Typing passwords, SSH passphrases, or API tokens while screen-sharing or pairing</td><td>KuroCat natively <strong>closes its eyes and pauses animations on password fields</strong> across all 3 OSes; adding this plugin adds dual-paw eye cover or shy peek styles using only password-focus boolean signals (zero keystroke capture)</td></tr>
+        <tr><td><a href="https://workshop.kurocat.cc/plugins/caps-lock-indicator/" target="_blank" rel="noopener"><strong>Caps Lock Indicator Badge</strong></a> (<code>caps-lock-indicator</code>)</td><td>Accidentally typing uppercase code or failing logins on indicator-free mechanical keyboards</td><td>Mirrors physical Caps Lock state immediately with <strong>Mechanical Keycap, Minimal Dot, or Neon</strong> badge styles</td></tr>
+        <tr><td><a href="https://workshop.kurocat.cc/plugins/hover-transparent/" target="_blank" rel="noopener"><strong>Hover Transparent Fade</strong></a> (<code>hover-transparent</code>)</td><td>Pet sitting over an IDE status bar, terminal prompt, or bottom-right button</td><td>Smoothly fades semi-transparent whenever your cursor moves over the cat so underlying code and controls stay unobstructed, restoring cleanly once you move away</td></tr>
+        <tr><td><a href="https://workshop.kurocat.cc/plugins/typing-combo-fx/" target="_blank" rel="noopener"><strong>Typing Combo FX &amp; WPM</strong></a> (<code>typing-combo-fx</code>)</td><td>Tracking coding burst rhythm and live WPM / KPM speed without external loggers</td><td>Displays live combo streaks, WPM/KPM pacing, and optional lightweight particles using keystroke cadence only — never logging typed characters</td></tr>
+      </tbody></table></div>
+      <div class="cta-row">
+        <a class="cta" href="/en/kurocat-plugin-guide/">Read Full 11-Plugin Guide</a>
+        <a class="cta cta-amber" href="https://workshop.kurocat.cc/#plugins" target="_blank" rel="noopener">Try 10 Plugins Live in WebViewer ↗</a>
+        <a class="cta cta-alt" href="/en/download/">Download KuroCat v1.10.0</a>
+      </div>
+    </section>
+
+    <section class="box" id="ergonomics">
+      <h2>3. Click-Through Recall, Dark IDE Outlines &amp; Music Auto-Mute Purr</h2>
+      <p>Small daily ergonomics make the difference between a novelty toy and a genuine all-day desk companion:</p>
+      <ul>
+        <li><strong>Smart &amp; Full Click-Through with Instant Recall (<code>Ctrl+Alt+Shift+P</code>):</strong> Transparent pixels always pass clicks through. Turn on <em>Full Click-Through</em> to guarantee zero accidental grabs while coding or reviewing PRs — recall anytime via global hotkey <code>Ctrl + Alt + Shift + P</code> or <code>Alt</code> + right-click / tray icon on <strong>Windows</strong>, holding <code>Option</code> or clicking the menu bar icon on <strong>macOS</strong>, or holding <code>Alt</code> / using the system tray on <strong>Linux</strong>.</li>
+        <li><strong>Auto Music Headphones &amp; <code>v1.10.0</code> Auto-Mute Purr:</strong> When you put on focus playlists, KuroCat reads native OS playback status (macOS Now Playing, Windows SMTC, Linux MPRIS), slips on 2.5D headphones with floating notes, and automatically fades out cat purr white noise during music or fullscreen apps — restoring your saved purr setting smoothly afterward without mutating preferences.</li>
+        <li><strong>Crisp Visibility on Dark IDE Themes:</strong> Enable the soft customizable <strong>outer sticker outline</strong> under <em>Appearance &amp; Sound</em> so even the Classic Black Cat stands out crisply against dark VS Code, IntelliJ, or terminal palettes; double-click anytime to resize or snap-rotate <code>±180°</code> onto any screen edge.</li>
+      </ul>
+    </section>
+
+    <section class="box" id="multimonitor-privacy">
+      <h2>4. Multi-Monitor DPI, Clean Autostart &amp; MIT Zero-Network Privacy</h2>
+      <p>Designed for dual-4K developer desks and strict work-laptop security policies:</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">Multi-DPI · Negative Coordinates</span>
+          <h3>Accurate Gaze &amp; Anchoring Across Vertical &amp; Mixed-DPI Displays</h3>
+          <p>Windows enables <strong>Per-Monitor V2 DPI</strong> natively, macOS supports Retina &amp; Stage Manager, and Linux aligns negative-coordinate / mixed-DPI displays cleanly (#89) so parking the cat on a left or top monitor keeps head tracking accurate.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Clean 3-OS Login Autostart</span>
+          <h3>Zero UAC Elevation &amp; Zero Background Services</h3>
+          <p>Toggle <em>Start at Login</em> inside <em>Settings → Interaction &amp; System</em>: Windows writes a clean per-user <code>HKCU\...\Run</code> entry (no admin UAC), macOS uses standard Login Items, and Linux supports <code>~/.config/autostart/kurocat.desktop</code>.</p>
+        </article>
+        <article class="card">
+          <span class="tag">MIT Open Source · Zero Upload</span>
+          <h3>Keystrokes Never Leave Local Volatile RAM</h3>
+          <p>All key and cursor events exist strictly in local RAM to animate paws and update local counters — <strong>zero keystroke logging, zero telemetry, zero ads</strong>. The only optional network request checks official updates verified against GitHub Release <code>SHA256SUMS.txt</code>.</p>
+        </article>
+        <article class="card">
+          <span class="tag">OS-Specific Setup Guides</span>
+          <h3>Jump Straight to Your Primary Dev Platform</h3>
+          <p>Need SmartScreen/SHA-256 commands, Homebrew Cask / Input Monitoring steps, or pure Wayland <code>evdev</code> rules? Open our <a href="/en/windows-desktop-pet/">Windows 10/11 Guide</a>, <a href="/en/macos-guide/">macOS Setup Guide</a>, or <a href="/en/linux-wayland-desktop-pet/">Linux &amp; Pure Wayland Guide</a>.</p>
+        </article>
+      </div>
+      <div class="cta-row">
+        <a class="cta" href="/en/download/">Go to Official Download Center</a>
+        <a class="cta cta-alt" href="/en/windows-desktop-pet/">Windows 10/11 Desktop Pet Guide</a>
+        <a class="cta cta-alt" href="/en/macos-guide/">macOS Setup &amp; Permissions Guide</a>
+        <a class="cta cta-alt" href="/en/linux-wayland-desktop-pet/">Linux &amp; Pure Wayland Guide</a>
+        <a class="cta cta-alt" href="/en/faq/">Full FAQ &amp; Troubleshooting Hub</a>
+        <a class="cta cta-alt" href="/en/security/">Security &amp; SHA-256 Verification</a>
+      </div>
+    </section>
+
+    <section class="box" id="faq">
+      <h2>5. Coding &amp; Office Workflow FAQ</h2>
+      <details class="qa" open>
+        <summary>Will keeping KuroCat open all day slow down VS Code, IntelliJ, Xcode, or Chrome?</summary>
+        <p>No. KuroCat is compiled natively per OS (1.69 MB Win32 C++17 + GDI+ on Windows, 448–513 KB C++17 + GTK3 + Cairo on Linux, 2.11 MB Swift + AppKit + CoreGraphics on macOS) with zero Electron, zero Tauri, and zero bundled Chromium runtime. When you stop typing, it curls into a sleeping cat-ball and throttles down to 30/20/10 fps automatically.</p>
+      </details>
+      <details class="qa">
+        <summary>Is KuroCat safe on a work laptop when typing passwords, SSH keys, or API secrets?</summary>
+        <p>Yes. KuroCat is 100% MIT open source with zero keystroke logging, zero telemetry, and zero network upload — input signals stay strictly in local volatile RAM. Whenever a password field is focused, KuroCat automatically closes its eyes and pauses animations, and you can optionally add the free paw-cover-privacy plugin for dual-paw eye cover.</p>
+      </details>
+      <details class="qa">
+        <summary>How do I toggle Full Click-Through back off without losing access to Settings?</summary>
+        <p>On Windows, press the global shortcut Ctrl + Alt + Shift + P anytime (or hold Alt and right-click the cat / use the system tray icon). On macOS, hold Option to interact or click the menu bar icon. On Linux, hold Alt to drag or click the system tray icon.</p>
+      </details>
+      <details class="qa">
+        <summary>Does the Pomodoro Timer plugin steal keyboard focus while I am typing code?</summary>
+        <p>No. The pomodoro-timer .kuroplugin floats cleanly in the corner without taking keyboard focus away from your editor or terminal, supporting Pomodoro work/break cycles, up to 12-hour countdowns/stopwatches, scroll-wheel tuning, and gentle chimes.</p>
+      </details>
+      <details class="qa">
+        <summary>Will cat purr white noise clash with my coding music playlist?</summary>
+        <p>No. KuroCat v1.10.0 automatically detects music playback (macOS Now Playing, Windows SMTC, Linux MPRIS) and fullscreen apps: the cat puts on 2.5D headphones and smoothly mutes purr audio, restoring your original purr preference once playback stops without overwriting saved settings.</p>
+      </details>
+      <details class="qa">
+        <summary>Does KuroCat handle mixed-DPI multi-monitor setups and login autostart cleanly?</summary>
+        <p>Yes. Windows supports Per-Monitor V2 DPI and no-UAC HKCU registry autostart; macOS supports Retina multi-display layouts and Login Items; Linux supports negative-coordinate multi-monitor alignment and ~/.config/autostart/kurocat.desktop.</p>
+      </details>
+    </section>
+
+    <footer>
+      <div>
+        <a href="/en/">KuroCat Official</a> ·
+        <a href="/en/download/">Download Center</a> ·
+        <a href="/en/kurocat-plugin-guide/">11 Free Plugins Guide</a> ·
+        <a href="/en/open-source-desktop-pet/">Open-Source Native Pet Guide</a> ·
+        <a href="/en/windows-desktop-pet/">Windows 10/11 Guide</a> ·
+        <a href="/en/macos-guide/">macOS Setup Guide</a> ·
+        <a href="/en/linux-wayland-desktop-pet/">Pure Wayland Guide</a> ·
+        <a href="/en/gamepad-and-keyboard-pet/">Gamepad &amp; Keyboard Guide</a> ·
+        <a href="/en/faq/">FAQ &amp; Troubleshooting</a> ·
+        <a href="/en/security/">Security &amp; SHA-256</a> ·
+        <a href="https://workshop.kurocat.cc/plugins/" target="_blank" rel="noopener">Official Plugin Market</a>
+      </div>
+      <div>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">京ICP备2025127017号-4</a> ·
+        <a href="/en/security/">GitHub Verified Domain</a>
+      </div>
+    </footer>
+  </main>
+  <script>
+    (function () {
+      var b = document.getElementById('dismissLaunchBar');
+      if (b) b.addEventListener('click', function () {
+        document.documentElement.classList.add('launch-dismissed');
+        try { sessionStorage.setItem('kuro-potepup-dismissed', '1'); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
+</html>
