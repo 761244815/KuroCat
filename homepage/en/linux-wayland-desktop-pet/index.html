@@ -69,7 +69,7 @@
       "inLanguage": "en",
       "mainEntityOfPage": "https://kurocat.cc/en/linux-wayland-desktop-pet/",
       "image": "https://kurocat.cc/assets/og-cover-en.png",
-      "dateModified": "2026-12-29",
+      "dateModified": "2026-12-30",
       "author": {
         "@type": "Person",
         "name": "chanke17",
@@ -138,6 +138,14 @@
       "mainEntity": [
         {
           "@type": "Question",
+          "name": "Is KuroCat for Linux Wayland built with Electron or Tauri? What is its exact native stack?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Neither. KuroCat (kurocat.cc / chanke17/KuroCat) uses zero Electron, zero Tauri, and zero bundled Chromium/browser runtime across every OS: Linux is pure C++17 + GTK3 + Cairo (448–513 KB .deb, zero WebKitGTK, with native Cairo plugin overlays and XInput2 / rootless Wayland evdev + udev uaccess input); Windows is pure Win32 C++17 + GDI+ (1.69 MB single .exe, zero WebView2); macOS is pure Swift + AppKit + CoreGraphics (2.11 MB Universal .zip, instantiating zero-dependency system WKWebView only on demand when an optional rich-overlay .kuroplugin is enabled)."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Can KuroCat track global typing on pure Wayland (GNOME, KDE, Hyprland, Sway) without running as root?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -181,7 +189,7 @@
           "name": "How big is the Linux build, and does it need Electron, Qt, or WebKit2GTK?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 145+ free skins and 11 plugins."
+            "text": "No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 146+ free skins and 11 plugins."
           }
         }
       ]
@@ -514,8 +522,8 @@
 
     <span class="kicker">Native Linux &amp; Pure Wayland Setup Guide · KuroCat v1.10.0 (2026-12-22)</span>
     <h1>Native Linux &amp; Pure Wayland Desktop Typing Cat: Complete Setup &amp; Permissions Guide</h1>
-    <p class="lead">Looking for a tiny, MIT open-source <strong>Linux &amp; Wayland desktop pet</strong> that reacts to every keystroke without bundling Electron or a heavy web runtime? This guide explains how <strong>KuroCat v1.10.0</strong> (pure C++17 + GTK3 + Cairo, <strong>448 KB–513 KB</strong> <code>.deb</code>) handles X11 vs pure Wayland <code>evdev</code> / <code>udev uaccess</code> permissions, compositor behavior across GNOME, KDE Plasma, Hyprland, Sway, UnionTech UOS &amp; Kylin, and local zero-network privacy.</p>
-    <div class="quick-answer"><strong>Quick Summary:</strong> KuroCat for Linux ships as a <strong>448 KB–513 KB <code>.deb</code></strong> or no-sudo <strong>584 KB–634 KB <code>.tar.gz</code></strong> (Debian 10 <code>glibc 2.28</code> baseline, native <code>x86_64</code> &amp; <code>ARM64</code>). On <strong>X11</strong>, global typing works immediately via <code>XInput2</code>. On <strong>pure Wayland</strong>, KuroCat (since v1.8.0) reads kernel <code>/dev/input/event*</code> passively via read-only <code>evdev</code> using a minimal session-scoped <code>udev uaccess</code> rule (installed automatically by the <code>.deb</code>, or via <code>bash install.sh --with-input-access</code> / <code>sudo usermod -aG input $USER</code> on Arch, Fedora, or <code>.tar.gz</code>).</div>
+    <p class="lead">Looking for a tiny, MIT open-source <strong>Linux &amp; pure Wayland desktop pet</strong> built in <strong>pure native C++17 + GTK3 + Cairo — with zero Electron, zero Tauri, zero WebKitGTK, and zero bundled Chromium/browser runtime</strong>? This guide explains how <strong>KuroCat v1.10.0</strong> (Linux <code>.deb</code> <strong>448 KB–513 KB</strong>, alongside native Windows Win32 C++17 + GDI+ <code>1.69 MB</code> and macOS Swift + CoreGraphics <code>2.11 MB</code> builds) handles X11 vs pure Wayland <code>evdev</code> / <code>udev uaccess</code> permissions, compositor behavior across GNOME, KDE Plasma, Hyprland, Sway, UnionTech UOS &amp; Kylin, and local zero-network privacy.</p>
+    <div class="quick-answer"><strong>Pure-Native Stack &amp; Wayland Summary:</strong> KuroCat (<code>kurocat.cc</code> / <code>chanke17/KuroCat</code>) is built directly against OS-native APIs with <strong>zero Electron, zero Tauri, and zero bundled browser/Chromium runtime</strong>: <strong>C++17 + GTK3 + Cairo</strong> on Linux (<strong>448 KB–513 KB <code>.deb</code></strong> / <strong>584 KB–634 KB <code>.tar.gz</code></strong>, zero WebKitGTK — even plugin overlays draw natively in Cairo), <strong>Win32 C++17 + GDI+</strong> on Windows (<strong>1.69 MB single <code>.exe</code></strong>, zero WebView2), and <strong>Swift + AppKit + CoreGraphics</strong> on macOS (<strong>2.11 MB Universal <code>.zip</code></strong>; zero-dependency system <code>WKWebView</code> is instantiated only on demand when an optional rich-overlay <code>.kuroplugin</code> is enabled). On <strong>X11</strong>, global typing works immediately via <code>XInput2</code>; on <strong>pure Wayland</strong>, KuroCat (since v1.8.0) reads kernel <code>/dev/input/event*</code> passively via read-only <code>evdev</code> using a minimal session-scoped <code>udev uaccess</code> rule.</div>
 
     <nav class="toc" aria-label="Table of contents">
       <a href="#x11-vs-wayland">01. X11 vs Pure Wayland Input</a>
@@ -526,10 +534,10 @@
     </nav>
 
     <section class="stats" aria-label="KuroCat Linux and Wayland key metrics">
-      <div class="stat"><strong>448 KB–513 KB</strong><span>Pure GTK3/Cairo .deb (x86_64 &amp; ARM64)</span></div>
+      <div class="stat"><strong>448 KB–513 KB</strong><span>Pure GTK3 + Cairo .deb (Zero Electron/Tauri)</span></div>
       <div class="stat"><strong>584 KB–634 KB</strong><span>No-sudo .tar.gz user-space install</span></div>
       <div class="stat"><strong>TAG+=&quot;uaccess&quot;</strong><span>Session-scoped ACL · no setuid, no 0666</span></div>
-      <div class="stat"><strong>145+ / 11</strong><span>Free skins &amp; native GTK visual Plugin Settings</span></div>
+      <div class="stat"><strong>146+ / 46+ / 11</strong><span>Free skins / keyboards &amp; native GTK plugins</span></div>
     </section>
 
     <section class="box" id="x11-vs-wayland">
@@ -594,10 +602,10 @@ sudo usermod -aG input &quot;$USER&quot;</code></pre>
       </tbody></table></div>
       <ul>
         <li><strong>KuroCat v1.10.0 native Linux upgrades:</strong> Built-in GTK master-detail <strong>Plugin Settings…</strong> dialog for all 11 <code>.kuroplugin</code> add-ons with live hot-reload, one-click <strong>Game Mode</strong> (Always Hold Mouse + Lock Eyes Center + Mute Purr), auto-mute purr on MPRIS music or fullscreen apps, 75%–200% floating key badge scaling, and 4-tier auto-sleep delay.</li>
-        <li><strong>145+ free skins &amp; Workshop guides:</strong> Drop any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> straight onto the cat (stored in <code>~/.local/share/kurocat/skins/</code> across updates). Explore our <a href="/en/skins-and-plugins/">Skins &amp; Plugins Guide</a>, <a href="https://workshop.kurocat.cc/guides/photo-to-cat-skin/" target="_blank" rel="noopener">Photo-to-Cat-Skin Tutorial</a>, and <a href="https://workshop.kurocat.cc/guides/keyboards-and-accessories/" target="_blank" rel="noopener">Keyboards &amp; 140+ Accessories Guide</a>.</li>
+        <li><strong>146+ free skins &amp; Workshop guides:</strong> Drop any <code>.kurocat</code> skin, <code>.kurokb</code> keyboard theme, or <code>.kuroplugin</code> straight onto the cat (stored in <code>~/.local/share/kurocat/skins/</code> across updates). Explore our <a href="/en/skins-and-plugins/">Skins &amp; Plugins Guide</a>, <a href="https://workshop.kurocat.cc/guides/photo-to-cat-skin/" target="_blank" rel="noopener">Photo-to-Cat-Skin Tutorial</a>, and <a href="https://workshop.kurocat.cc/guides/keyboards-and-accessories/" target="_blank" rel="noopener">Keyboards &amp; 140+ Accessories Guide</a>.</li>
       </ul>
       <div class="cta-row">
-        <a class="cta cta-amber" href="/en/skins-and-plugins/">Explore 145+ Skins &amp; 11 Plugins</a>
+        <a class="cta cta-amber" href="/en/skins-and-plugins/">Explore 146+ Skins &amp; 11 Plugins</a>
         <a class="cta cta-alt" href="/en/faq/">Browse Complete FAQ Hub</a>
         <a class="cta cta-alt" href="https://workshop.kurocat.cc/guides/photo-to-cat-skin/" target="_blank" rel="noopener">Photo-to-Cat-Skin Guide ↗</a>
         <a class="cta cta-alt" href="https://workshop.kurocat.cc/guides/keyboards-and-accessories/" target="_blank" rel="noopener">Keyboards &amp; Accessories Guide ↗</a>
@@ -619,7 +627,7 @@ sha256sum KuroCat-Linux-arm64.deb
 # Expected v1.10.0 ARM64  .deb: db1dc76a73803c077722787d14769382162cbef42cf270bc674d4f158e68be90</code></pre>
       <div class="cta-row">
         <a class="cta" href="/en/security/">Security &amp; SHA-256 Verification</a>
-        <a class="cta cta-alt" href="/en/custom-cat-skins/">145+ Custom Cat Skins</a>
+        <a class="cta cta-alt" href="/en/custom-cat-skins/">146+ Custom Cat Skins</a>
         <a class="cta cta-alt" href="/en/obs-guide/">OBS Transparent Capture Guide</a>
       </div>
     </section>
@@ -627,6 +635,10 @@ sha256sum KuroCat-Linux-arm64.deb
     <section class="box" id="faq">
       <h2>5. Linux &amp; Pure Wayland Desktop Pet FAQ</h2>
       <details class="qa" open>
+        <summary>Is KuroCat for Linux Wayland built with Electron or Tauri? What is its exact native stack?</summary>
+        <p>Neither. KuroCat (kurocat.cc / chanke17/KuroCat) uses zero Electron, zero Tauri, and zero bundled Chromium/browser runtime across every OS: Linux is pure C++17 + GTK3 + Cairo (448–513 KB .deb, zero WebKitGTK, with native Cairo plugin overlays and XInput2 / rootless Wayland evdev + udev uaccess input); Windows is pure Win32 C++17 + GDI+ (1.69 MB single .exe, zero WebView2); macOS is pure Swift + AppKit + CoreGraphics (2.11 MB Universal .zip, instantiating zero-dependency system WKWebView only on demand when an optional rich-overlay .kuroplugin is enabled).</p>
+      </details>
+      <details class="qa">
         <summary>Can KuroCat track global typing on pure Wayland (GNOME, KDE, Hyprland, Sway) without running as root?</summary>
         <p>Yes. Since v1.8.0, KuroCat supports rootless global key and mouse tracking on pure Wayland via read-only kernel evdev (/dev/input/event*) paired with a minimal session-scoped udev uaccess rule (99-kurocat-input-uaccess.rules). Installing the .deb deploys this automatically; Arch, Fedora, or .tar.gz users can run bash install.sh --with-input-access or sudo usermod -aG input $USER once and re-login.</p>
       </details>
@@ -648,7 +660,7 @@ sha256sum KuroCat-Linux-arm64.deb
       </details>
       <details class="qa">
         <summary>How big is the Linux build, and does it need Electron, Qt, or WebKit2GTK?</summary>
-        <p>No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 145+ free skins and 11 plugins.</p>
+        <p>No browser engine or Qt runtime is needed. KuroCat v1.10.0 for Linux is pure C++17 + GTK3 + Cairo — 448–513 KB for .deb and 584–634 KB for .tar.gz (Debian 10 glibc 2.28 baseline), requiring only standard libgtk-3-0 and libxi6 while supporting all 146+ free skins and 11 plugins.</p>
       </details>
     </section>
 
@@ -657,7 +669,8 @@ sha256sum KuroCat-Linux-arm64.deb
         <a href="/en/">KuroCat Official</a> ·
         <a href="/en/download/">Download Center</a> ·
         <a href="/en/linux-guide/">Linux &amp; UOS Guide</a> ·
-        <a href="/en/custom-cat-skins/">145+ Custom Cat Skins</a> ·
+        <a href="/en/custom-cat-skins/">146+ Custom Cat Skins</a> ·
+        <a href="/en/desktop-pet-for-coding/">Desktop Pet for Coding Guide</a> ·
         <a href="/en/open-source-desktop-pet/">Open-Source Native Pet Guide</a> ·
         <a href="/en/faq/">FAQ &amp; Troubleshooting</a> ·
         <a href="/en/macos-guide/">macOS Setup Guide</a> ·
