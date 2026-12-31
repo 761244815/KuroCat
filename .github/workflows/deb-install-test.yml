@@ -8,11 +8,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - name: Install proot
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq proot >/dev/null
-
       - name: Download qemu (ABI1.0) + deb + deps
         run: |
           curl -fsSL --retry 3 -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
@@ -30,49 +25,63 @@ jobs:
           sudo rm -rf /tmp/rootfs && mkdir -p /tmp/rootfs
           sudo tar -xf /tmp/rootfs.tar -C /tmp/rootfs
           sudo chmod 755 /tmp/rootfs
-          ls /tmp/rootfs | head -12
           echo "=== debian version ==="
-          cat /tmp/rootfs/etc/debian_version 2>/dev/null || true
+          cat /tmp/rootfs/etc/debian_version
 
-      - name: Smoke test — run loongarch64 bash via proot+qemu
+      - name: Register Loongson ABI1.0 qemu via binfmt_misc
         run: |
-          sudo -E proot -R /tmp/rootfs -q "$PWD/qemu-la64" /bin/bash -c 'echo "uname -m => $(uname -m)"; echo "bash OK"'
+          sudo mkdir -p /usr/local/bin
+          sudo cp "$PWD/qemu-la64" /usr/local/bin/qemu-loongarch64
+          # bind-mount /proc /dev /sys into the future chroot
+          sudo mkdir -p /tmp/rootfs/proc /tmp/rootfs/dev /tmp/rootfs/sys
+          sudo mount --bind /proc /tmp/rootfs/proc
+          sudo mount --bind /dev  /tmp/rootfs/dev
+          sudo mount --bind /sys  /tmp/rootfs/sys
+          # register binfmt handler for loongarch64 ELF (e_machine 0x0102), F flag loads interpreter once
+          sudo bash -c 'printf ":loongarch64:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\x00\x00\x00\x00\x00\x00\x00\x00\x00\xfe\xff\xff\xff:/usr/local/bin/qemu-loongarch64:FC" > /proc/sys/fs/binfmt_misc/register'
+          echo "=== registered handlers ==="
+          ls /proc/sys/fs/binfmt_misc/ | head -10
+
+      - name: Smoke test — run loongarch64 bash in chroot
+        run: |
+          sudo chroot /tmp/rootfs /usr/bin/env HOME=/root /bin/bash -c 'echo "uname -m => $(uname -m)"; echo "bash OK"'
 
       - name: Put deb on ~/Desktop and run the real install command
         run: |
-          mkdir -p /tmp/pkgs-deps
-          tar -xzf deps.tar.gz -C /tmp/pkgs-deps
-          echo "deps extracted: $(ls /tmp/pkgs-deps/*.deb | wc -l)"
-          sudo -E proot -R /tmp/rootfs -q "$PWD/qemu-la64" \
-            -b "$PWD/kurocat-1.10.0-loongarch64.deb:/mnt/kurocat-1.10.0-loongarch64.deb" \
-            -b /tmp/pkgs-deps:/mnt/deps \
-            /bin/bash -c '
-              set -x
-              mkdir -p ~/Desktop
-              cp /mnt/kurocat-1.10.0-loongarch64.deb ~/Desktop/
-              echo "=== ~/Desktop contents ==="
-              ls -l ~/Desktop
-              echo "=== THE REAL COMMAND (as root, ~ = /root) ==="
-              DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
-                ~/Desktop/kurocat-1.10.0-loongarch64.deb \
-                /mnt/deps/*.deb
-              RC=$?
-              echo "=== INSTALL EXIT: $RC ==="
-              echo "=== dpkg record ==="
-              dpkg -l | grep -i kurocat
-              echo "=== installed files ==="
-              dpkg -L kurocat | head -15
-              exit $RC
-            '
-        shell: bash
+          # stage the deb and all dependency debs into the chroot
+          sudo mkdir -p /tmp/rootfs/mnt/deps /tmp/rootfs/opt/stage
+          sudo cp "$PWD/kurocat-1.10.0-loongarch64.deb" /tmp/rootfs/mnt/
+          sudo bash -c "tar -xzf $PWD/deps.tar.gz -C /tmp/rootfs/mnt/deps"
+          echo "deps staged: $(sudo ls /tmp/rootfs/mnt/deps/*.deb | wc -l)"
+          sudo chroot /tmp/rootfs /usr/bin/env HOME=/root DEBIAN_FRONTEND=noninteractive /bin/bash -c '
+            mkdir -p ~/Desktop
+            cp /mnt/kurocat-1.10.0-loongarch64.deb ~/Desktop/
+            echo "=== ~/Desktop contents ==="
+            ls -l ~/Desktop
+            echo "=== THE REAL COMMAND ==="
+            apt-get install -y --no-install-recommends \
+              ~/Desktop/kurocat-1.10.0-loongarch64.deb \
+              /mnt/deps/*.deb
+            RC=$?
+            echo "=== INSTALL EXIT: $RC ==="
+            echo "=== dpkg record ==="
+            dpkg -l | grep -i kurocat
+            echo "=== installed files ==="
+            dpkg -L kurocat | head -15
+            exit $RC
+          '
 
       - name: Verify installed binary executes
         run: |
-          sudo -E proot -R /tmp/rootfs -q "$PWD/qemu-la64" /bin/bash -c '
+          sudo chroot /tmp/rootfs /usr/bin/env HOME=/root /bin/bash -c '
             echo "=== which kurocat ==="
             which kurocat
             echo "=== run without DISPLAY (expect GTK init error, NOT loader error) ==="
             timeout 15 kurocat 2>&1 | head -6
             echo "run exit: ${PIPESTATUS[0]}"
           '
-        shell: bash
+
+      - name: Cleanup mounts
+        if: always()
+        run: |
+          sudo umount /tmp/rootfs/proc /tmp/rootfs/dev /tmp/rootfs/sys || true
