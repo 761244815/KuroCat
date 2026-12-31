@@ -1,4 +1,4 @@
-name: Build KuroCat LoongArch64
+name: Build KuroCat LoongArch64 (old-world)
 
 on:
   workflow_dispatch:
@@ -7,36 +7,41 @@ on:
       - build-loong64
 
 jobs:
-  build-loong64:
+  build-old-world:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-          - name: old-world
-            image: cr.loongnix.cn/library/debian:buster
-          - name: new-world
-            image: loongcr.lcpu.dev/lcpu/debian:unstable-240513
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Register LoongArch64 qemu (binfmt)
+      - name: Register LoongArch64 qemu (Loongson ABI1.0 build)
         run: |
-          docker run --rm --privileged tonistiigi/binfmt:master --install loong64
-          ls /proc/sys/fs/binfmt_misc/ || true
+          set -x
+          # Remove any existing loongarch binfmt registration
+          for f in /proc/sys/fs/binfmt_misc/*loong*; do [ -e "$f" ] && echo -1 > "$f" || true; done
+          # Try Loongson's binfmt container (ABI1.0 old-world capable)
+          docker run --rm --privileged cr.loongnix.cn/tonistiigi/binfmt:x86_add_loongarch --install loong64 || true
+          # Fallback: manual registration with Loongson static qemu (ABI1.0)
+          if ! ls /proc/sys/fs/binfmt_misc/ | grep -qi loong; then
+            wget -q https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/abi1.0/qemu-static-abi1.0.tar.gz -O /tmp/q.tgz
+            mkdir -p /opt/lq && tar -xzf /tmp/q.tgz -C /opt/lq
+            Q=$(find /opt/lq -type f -name 'qemu-loongarch64*' | head -1)
+            cp "$Q" /usr/bin/qemu-loongarch64-static
+            chmod +x /usr/bin/qemu-loongarch64-static
+            printf ':qemu-loongarch64:M::\x7fELF\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/bin/qemu-loongarch64-static:F\n' > /proc/sys/fs/binfmt_misc/register
+          fi
+          cat /proc/sys/fs/binfmt_misc/qemu-loongarch64 || cat /proc/sys/fs/binfmt_misc/qemu-loongarch64-static || ls /proc/sys/fs/binfmt_misc/
 
-      - name: Build inside loong64 container
+      - name: Build inside loong64 old-world container
         run: |
           docker run --rm --platform linux/loong64 \
             -v "$PWD":/src -w /src/linux \
-            ${{ matrix.image }} \
-            bash -c "set -ex; apt-get update || true; apt-get install -y --no-install-recommends g++ pkg-config libgtk-3-dev libcairo2-dev libx11-dev libxi-dev binutils dpkg-dev; chmod +x build.sh build_deb.sh; ./build.sh; ./build_deb.sh 1.10.0 || true; dpkg --print-architecture; uname -m"
+            cr.loongnix.cn/library/debian:buster \
+            bash -c "set -ex; apt-get update; apt-get install -y --no-install-recommends g++ pkg-config libgtk-3-dev libcairo2-dev libx11-dev libxi-dev binutils dpkg-dev; chmod +x build.sh build_deb.sh; ./build.sh; ./build_deb.sh 1.10.0 || true; dpkg --print-architecture; uname -m"
 
       - name: Collect artifacts
         run: |
           mkdir -p out
-          cp linux/kurocat out/KuroCat-loong64-${{ matrix.name }}
+          cp linux/kurocat out/KuroCat-loong64-old-world
           find linux -maxdepth 1 -name '*.deb' -exec cp {} out/ \; || true
           file out/* || true
           ls -l out
@@ -44,5 +49,5 @@ jobs:
       - name: Upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: kurocat-loong64-${{ matrix.name }}
+          name: kurocat-loong64-old-world
           path: out/
