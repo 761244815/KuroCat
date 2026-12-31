@@ -50,8 +50,7 @@ jobs:
 
       - name: Launch kurocat from deb payload under qemu ABI1.0
         run: |
-          export QEMU_LD_PREFIX=/opt/sysroot
-          /opt/proof/qemu-la64 /opt/sysroot/usr/bin/kurocat > /tmp/kurocat-run.log 2>&1 &
+          /opt/proof/qemu-la64 -L /opt/sysroot /opt/sysroot/usr/bin/kurocat > /tmp/kurocat-run.log 2>&1 &
           echo $! > /tmp/app.pid
           sleep 15
           if kill -0 $(cat /tmp/app.pid) 2>/dev/null; then echo "STATUS: ALIVE after 15s"; else echo "STATUS: DEAD"; cat /tmp/kurocat-run.log; fi
