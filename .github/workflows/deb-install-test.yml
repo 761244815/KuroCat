@@ -1,4 +1,4 @@
-name: Repack deb with xz (old-world compatible) and install test
+name: Repack deb xz + ABI1.0 binfmt swap (correct order) + install test
 
 on:
   workflow_dispatch:
@@ -12,20 +12,21 @@ jobs:
         run: |
           curl -fsSL --retry 3 -o kurocat-zstd.deb "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-1.10.0-loongarch64-deb"
           curl -fsSL --retry 3 -o deps.tar.gz "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-loong64-deps.tar.gz"
+          curl -fsSL --retry 3 -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
+          chmod +x qemu-la64
+          sudo cp qemu-la64 /usr/local/bin/qemu-loongarch64-abi1
           mkdir -p /tmp/pkgs/deps
           sudo tar -xzf deps.tar.gz -C /tmp/pkgs/deps
           echo "deps count: $(sudo ls /tmp/pkgs/deps/*.deb | wc -l)"
 
-      - name: Repack deb with xz compression (old-world dpkg compatible)
+      - name: Repack deb with xz compression (old-world compatible)
         run: |
-          echo "=== original archive members ==="
           ar t kurocat-zstd.deb
           dpkg-deb -R kurocat-zstd.deb /tmp/kfix
           dpkg-deb -Zxz -b /tmp/kfix /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
-          echo "=== repacked archive members ==="
+          echo "=== repacked members ==="
           ar t /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
-          echo "=== control info ==="
-          dpkg-deb -I /tmp/pkgs/kurocat-1.10.0-loongarch64.deb | head -15
+          dpkg-deb -I /tmp/pkgs/kurocat-1.10.0-loongarch64.deb | head -12
           ls -lh /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
 
       - name: Upload repacked deb as artifact
@@ -34,34 +35,16 @@ jobs:
           name: kurocat-xz-repack
           path: /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
 
-      - name: Register upstream qemu via tonistiigi binfmt
+      - name: binfmt — register upstream then swap to ABI1.0 qemu
         run: |
           docker run --rm --privileged tonistiigi/binfmt:master --install loong64
           ls /proc/sys/fs/binfmt_misc/ | grep -i loong || true
-          echo "=== binfmt diagnostics ==="
-          mount | grep binfmt || true
-          cat /proc/sys/fs/binfmt_misc/status 2>/dev/null || true
-          # isolation test: minimal entries to find what EINVALs
           sudo bash -c '
-            printf ":t1:M:0:\x01::/bin/true:F" > /proc/sys/fs/binfmt_misc/register 2>/tmp/e1 || echo "t1(F,minimal,1byte) FAIL: $(cat /tmp/e1)"
-            printf ":t2:M:0:\x01:\xff:/bin/true:F" > /proc/sys/fs/binfmt_misc/register 2>/tmp/e2 || echo "t2(F,with mask) FAIL: $(cat /tmp/e2)"
-            printf ":t3:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\xfc\x00\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/bin/true:F" > /proc/sys/fs/binfmt_misc/register 2>/tmp/e3 || echo "t3(F,20byte magic) FAIL: $(cat /tmp/e3)"
-            printf ":t4:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\xfc\x00\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/bin/true:C" > /proc/sys/fs/binfmt_misc/register 2>/tmp/e4 || echo "t4(C,20byte magic) FAIL: $(cat /tmp/e4)"
-            ls /proc/sys/fs/binfmt_misc/
-          '
-          # if any test entry worked, register the real ABI1.0 handler the same way
-          sudo bash -c '
-            if [ -e /proc/sys/fs/binfmt_misc/t3 ] || [ -e /proc/sys/fs/binfmt_misc/t4 ]; then
-              sudo cp /dev/null /dev/null
-              printf ":loong64abi1:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\xfc\x00\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/local/bin/qemu-loongarch64-abi1:F" > /proc/sys/fs/binfmt_misc/register 2>/tmp/e5 || echo "abi1 F-reg FAIL: $(cat /tmp/e5)"
-              if [ -e /proc/sys/fs/binfmt_misc/loong64abi1 ]; then
-                echo "=== ABI1.0 handler OK — removing upstream ==="
-                echo -1 > /proc/sys/fs/binfmt_misc/qemu-loongarch64
-              fi
-            fi
-            for t in t1 t2 t3 t4; do [ -e /proc/sys/fs/binfmt_misc/$t ] && echo -1 > /proc/sys/fs/binfmt_misc/$t; done
-          '
-          ls /proc/sys/fs/binfmt_misc/ | grep -iE "loong|abi" || true
+            set -x
+            echo -1 > /proc/sys/fs/binfmt_misc/qemu-loongarch64
+            printf ":qemu-loongarch64:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\xfc\x00\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/local/bin/qemu-loongarch64-abi1:F" > /proc/sys/fs/binfmt_misc/register
+            cat /proc/sys/fs/binfmt_misc/qemu-loongarch64
+          ' || echo "SWAP FAILED — will continue with upstream qemu"
           /bin/echo host-alive
 
       - name: Run install test inside Loongnix buster container
@@ -78,7 +61,7 @@ jobs:
               mkdir -p ~/Desktop
               cp /mnt/kurocat-1.10.0-loongarch64.deb ~/Desktop/
               ls -l ~/Desktop
-              echo "=== dpkg-deb reads it now? ==="
+              echo "=== dpkg-deb reads it? ==="
               dpkg-deb -I ~/Desktop/kurocat-1.10.0-loongarch64.deb | head -10 || true
               echo "=== THE REAL COMMAND ==="
               cd ~/Desktop
@@ -94,14 +77,6 @@ jobs:
                   /mnt/deps/*.deb
                 RC=$?
                 echo "=== DPKG EXIT CODE: $RC ==="
-                if [ $RC -ne 0 ]; then
-                  echo "=== fallback2: dpkg --unpack everything (no scripts), then configure kurocat ==="
-                  DEBIAN_FRONTEND=noninteractive dpkg --force-all --unpack \
-                    ~/Desktop/kurocat-1.10.0-loongarch64.deb \
-                    /mnt/deps/*.deb || true
-                  DEBIAN_FRONTEND=noninteractive dpkg --configure kurocat || true
-                  dpkg -l kurocat || true
-                fi
               fi
               echo "=== dpkg record ==="
               dpkg -l | grep -i kurocat || true
