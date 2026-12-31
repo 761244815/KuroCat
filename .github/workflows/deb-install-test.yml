@@ -28,13 +28,11 @@ jobs:
           dpkg-deb -I /tmp/pkgs/kurocat-1.10.0-loongarch64.deb | head -15
           ls -lh /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
 
-      - name: Replace release asset with xz repack
-        run: |
-          cd /tmp/pkgs
-          gh release upload loong64-deps kurocat-1.10.0-loongarch64.deb --clobber --repo 761244815/KuroCat
-          echo "release asset updated"
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Upload repacked deb as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: kurocat-xz-repack
+          path: /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
 
       - name: Register upstream qemu via tonistiigi binfmt
         run: |
