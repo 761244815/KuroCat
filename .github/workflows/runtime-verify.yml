@@ -1,0 +1,78 @@
+name: Runtime verify loongarch64 build
+
+on:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Install test harness (Xvfb + screenshot tools)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq xvfb imagemagick x11-utils fonts-dejavu-core dbus binutils >/dev/null
+
+      - name: Download qemu (ABI1.0) + kurocat + dependency sysroot
+        run: |
+          curl -fsSL --retry 3 -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
+          chmod +x qemu-la64
+          curl -fsSL --retry 3 -o kurocat "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-1.10.0-loongarch64-binary"
+          chmod +x kurocat
+          curl -fsSL --retry 3 -o deps.tar.gz "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-loong64-deps.tar.gz"
+          ls -lh qemu-la64 kurocat deps.tar.gz
+
+      - name: Build sysroot from 319 debs
+        run: |
+          mkdir -p /tmp/debs /opt/sysroot
+          tar -xzf deps.tar.gz -C /tmp/debs
+          cd /tmp/debs
+          ls *.deb | wc -l
+          for f in *.deb; do dpkg-deb -x "$f" /opt/sysroot; done
+          echo "=== sysroot lib dirs ==="
+          ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/ | head -8
+          ls /opt/sysroot/lib/loongarch64-linux-gnu/ 2>/dev/null | head -8
+
+      - name: Static check — NEEDED libraries of kurocat
+        run: |
+          echo "=== kurocat ELF ==="
+          readelf -h kurocat | grep -E "Class|Machine"
+          echo "=== NEEDED ==="
+          readelf -d kurocat | grep NEEDED
+          MISSING=0
+          for lib in $(readelf -d kurocat | grep NEEDED | sed 's/.*\[\(.*\)\]/\1/'); do
+            found=$(find /opt/sysroot -name "$lib" 2>/dev/null | head -1)
+            if [ -z "$found" ]; then echo "MISSING: $lib"; MISSING=1; else echo "OK: $lib -> $found"; fi
+          done
+          [ $MISSING -eq 0 ] && echo "ALL NEEDED LIBS RESOLVED IN SYSROOT"
+
+      - name: Run kurocat under Xvfb via qemu, capture screenshot
+        run: |
+          Xvfb :99 -screen 0 1024x768x24 &
+          sleep 2
+          export DISPLAY=:99
+          export NO_AT_BRIDGE=1
+          timeout 30 ./qemu-la64 -L /opt/sysroot ./kurocat > run.log 2>&1 &
+          APP_PID=$!
+          sleep 15
+          if kill -0 $APP_PID 2>/dev/null; then
+            echo "STATUS: ALIVE after 15s (running, killed at 30s by timeout)"
+          else
+            echo "STATUS: PROCESS EXITED EARLY"
+          fi
+          import -display :99 -window root shot.png || echo "screenshot failed"
+          wait $APP_PID 2>/dev/null || true
+          ls -lh shot.png run.log || true
+
+      - name: Print run log
+        run: |
+          echo "===== run.log (first 60 lines) ====="
+          head -60 run.log
+
+      - name: Upload verification artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: runtime-verify
+          path: |
+            shot.png
+            run.log
