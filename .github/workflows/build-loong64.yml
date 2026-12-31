@@ -1,0 +1,48 @@
+name: Build KuroCat LoongArch64
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - build-loong64
+
+jobs:
+  build-loong64:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: old-world
+            image: cr.loongnix.cn/library/debian:buster
+          - name: new-world
+            image: loongcr.lcpu.dev/lcpu/debian:unstable-240513
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Register LoongArch64 qemu (binfmt)
+        run: |
+          docker run --rm --privileged tonistiigi/binfmt:master --install loong64
+          ls /proc/sys/fs/binfmt_misc/ || true
+
+      - name: Build inside loong64 container
+        run: |
+          docker run --rm --platform linux/loong64 \
+            -v "$PWD":/src -w /src/linux \
+            ${{ matrix.image }} \
+            bash -c "set -ex; apt-get update || true; apt-get install -y --no-install-recommends g++ pkg-config libgtk-3-dev libcairo2-dev libx11-dev libxi-dev binutils dpkg-dev; chmod +x build.sh build_deb.sh; ./build.sh; ./build_deb.sh 1.10.0 || true; dpkg --print-architecture; uname -m"
+
+      - name: Collect artifacts
+        run: |
+          mkdir -p out
+          cp linux/kurocat out/KuroCat-loong64-${{ matrix.name }}
+          find linux -maxdepth 1 -name '*.deb' -exec cp {} out/ \; || true
+          file out/* || true
+          ls -l out
+
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: kurocat-loong64-${{ matrix.name }}
+          path: out/
