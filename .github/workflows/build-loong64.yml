@@ -1,4 +1,4 @@
-name: Build KuroCat LoongArch64 (old-world)
+name: Cross-compile KuroCat for LoongArch64 (old-world)
 
 on:
   workflow_dispatch:
@@ -7,47 +7,116 @@ on:
       - build-loong64
 
 jobs:
-  build-old-world:
+  cross-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Register LoongArch64 qemu (Loongson ABI1.0 build)
+      - name: Download Loongson x86_64-host cross toolchain (gcc 8.3 / glibc 2.28, old-world)
         run: |
-          set -x
-          # Remove any existing loongarch binfmt registration
-          for f in /proc/sys/fs/binfmt_misc/*loong*; do [ -e "$f" ] && echo -1 > "$f" || true; done
-          # Try Loongson's binfmt container (ABI1.0 old-world capable)
-          docker run --rm --privileged cr.loongnix.cn/tonistiigi/binfmt:x86_add_loongarch --install loong64 || true
-          # Fallback: manual registration with Loongson static qemu (ABI1.0)
-          if ! ls /proc/sys/fs/binfmt_misc/ | grep -qi loong; then
-            wget -q https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/abi1.0/qemu-static-abi1.0.tar.gz -O /tmp/q.tgz
-            mkdir -p /opt/lq && tar -xzf /tmp/q.tgz -C /opt/lq
-            Q=$(find /opt/lq -type f -name 'qemu-loongarch64*' | head -1)
-            cp "$Q" /usr/bin/qemu-loongarch64-static
-            chmod +x /usr/bin/qemu-loongarch64-static
-            printf ':qemu-loongarch64:M::\x7fELF\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\x00\xff\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/bin/qemu-loongarch64-static:F\n' > /proc/sys/fs/binfmt_misc/register
-          fi
-          cat /proc/sys/fs/binfmt_misc/qemu-loongarch64 || cat /proc/sys/fs/binfmt_misc/qemu-loongarch64-static || ls /proc/sys/fs/binfmt_misc/
+          set -e
+          URL="https://ftp.loongnix.cn/toolchain/gcc/release/loongarch/gcc8/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6.tar.xz"
+          curl -fSL --retry 3 --connect-timeout 30 -o /tmp/tc.tar.xz "$URL"
+          ls -l /tmp/tc.tar.xz
+          mkdir -p /opt/cross
+          tar -xJf /tmp/tc.tar.xz -C /opt/cross --strip-components=1
+          ls /opt/cross/bin | head -10
+          /opt/cross/bin/loongarch64-linux-gnu-g++ --version | head -1
 
-      - name: Build inside loong64 old-world container
+      - name: Resolve deps and download loongarch64 (old-world) packages
         run: |
-          docker run --rm --platform linux/loong64 \
-            -v "$PWD":/src -w /src/linux \
-            cr.loongnix.cn/library/debian:buster \
-            bash -c "set -ex; apt-get update; apt-get install -y --no-install-recommends g++ pkg-config libgtk-3-dev libcairo2-dev libx11-dev libxi-dev binutils dpkg-dev; chmod +x build.sh build_deb.sh; ./build.sh; ./build_deb.sh 1.10.0 || true; dpkg --print-architecture; uname -m"
+          set -e
+          REPO="https://pkg.loongnix.cn/loongnix"
+          curl -fsSL --retry 3 --connect-timeout 30 "$REPO/dists/DaoXiangHu-stable/main/binary-loongarch64/Packages.gz" -o /tmp/Packages.gz
+          zcat /tmp/Packages.gz | awk 'BEGIN{RS="";FS="\n"}{gsub(/\n /," ");print}' > /tmp/Packages
+          echo "index stanzas: $(grep -c '^Package:' /tmp/Packages)"
+          mkdir -p /tmp/debs /opt/sysroot
+          SKIP_RE='^(libc6|libc6-dev|linux-libc-dev|libgcc-s1|libgcc1|libstdc\+\+6|gcc-8-base)$'
+          find_pkg() {
+            awk -v p="$1" 'BEGIN{RS="";FS="\n"} {for(i=1;i<=NF;i++) if($i=="Package: "p){print;exit}}' /tmp/Packages
+          }
+          field() {
+            echo "$1" | awk -v f="$2" 'BEGIN{FS=": "} {if($1==f){sub("^"f": ","");print;exit}}'
+          }
+          declare -A seen
+          queue=(libgtk-3-dev libcairo2-dev libx11-dev libxi-dev)
+          dl=0
+          while [ ${#queue[@]} -gt 0 ]; do
+            p="${queue[0]}"; queue=("${queue[@]:1}")
+            [ -n "${seen[$p]:-}" ] && continue
+            seen[$p]=1
+            st=$(find_pkg "$p")
+            if [ -z "$st" ]; then echo "WARN: package not in index: $p"; continue; fi
+            file=$(field "$st" "Filename")
+            if [ -n "$file" ]; then
+              curl -fsSL --retry 3 --connect-timeout 30 "$REPO/$file" -o "/tmp/debs/$(basename "$file")"
+              dl=$((dl+1))
+              if ! echo "$p" | grep -qE "$SKIP_RE"; then
+                dpkg-deb -x "/tmp/debs/$(basename "$file")" /opt/sysroot
+              fi
+            fi
+            deps=$(field "$st" "Depends")
+            if [ -n "$deps" ]; then
+              IFS=',' read -ra items <<< "$deps"
+              for it in "${items[@]}"; do
+                alt=$(echo "$it" | cut -d'|' -f1 | sed 's/(.*//;s/:.*//;s/ //g')
+                [ -z "$alt" ] && continue
+                queue+=("$alt")
+              done
+            fi
+          done
+          echo "downloaded $dl packages"
+          ls /tmp/debs | wc -l
+          ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/pkgconfig 2>/dev/null | head -10 || true
 
-      - name: Collect artifacts
+      - name: Cross-compile KuroCat (loongarch64 old-world)
         run: |
-          mkdir -p out
-          cp linux/kurocat out/KuroCat-loong64-old-world
-          find linux -maxdepth 1 -name '*.deb' -exec cp {} out/ \; || true
-          file out/* || true
-          ls -l out
+          set -e
+          export PATH="/opt/cross/bin:$PATH"
+          export PKG_CONFIG_SYSROOT_DIR=/opt/sysroot
+          export PKG_CONFIG_LIBDIR=/opt/sysroot/usr/lib/loongarch64-linux-gnu/pkgconfig:/opt/sysroot/usr/lib/pkgconfig:/opt/sysroot/usr/share/pkgconfig
+          echo "== pkg-config check =="
+          pkg-config --cflags --libs gtk+-3.0 cairo x11 xi
+          echo "== compile =="
+          g++ -std=c++17 -O2 -Wall -Wextra \
+              linux/src/main.cpp -o linux/kurocat \
+              $(pkg-config --cflags --libs gtk+-3.0 cairo x11 xi) \
+              -lpthread -ldl
+          loongarch64-linux-gnu-strip linux/kurocat || true
+          echo "== glibc symbol floor =="
+          loongarch64-linux-gnu-objdump -T linux/kurocat | grep -o 'GLIBC_[0-9][0-9.]*' | sort -uV | tail -1
+          ls -l linux/kurocat
 
-      - name: Upload artifacts
+      - name: Build loongarch64 .deb
+        run: |
+          set -e
+          mkdir -p pkg/DEBIAN pkg/usr/bin pkg/usr/share/applications \
+                   pkg/usr/share/icons/hicolor/scalable/apps pkg/usr/lib/udev/rules.d
+          install -m755 linux/kurocat pkg/usr/bin/kurocat
+          install -m644 linux/kurocat.desktop pkg/usr/share/applications/kurocat.desktop
+          install -m644 linux/kurocat.svg pkg/usr/share/icons/hicolor/scalable/apps/kurocat.svg
+          install -m644 linux/99-kurocat-input-uaccess.rules pkg/usr/lib/udev/rules.d/99-kurocat-input-uaccess.rules
+          SIZE=$(du -sk pkg/usr | cut -f1)
+          cat > pkg/DEBIAN/control <<EOF
+          Package: kurocat
+          Version: 1.10.0
+          Section: utils
+          Priority: optional
+          Architecture: loongarch64
+          Installed-Size: ${SIZE}
+          Depends: libc6 (>= 2.28), libgtk-3-0 (>= 3.22), libcairo2, libx11-6, libxi6, udev | systemd
+          Maintainer: KuroCat Builder <builder@localhost>
+          Description: KuroCat desktop typing cat (LoongArch64 old-world build)
+          EOF
+          sed -i 's/^          //' pkg/DEBIAN/control
+          dpkg-deb --build pkg kurocat-1.10.0-loongarch64.deb
+          dpkg-deb -I kurocat-1.10.0-loongarch64.deb | head -8
+
+      - name: Collect and upload artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: kurocat-loong64-old-world
-          path: out/
+          name: kurocat-loongarch64
+          path: |
+            linux/kurocat
+            kurocat-1.10.0-loongarch64.deb
