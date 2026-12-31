@@ -54,6 +54,7 @@ jobs:
 
       - name: Launch kurocat from deb payload under qemu ABI1.0
         run: |
+          export DISPLAY=:99
           /opt/proof/qemu-la64 -L /opt/sysroot /opt/sysroot/usr/bin/kurocat > /tmp/kurocat-run.log 2>&1 &
           echo $! > /tmp/app.pid
           sleep 15
