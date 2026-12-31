@@ -62,12 +62,12 @@ jobs:
               linux/src/main.cpp -o linux/kurocat \
               $(pkg-config --cflags --libs gtk+-3.0 cairo x11 xi) \
               -lpthread -ldl \
-              -rpath-link=/opt/sysroot/usr/lib/loongarch64-linux-gnu \
-              -rpath-link=/opt/sysroot/lib/loongarch64-linux-gnu \
-              -rpath-link=/opt/sysroot/usr/lib \
-              -rpath-link=/opt/sysroot/lib \
-              ${CROSS_SYSROOT:+-rpath-link=$CROSS_SYSROOT/usr/lib/loongarch64-linux-gnu} \
-              ${CROSS_SYSROOT:+-rpath-link=$CROSS_SYSROOT/lib/loongarch64-linux-gnu}
+              -Wl,-rpath-link=/opt/sysroot/usr/lib/loongarch64-linux-gnu \
+              -Wl,-rpath-link=/opt/sysroot/lib/loongarch64-linux-gnu \
+              -Wl,-rpath-link=/opt/sysroot/usr/lib \
+              -Wl,-rpath-link=/opt/sysroot/lib \
+              ${CROSS_SYSROOT:+-Wl,-rpath-link=$CROSS_SYSROOT/usr/lib/loongarch64-linux-gnu} \
+              ${CROSS_SYSROOT:+-Wl,-rpath-link=$CROSS_SYSROOT/lib/loongarch64-linux-gnu}
           loongarch64-linux-gnu-strip linux/kurocat || true
           echo "== architecture check =="
           loongarch64-linux-gnu-readelf -h linux/kurocat | grep -E 'Machine|Class'
