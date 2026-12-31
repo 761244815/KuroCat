@@ -56,7 +56,7 @@ jobs:
           echo "== pkg-config check =="
           pkg-config --cflags --libs gtk+-3.0 cairo x11 xi
           echo "== compile =="
-          g++ -std=c++17 -O2 -Wall -Wextra \
+          loongarch64-linux-gnu-g++ -std=c++17 -O2 -Wall -Wextra \
               linux/src/main.cpp -o linux/kurocat \
               $(pkg-config --cflags --libs gtk+-3.0 cairo x11 xi) \
               -lpthread -ldl
