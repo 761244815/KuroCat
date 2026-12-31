@@ -29,6 +29,12 @@ jobs:
           cd /tmp/debs
           ls *.deb | wc -l
           for f in *.deb; do dpkg-deb -x "$f" /opt/sysroot; done
+          # recreate ld.so.1 symlinks normally created by libc6 postinst
+          LD=$(find /opt/sysroot -name "ld.so.1" -path "*loongarch64*" | head -1)
+          echo "loader found: $LD"
+          mkdir -p /opt/sysroot/lib64 /opt/sysroot/lib
+          ln -sf "$LD" /opt/sysroot/lib64/ld.so.1
+          ln -sf "$LD" /opt/sysroot/lib/ld.so.1
           echo "=== sysroot lib dirs ==="
           ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/ | head -8
           ls /opt/sysroot/lib/loongarch64-linux-gnu/ 2>/dev/null | head -8
