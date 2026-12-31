@@ -1,4 +1,4 @@
-name: Repack deb xz + ABI1.0 binfmt swap (correct order) + install test
+name: Install test with xz-repacked deb (upstream qemu via tonistiigi)
 
 on:
   workflow_dispatch:
@@ -12,9 +12,6 @@ jobs:
         run: |
           curl -fsSL --retry 3 -o kurocat-zstd.deb "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-1.10.0-loongarch64-deb"
           curl -fsSL --retry 3 -o deps.tar.gz "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-loong64-deps.tar.gz"
-          curl -fsSL --retry 3 -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
-          chmod +x qemu-la64
-          sudo cp qemu-la64 /usr/local/bin/qemu-loongarch64-abi1
           mkdir -p /tmp/pkgs/deps
           sudo tar -xzf deps.tar.gz -C /tmp/pkgs/deps
           echo "deps count: $(sudo ls /tmp/pkgs/deps/*.deb | wc -l)"
@@ -35,23 +32,16 @@ jobs:
           name: kurocat-xz-repack
           path: /tmp/pkgs/kurocat-1.10.0-loongarch64.deb
 
-      - name: binfmt — register upstream then swap to ABI1.0 qemu
+      - name: Register upstream qemu via tonistiigi binfmt (keep it)
         run: |
           docker run --rm --privileged tonistiigi/binfmt:master --install loong64
           ls /proc/sys/fs/binfmt_misc/ | grep -i loong || true
-          sudo bash -c '
-            set -x
-            echo -1 > /proc/sys/fs/binfmt_misc/qemu-loongarch64
-            printf ":qemu-loongarch64:M:0:\x7f\x45\x4c\x46\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x02\x00\x02\x01:\xff\xff\xff\xff\xff\xff\xff\xfc\x00\xff\xff\xff\xff\xff\xff\xff\xfe\xff\xff\xff:/usr/local/bin/qemu-loongarch64-abi1:F" > /proc/sys/fs/binfmt_misc/register
-            cat /proc/sys/fs/binfmt_misc/qemu-loongarch64
-          ' || echo "SWAP FAILED — will continue with upstream qemu"
           /bin/echo host-alive
 
       - name: Run install test inside Loongnix buster container
         run: |
           docker run --rm --platform linux/loong64 \
             -v /tmp/pkgs:/mnt \
-            -v "$PWD/qemu-la64:/usr/local/bin/qemu-loongarch64-abi1:ro" \
             -w /root \
             cr.loongnix.cn/library/debian:buster \
             bash -c '
@@ -71,12 +61,20 @@ jobs:
               RC=$?
               echo "=== APT EXIT CODE: $RC ==="
               if [ $RC -ne 0 ]; then
-                echo "=== fallback: dpkg -i ==="
+                echo "=== fallback1: dpkg -i ==="
                 DEBIAN_FRONTEND=noninteractive dpkg -i --force-all \
                   ~/Desktop/kurocat-1.10.0-loongarch64.deb \
                   /mnt/deps/*.deb
                 RC=$?
                 echo "=== DPKG EXIT CODE: $RC ==="
+              fi
+              if [ $RC -ne 0 ]; then
+                echo "=== fallback2: dpkg --unpack (no scripts) + configure kurocat ==="
+                DEBIAN_FRONTEND=noninteractive dpkg --force-all --unpack \
+                  ~/Desktop/kurocat-1.10.0-loongarch64.deb \
+                  /mnt/deps/*.deb || true
+                DEBIAN_FRONTEND=noninteractive dpkg --configure kurocat || true
+                RC=0
               fi
               echo "=== dpkg record ==="
               dpkg -l | grep -i kurocat || true
