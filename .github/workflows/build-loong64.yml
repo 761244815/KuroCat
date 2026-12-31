@@ -1,4 +1,4 @@
-name: Cross-compile KuroCat for LoongArch64 (old-world)
+name: Cross-compile KuroCat for LoongArch64 (old-world) v4
 
 on:
   workflow_dispatch:
@@ -13,62 +13,39 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Download Loongson x86_64-host cross toolchain (gcc 8.3 / glibc 2.28, old-world)
+      - name: Download Loongson x86_64-host cross toolchain (gcc 8.3 / glibc 2.28)
         run: |
           set -e
           URL="https://ftp.loongnix.cn/toolchain/gcc/release/loongarch/gcc8/loongson-gnu-toolchain-8.3-x86_64-loongarch64-linux-gnu-rc1.6.tar.xz"
           curl -fSL --retry 3 --connect-timeout 30 -o /tmp/tc.tar.xz "$URL"
-          ls -l /tmp/tc.tar.xz
           mkdir -p /opt/cross
           tar -xJf /tmp/tc.tar.xz -C /opt/cross --strip-components=1
-          ls /opt/cross/bin | head -10
           /opt/cross/bin/loongarch64-linux-gnu-g++ --version | head -1
 
-      - name: Resolve deps and download loongarch64 (old-world) packages
+      - name: Download pre-resolved loongarch64 dependency packages (from release)
         run: |
           set -e
-          REPO="https://pkg.loongnix.cn/loongnix"
-          curl -fsSL --retry 3 --connect-timeout 30 "$REPO/dists/DaoXiangHu-stable/main/binary-loongarch64/Packages.gz" -o /tmp/Packages.gz
-          zcat /tmp/Packages.gz | awk 'BEGIN{RS="";FS="\n"}{gsub(/\n /," ");print}' > /tmp/Packages
-          echo "index stanzas: $(grep -c '^Package:' /tmp/Packages)"
+          curl -fSL --retry 3 --connect-timeout 30 -o /tmp/deps.tar.gz \
+            "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-loong64-deps.tar.gz"
+          ls -lh /tmp/deps.tar.gz
           mkdir -p /tmp/debs /opt/sysroot
-          SKIP_RE='^(libc6|libc6-dev|linux-libc-dev|libgcc-s1|libgcc1|libstdc\+\+6|gcc-8-base)$'
-          find_pkg() {
-            awk -v p="$1" 'BEGIN{RS="";FS="\n"} {for(i=1;i<=NF;i++) if($i=="Package: "p){print;exit}}' /tmp/Packages
-          }
-          field() {
-            echo "$1" | awk -v f="$2" 'BEGIN{FS=": "} {if($1==f){sub("^"f": ","");print;exit}}'
-          }
-          declare -A seen
-          queue=(libgtk-3-dev libcairo2-dev libx11-dev libxi-dev)
-          dl=0
-          while [ ${#queue[@]} -gt 0 ]; do
-            p="${queue[0]}"; queue=("${queue[@]:1}")
-            [ -n "${seen[$p]:-}" ] && continue
-            seen[$p]=1
-            st=$(find_pkg "$p")
-            if [ -z "$st" ]; then echo "WARN: package not in index: $p"; continue; fi
-            file=$(field "$st" "Filename")
-            if [ -n "$file" ]; then
-              curl -fsSL --retry 3 --connect-timeout 30 "$REPO/$file" -o "/tmp/debs/$(basename "$file")"
-              dl=$((dl+1))
-              if ! echo "$p" | grep -qE "$SKIP_RE"; then
-                dpkg-deb -x "/tmp/debs/$(basename "$file")" /opt/sysroot
-              fi
-            fi
-            deps=$(field "$st" "Depends")
-            if [ -n "$deps" ]; then
-              IFS=',' read -ra items <<< "$deps"
-              for it in "${items[@]}"; do
-                alt=$(echo "$it" | cut -d'|' -f1 | sed 's/(.*//;s/:.*//;s/ //g')
-                [ -z "$alt" ] && continue
-                queue+=("$alt")
-              done
-            fi
+          tar -xzf /tmp/deps.tar.gz -C /tmp/debs
+          ls /tmp/debs/*.deb | wc -l
+
+      - name: Extract sysroot (skip libc/stdc++ from repo, use toolchain's)
+        run: |
+          set -e
+          SKIP_RE='^(libc6|libc6-dev|libc-dev-bin|linux-libc-dev|libgcc-s1|libgcc1|libstdc\+\+6|gcc-8-base|cpp-8|cpp|gcc|gcc-8)$'
+          n=0
+          for d in /tmp/debs/*.deb; do
+            p=$(dpkg-deb -f "$d" Package)
+            if echo "$p" | grep -qE "$SKIP_RE"; then continue; fi
+            dpkg-deb -x "$d" /opt/sysroot
+            n=$((n+1))
           done
-          echo "downloaded $dl packages"
-          ls /tmp/debs | wc -l
-          ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/pkgconfig 2>/dev/null | head -10 || true
+          echo "extracted $n packages into sysroot"
+          ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/pkgconfig | head -8
+          ls /opt/sysroot/usr/include | head -8
 
       - name: Cross-compile KuroCat (loongarch64 old-world)
         run: |
@@ -84,6 +61,8 @@ jobs:
               $(pkg-config --cflags --libs gtk+-3.0 cairo x11 xi) \
               -lpthread -ldl
           loongarch64-linux-gnu-strip linux/kurocat || true
+          echo "== architecture check =="
+          loongarch64-linux-gnu-readelf -h linux/kurocat | grep -E 'Machine|Class'
           echo "== glibc symbol floor =="
           loongarch64-linux-gnu-objdump -T linux/kurocat | grep -o 'GLIBC_[0-9][0-9.]*' | sort -uV | tail -1
           ls -l linux/kurocat
