@@ -1,4 +1,4 @@
-name: Final install-and-run proof (deb in Loongnix rootfs)
+name: Final install-and-run proof v2 (proven recipe)
 on:
   workflow_dispatch:
 
@@ -13,11 +13,6 @@ jobs:
           sudo apt-get install -y -qq xvfb imagemagick x11-apps x11-utils fonts-dejavu-core >/dev/null
           echo "host tools ready"
 
-      - name: Register loong64 binfmt
-        run: |
-          docker run --privileged --rm tonistiigi/binfmt:master --install loong64
-          ls /proc/sys/fs/binfmt_misc/ | grep -i loong || true
-
       - name: Download proof materials from release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -28,57 +23,46 @@ jobs:
           curl -sL -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
           chmod +x qemu-la64
           mkdir debs && tar -xzf deps.tar.gz -C debs
-          echo "=== materials ==="
           echo "deb count: $(ls debs | wc -l)"
           ls -l kurocat.deb qemu-la64
+
+      - name: Extract deb payload into old-world rootfs (Loongnix buster libs)
+        run: |
+          mkdir -p /opt/sysroot
+          cd /opt/proof/debs
+          for f in *.deb; do dpkg-deb -x "$f" /opt/sysroot; done
+          dpkg-deb -x /opt/proof/kurocat.deb /opt/sysroot
+          echo "=== deb payload installed into rootfs ==="
+          ls -l /opt/sysroot/usr/bin/kurocat
+          ls /opt/sysroot/usr/share/applications/ 2>/dev/null | head -3
+          echo "=== dynamic loader symlink (libc6 postinst equivalent) ==="
+          mkdir -p /opt/sysroot/lib64
+          ln -sf /lib/loongarch64-linux-gnu/ld-2.28.so /opt/sysroot/lib64/ld.so.1
+          ls -l /opt/sysroot/lib64/ld.so.1
+          echo "=== gtk lib present ==="
+          ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/libgtk-3.so.0* 2>/dev/null || ls /opt/sysroot/usr/lib/libgtk-3.so.0* 2>/dev/null
 
       - name: Start Xvfb virtual display
         run: |
           sudo Xvfb :99 -screen 0 1024x768x24 -nolisten tcp &
           sleep 3
           DISPLAY=:99 xdpyinfo | grep dimensions
-          sudo chmod -R a+rwX /tmp/.X11-unix
 
-      - name: Start Loongnix buster container (detached)
+      - name: Launch kurocat from deb payload under qemu ABI1.0
         run: |
-          docker pull cr.loongnix.cn/library/debian:buster
-          docker run -d --name proof --network host \
-            -v /opt/proof:/opt/proof:ro \
-            -v /tmp/.X11-unix:/tmp/.X11-unix \
-            -e DISPLAY=:99 \
-            cr.loongnix.cn/library/debian:buster sleep infinity
-          docker exec proof uname -m
-
-      - name: Install deps + deb into Loongnix rootfs
-        run: |
-          docker exec proof bash -exc '
-            cd /opt/proof/debs
-            for f in *.deb; do dpkg-deb -x "$f" / ; done
-            dpkg-deb -x /opt/proof/kurocat.deb /
-            ldconfig
-            echo "=== which kurocat ==="
-            which kurocat || ls -l /usr/bin/kurocat
-            echo "=== dpkg status of unpacked gtk ==="
-            ls /usr/lib/loongarch64-linux-gnu/libgtk-3.so.0* 2>/dev/null || ls /usr/lib/libgtk-3.so.0* 2>/dev/null
-          '
-
-      - name: Launch kurocat and verify alive
-        run: |
-          docker exec -d proof bash -c '/opt/proof/qemu-la64 -L / /usr/bin/kurocat > /tmp/kurocat.log 2>&1'
+          export QEMU_LD_PREFIX=/opt/sysroot
+          /opt/proof/qemu-la64 /opt/sysroot/usr/bin/kurocat > /tmp/kurocat-run.log 2>&1 &
+          echo $! > /tmp/app.pid
           sleep 15
-          docker exec proof bash -c 'ps aux | grep -v grep | grep kurocat && echo "STATUS: ALIVE after 15s" || { echo "STATUS: DEAD"; cat /tmp/kurocat.log; }'
-          echo "=== app log ==="
-          docker exec proof cat /tmp/kurocat.log || true
+          if kill -0 $(cat /tmp/app.pid) 2>/dev/null; then echo "STATUS: ALIVE after 15s"; else echo "STATUS: DEAD"; cat /tmp/kurocat-run.log; fi
+          echo "=== app run log ==="
+          cat /tmp/kurocat-run.log || true
 
       - name: Screenshot the running app
         run: |
           sleep 2
-          DISPLAY=:99 import -window root /tmp/proof.png || DISPLAY=:99 xwd -root -out /tmp/proof.xwd
-          ls -l /tmp/proof.png /tmp/proof.xwd 2>/dev/null || true
-
-      - name: Cleanup container
-        if: always()
-        run: docker rm -f proof || true
+          DISPLAY=:99 import -window root /tmp/proof.png
+          ls -l /tmp/proof.png
 
       - name: Upload proof screenshot
         uses: actions/upload-artifact@v4
