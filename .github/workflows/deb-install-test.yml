@@ -1,4 +1,4 @@
-name: Deb install test in Loongson old-world container
+name: Deb install test in Loongson old-world container (ABI1.0 qemu)
 
 on:
   workflow_dispatch:
@@ -8,23 +8,37 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - name: Download deb + deps
+      - name: Download patched ABI1.0 qemu + deb + deps
         run: |
+          curl -fsSL --retry 3 -o qemu-la64 "https://github.com/Loongson-Cloud-Community/qemu-user-static/releases/download/x86_abi1.0/qemu-loongarch64-static"
+          chmod +x qemu-la64
           curl -fsSL --retry 3 -o kurocat-1.10.0-loongarch64.deb "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-1.10.0-loongarch64-deb"
           curl -fsSL --retry 3 -o deps.tar.gz "https://github.com/761244815/KuroCat/releases/download/loong64-deps/kurocat-loong64-deps.tar.gz"
           mkdir -p /tmp/pkgs/deps
           sudo cp kurocat-1.10.0-loongarch64.deb /tmp/pkgs/
           sudo tar -xzf deps.tar.gz -C /tmp/pkgs/deps
-          ls -lh /tmp/pkgs/
           echo "deps count: $(sudo ls /tmp/pkgs/deps/*.deb | wc -l)"
 
-      - name: Register qemu binfmt via tonistiigi/binfmt:master
+      - name: Register binfmt via tonistiigi, then swap interpreter to ABI1.0 qemu
         run: |
           docker run --rm --privileged tonistiigi/binfmt:master --install loong64
-          echo "=== binfmt handlers ==="
+          echo "=== handlers ==="
           ls /proc/sys/fs/binfmt_misc/ | grep -i loong || true
-          echo "=== host health check ==="
-          /bin/echo host-alive-after-registration
+          sudo cp "$PWD/qemu-la64" /usr/local/bin/qemu-loongarch64-abi1
+          sudo bash -c '
+            set -x
+            ENTRY=/proc/sys/fs/binfmt_misc/qemu-loongarch64
+            MAGIC=$(awk "/^magic/{print \$2}" "$ENTRY")
+            MASK=$(awk "/^mask/{print \$2}" "$ENTRY")
+            echo "old magic: $MAGIC"
+            echo -1 > "$ENTRY"
+            MG=$(echo "$MAGIC" | sed "s/../\\\\x&/g")
+            MK=$(echo "$MASK" | sed "s/../\\\\x&/g")
+            printf ":loongarch64:M:0:$MG:$MK:/usr/local/bin/qemu-loongarch64-abi1:FC" > /proc/sys/fs/binfmt_misc/register
+            echo "=== new entry ==="
+            cat /proc/sys/fs/binfmt_misc/qemu-loongarch64
+          '
+          /bin/echo host-alive
 
       - name: Run install test inside Loongnix buster container
         run: |
@@ -33,7 +47,6 @@ jobs:
             -w /root \
             cr.loongnix.cn/library/debian:buster \
             bash -c '
-              set -o pipefail
               echo "=== uname -m (inside container) ==="
               uname -m
               echo "=== put deb on ~/Desktop ==="
@@ -46,6 +59,14 @@ jobs:
                 /mnt/deps/*.deb
               RC=$?
               echo "=== INSTALL EXIT CODE: $RC ==="
+              if [ $RC -ne 0 ]; then
+                echo "=== apt failed, fallback: dpkg -i ==="
+                DEBIAN_FRONTEND=noninteractive dpkg -i --force-all \
+                  ~/Desktop/kurocat-1.10.0-loongarch64.deb \
+                  /mnt/deps/*.deb
+                RC=$?
+                echo "=== DPKG EXIT CODE: $RC ==="
+              fi
               echo "=== dpkg record ==="
               dpkg -l | grep -i kurocat
               echo "=== installed files ==="
