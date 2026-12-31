@@ -36,8 +36,12 @@ jobs:
           ls -l /opt/sysroot/usr/bin/kurocat
           ls /opt/sysroot/usr/share/applications/ 2>/dev/null | head -3
           echo "=== dynamic loader symlink (libc6 postinst equivalent) ==="
-          mkdir -p /opt/sysroot/lib64
-          ln -sf /lib/loongarch64-linux-gnu/ld-2.28.so /opt/sysroot/lib64/ld.so.1
+          LD=$(find /opt/sysroot -name "ld.so.1" -path "*loongarch64*" | head -1)
+          [ -z "$LD" ] && LD=$(find /opt/sysroot -name "ld-2.28.so" | head -1)
+          echo "loader found: $LD"
+          mkdir -p /opt/sysroot/lib64 /opt/sysroot/lib
+          ln -sf "$LD" /opt/sysroot/lib64/ld.so.1
+          ln -sf "$LD" /opt/sysroot/lib/ld.so.1
           ls -l /opt/sysroot/lib64/ld.so.1
           echo "=== gtk lib present ==="
           ls /opt/sysroot/usr/lib/loongarch64-linux-gnu/libgtk-3.so.0* 2>/dev/null || ls /opt/sysroot/usr/lib/libgtk-3.so.0* 2>/dev/null
